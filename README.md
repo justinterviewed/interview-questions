@@ -2,7 +2,7 @@
 
 Questions candidates were asked in interviews at 37 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,068 questions, 1,689 first-hand reports, 376 full write-ups (35 free to read). Newest report: 2026-12. Data as of 2026-12-21.**
+**1,068 questions, 1,689 first-hand reports, 486 full write-ups (37 free to read). Newest report: 2026-12. Data as of 2026-12-21.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -56,7 +56,7 @@ The 20 questions with the most first-hand reports.
 | 10 | [OpenAI](companies/openai.md) | [Count rectangles covering a cell, with undo](https://justinterviewed.com/companies/openai/count-rectangles-covering-a-cell-with-undo?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-12 | Members |
 | 10 | [OpenAI](companies/openai.md) | [GPU credit ledger with expiry](https://justinterviewed.com/companies/openai/gpu-credit-ledger-with-expiry?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-12 | Members |
 | 10 | [Anthropic](companies/anthropic.md) | [Build a trace timeline from sampled call stacks](https://justinterviewed.com/companies/anthropic/build-a-trace-timeline-from-sampled-call-stacks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-12 | Free |
-| 10 | [Stripe](companies/stripe.md) | [Match payments to invoices](https://justinterviewed.com/companies/stripe/match-payments-to-invoices?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-11 |  |
+| 10 | [Stripe](companies/stripe.md) | [Match payments to invoices](https://justinterviewed.com/companies/stripe/match-payments-to-invoices?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-11 | Members |
 | 10 | [OpenAI](companies/openai.md) | [Design a payment processing system](https://justinterviewed.com/companies/openai/design-a-payment-processing-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 2026-10 | Members |
 | 10 | [Anthropic](companies/anthropic.md) | [Culture and safety behavioral round](https://justinterviewed.com/companies/anthropic/culture-and-safety-behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 2026-10 | Members |
 | 9 | [OpenAI](companies/openai.md) | [Compare poker hands](https://justinterviewed.com/companies/openai/compare-poker-hands?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-12 | Members |
@@ -98,12 +98,12 @@ The 20 questions with the most first-hand reports.
 | [DoorDash](companies/doordash.md) | 10 | 13 | 2026-12 | [A dasher's daily pay from order times](https://justinterviewed.com/companies/doordash/a-dasher-s-daily-pay-from-order-times?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Jump Trading](companies/jumptrading.md) | 12 | 12 | 2026-12 | [Assessment: share storage capacity by lot and cost](https://justinterviewed.com/companies/jumptrading/assessment-share-storage-capacity-by-lot-and-cost?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Anduril](companies/anduril.md) | 8 | 8 | 2026-12 | [Cut rods into one sale length for the most profit](https://justinterviewed.com/companies/anduril/cut-rods-into-one-sale-length-for-the-most-profit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Snapchat](companies/snapchat.md) | 10 | 11 | 2026-12 |  |
+| [Snapchat](companies/snapchat.md) | 10 | 11 | 2026-12 | [ML design: short video recommendation and ranking](https://justinterviewed.com/companies/snapchat/ml-design-short-video-recommendation-and-ranking?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Pure Storage](companies/purestorage.md) | 8 | 13 | 2026-12 | [Register callbacks and fire an event across threads](https://justinterviewed.com/companies/purestorage/register-callbacks-and-fire-an-event-across-threads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Whatnot](companies/whatnot.md) | 9 | 16 | 2026-11 | [Design a donation system](https://justinterviewed.com/companies/whatnot/design-a-donation-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Reddit](companies/reddit.md) | 11 | 11 | 2026-12 | [Hide comments from the other side and everything under them](https://justinterviewed.com/companies/reddit/hide-comments-from-the-other-side-and-everything-under-them?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Confluent](companies/confluent.md) | 10 | 11 | 2026-12 | [Assessment: which values 1 to k sit together in a permutation](https://justinterviewed.com/companies/confluent/assessment-which-values-1-to-k-sit-together-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Tesla](companies/tesla.md) | 8 | 8 | 2026-11 |  |
+| [Tesla](companies/tesla.md) | 8 | 8 | 2026-11 | [From a code push to the car](https://justinterviewed.com/companies/tesla/from-a-code-push-to-the-car?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Bloomberg](companies/bloomberg.md) | 17 | 18 | 2026-12 | [Design a fair distributed job scheduler](https://justinterviewed.com/companies/bloomberg/design-a-fair-distributed-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Salesforce](companies/salesforce.md) | 20 | 23 | 2026-12 | [Design a payment processing platform](https://justinterviewed.com/companies/salesforce/design-a-payment-processing-platform?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 

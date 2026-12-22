@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Assessment: a working hours register](https://justinterviewed.com/companies/airbnb/assessment-a-working-hours-register?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Assessment: a working hours register](https://justinterviewed.com/companies/airbnb/assessment-a-working-hours-register?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Assessment: workspace credits in four levels](https://justinterviewed.com/companies/airbnb/assessment-workspace-credits-in-four-levels?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
 | [Cheapest combos covering every wanted item](https://justinterviewed.com/companies/airbnb/cheapest-combos-covering-every-wanted-item?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [ML design: estimate a home's lifetime value](https://justinterviewed.com/companies/airbnb/ml-design-estimate-a-home-s-lifetime-value?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-12 |  |

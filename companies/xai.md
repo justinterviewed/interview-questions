@@ -4,9 +4,9 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Speed up decoding by drafting from the original code](https://justinterviewed.com/companies/xai/speed-up-decoding-by-drafting-from-the-original-code?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML coding round | 1 | 2026-10 |  |
+| [Speed up decoding by drafting from the original code](https://justinterviewed.com/companies/xai/speed-up-decoding-by-drafting-from-the-original-code?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML coding round | 1 | 2026-10 | Members |
 | [Iterator that can save and restore its position](https://justinterviewed.com/companies/xai/iterator-that-can-save-and-restore-its-position?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-04 |  |
-| [Matrix multiply across devices, data parallel and sharded](https://justinterviewed.com/companies/xai/matrix-multiply-across-devices-data-parallel-and-sharded?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Coding round | 1 | 2026-04 |  |
+| [Matrix multiply across devices, data parallel and sharded](https://justinterviewed.com/companies/xai/matrix-multiply-across-devices-data-parallel-and-sharded?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Coding round | 1 | 2026-04 | Members |
 | [Design notifications for new posts](https://justinterviewed.com/companies/xai/design-notifications-for-new-posts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-03 |  |
 | [In-memory key-value store](https://justinterviewed.com/companies/xai/in-memory-key-value-store?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | System design, Coding round, Online assessment | 3 | 2026-02 | Members |
 | [Flatten and rebuild nested containers](https://justinterviewed.com/companies/xai/flatten-and-rebuild-nested-containers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-02 | Members |
@@ -21,8 +21,8 @@
 | [k-th value in each window of a stream](https://justinterviewed.com/companies/xai/k-th-value-in-each-window-of-a-stream?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-01 |  |
 | [Rate limiter for incoming and outgoing calls](https://justinterviewed.com/companies/xai/rate-limiter-for-incoming-and-outgoing-calls?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-01 |  |
 | [Total listening time per live audio room](https://justinterviewed.com/companies/xai/total-listening-time-per-live-audio-room?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-01 | Members |
-| [Batched decoding with a refilling queue](https://justinterviewed.com/companies/xai/batched-decoding-with-a-refilling-queue?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Coding round | 1 | 2025-12 |  |
-| [Find faulty machines with group tests](https://justinterviewed.com/companies/xai/find-faulty-machines-with-group-tests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2025-12 |  |
+| [Batched decoding with a refilling queue](https://justinterviewed.com/companies/xai/batched-decoding-with-a-refilling-queue?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Coding round | 1 | 2025-12 | Members |
+| [Find faulty machines with group tests](https://justinterviewed.com/companies/xai/find-faulty-machines-with-group-tests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2025-12 | Members |
 | [Fix a race in concurrent deposits](https://justinterviewed.com/companies/xai/fix-a-race-in-concurrent-deposits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2025-11 | Members |
 
 [All companies](../README.md)
