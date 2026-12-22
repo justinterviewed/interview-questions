@@ -6,7 +6,7 @@
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [AI coding: extend a maze solver step by step](https://justinterviewed.com/companies/meta/ai-coding-extend-a-maze-solver-step-by-step?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-12 | Members |
 | [AI coding: friend recommendations at scale](https://justinterviewed.com/companies/meta/ai-coding-friend-recommendations-at-scale?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-12 | Members |
-| [Data engineering onsite: three scenarios](https://justinterviewed.com/companies/meta/data-engineering-onsite-three-scenarios?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data | Onsite coding | 1 | 2026-12 |  |
+| [Data engineering onsite: three scenarios](https://justinterviewed.com/companies/meta/data-engineering-onsite-three-scenarios?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data | Onsite | 1 | 2026-12 |  |
 | [Data engineering screen: online grocery app](https://justinterviewed.com/companies/meta/data-engineering-screen-online-grocery-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data | Phone screen | 1 | 2026-12 |  |
 | [Decide whether a string is a valid number](https://justinterviewed.com/companies/meta/decide-whether-a-string-is-a-valid-number?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Design a food delivery service](https://justinterviewed.com/companies/meta/design-a-food-delivery-service?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |

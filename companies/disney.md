@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Data engineering: hiring manager and panel](https://justinterviewed.com/companies/disney/data-engineering-hiring-manager-and-panel?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-09 |  |
+| [Data engineering: hiring manager and panel](https://justinterviewed.com/companies/disney/data-engineering-hiring-manager-and-panel?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-09 | Members |
 | [Data engineering: prompting a migration and data quality](https://justinterviewed.com/companies/disney/data-engineering-prompting-a-migration-and-data-quality?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data |  | 1 | 2026-09 |  |
 | [Design a cloud data pipeline](https://justinterviewed.com/companies/disney/design-a-cloud-data-pipeline?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-09 |  |
 | [Implement a set in Java without a hash function](https://justinterviewed.com/companies/disney/implement-a-set-in-java-without-a-hash-function?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-09 |  |

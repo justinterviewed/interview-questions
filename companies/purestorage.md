@@ -11,6 +11,6 @@
 | [Count squares formed by points](https://justinterviewed.com/companies/purestorage/count-squares-formed-by-points?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-06 |  |
 | [Set with insert, delete and random in O(1)](https://justinterviewed.com/companies/purestorage/set-with-insert-delete-and-random-in-o-1?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Coding round | 2 | 2026-04 |  |
 | [Allocate IDs, then asynchronously](https://justinterviewed.com/companies/purestorage/allocate-ids-then-asynchronously?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-04 |  |
-| [Recruiter call after the assessment](https://justinterviewed.com/companies/purestorage/recruiter-call-after-the-assessment?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Phone screen | 1 | 2026-04 |  |
+| [Recruiter call after the assessment](https://justinterviewed.com/companies/purestorage/recruiter-call-after-the-assessment?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Phone screen | 1 | 2026-04 | Members |
 
 [All companies](../README.md)
