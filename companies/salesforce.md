@@ -8,7 +8,7 @@
 | [Fewest meeting rooms](https://justinterviewed.com/companies/salesforce/fewest-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round, Phone screen | 2 | 2026-12 | Members |
 | [Assessment: a prompt task, easy coding, SQL and a quiz](https://justinterviewed.com/companies/salesforce/assessment-a-prompt-task-easy-coding-sql-and-a-quiz?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
 | [Fellowship deep dive: product judgment and trade-offs](https://justinterviewed.com/companies/salesforce/fellowship-deep-dive-product-judgment-and-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-12 | Members |
-| [Find a way out of a building](https://justinterviewed.com/companies/salesforce/find-a-way-out-of-a-building?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
+| [Find a way out of a building](https://justinterviewed.com/companies/salesforce/find-a-way-out-of-a-building?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Queue with a minimum](https://justinterviewed.com/companies/salesforce/queue-with-a-minimum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Assessment: remove one letter, fewest unique-letter parts](https://justinterviewed.com/companies/salesforce/assessment-remove-one-letter-fewest-unique-letter-parts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 2 | 2026-11 | Members |
 | [Assessment: accept a message once per K time units](https://justinterviewed.com/companies/salesforce/assessment-accept-a-message-once-per-k-time-units?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
@@ -22,7 +22,7 @@
 | [Design a URL shortener](https://justinterviewed.com/companies/salesforce/design-a-url-shortener?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-09 |  |
 | [Flatten a nested map with full key paths](https://justinterviewed.com/companies/salesforce/flatten-a-nested-map-with-full-key-paths?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-09 | Members |
 | [Least frequently used cache](https://justinterviewed.com/companies/salesforce/least-frequently-used-cache?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-09 | Members |
-| [Merge sort, bit operations and anagrams](https://justinterviewed.com/companies/salesforce/merge-sort-bit-operations-and-anagrams?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-09 |  |
+| [Merge sort, bit operations and anagrams](https://justinterviewed.com/companies/salesforce/merge-sort-bit-operations-and-anagrams?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-09 | Members |
 | [Top k from a stream, then a sorted list to a balanced tree](https://justinterviewed.com/companies/salesforce/top-k-from-a-stream-then-a-sorted-list-to-a-balanced-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-09 | Members |
 
 [All companies](../README.md)

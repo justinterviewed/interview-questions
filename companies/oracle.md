@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Assign jobs to workers by capacity](https://justinterviewed.com/companies/oracle/assign-jobs-to-workers-by-capacity?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
+| [Assign jobs to workers by capacity](https://justinterviewed.com/companies/oracle/assign-jobs-to-workers-by-capacity?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Count requests dropped under three rate limits](https://justinterviewed.com/companies/oracle/count-requests-dropped-under-three-rate-limits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Free |
 | [Design a URL shortener](https://justinterviewed.com/companies/oracle/design-a-url-shortener?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design a VM provisioning service](https://justinterviewed.com/companies/oracle/design-a-vm-provisioning-service?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
@@ -15,8 +15,8 @@
 | [Traffic lights with a pedestrian button](https://justinterviewed.com/companies/oracle/traffic-lights-with-a-pedestrian-button?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | System design | 1 | 2026-11 | Members |
 | [Coin change, then each coin used once](https://justinterviewed.com/companies/oracle/coin-change-then-each-coin-used-once?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
 | [Count islands, then the largest island after one change](https://justinterviewed.com/companies/oracle/count-islands-then-the-largest-island-after-one-change?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
+| [Design a chess game](https://justinterviewed.com/companies/oracle/design-a-chess-game?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | System design | 1 | 2026-10 |  |
 | [Make an expensive service cheap, then thread-safe](https://justinterviewed.com/companies/oracle/make-an-expensive-service-cheap-then-thread-safe?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | System design | 1 | 2026-10 | Members |
-| [Object design for a chess game](https://justinterviewed.com/companies/oracle/object-design-for-a-chess-game?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | System design | 1 | 2026-10 |  |
 | [Patch and deploy storage hosts without customer impact](https://justinterviewed.com/companies/oracle/patch-and-deploy-storage-hosts-without-customer-impact?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 | Members |
 | [Remove runs of k equal adjacent characters](https://justinterviewed.com/companies/oracle/remove-runs-of-k-equal-adjacent-characters?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
 | [Shortest subarray whose distinct values reach a target](https://justinterviewed.com/companies/oracle/shortest-subarray-whose-distinct-values-reach-a-target?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
