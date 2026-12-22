@@ -167,7 +167,7 @@ def readme(data, by_company):
         "",
         "Every row in one file: [data/questions.csv](data/questions.csv).",
         "",
-        "Interviewed recently? Add what you were asked in the comments on the question's page, or post it in [r/JustInterviewed](https://www.reddit.com/r/JustInterviewed/).",
+        "Interviewed recently? Add what you were asked in the comments on the question's page.",
         "",
     ]
     return "\n".join(lines)
