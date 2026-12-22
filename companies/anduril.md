@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Phone screen: islands, combination sum and a cache](https://justinterviewed.com/companies/anduril/phone-screen-islands-combination-sum-and-a-cache?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
+| [Phone screen: islands, combination sum and a cache](https://justinterviewed.com/companies/anduril/phone-screen-islands-combination-sum-and-a-cache?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Calculator with the operator first](https://justinterviewed.com/companies/anduril/calculator-with-the-operator-first?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-08 | Members |
 | [Design a small URL shortener](https://justinterviewed.com/companies/anduril/design-a-small-url-shortener?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-08 | Members |
 | [Rapid-fire fundamentals for full-stack](https://justinterviewed.com/companies/anduril/rapid-fire-fundamentals-for-full-stack?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-08 |  |
