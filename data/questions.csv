@@ -1,0 +1,910 @@
+company,title,type,rounds,first_hand_reports,last_reported,write_up,url
+OpenAI,Spread of infection across a grid,Coding,Phone screen; Onsite coding,27,2026-12,members,https://justinterviewed.com/companies/openai/spread-of-infection-across-a-grid
+OpenAI,"Count rectangles covering a cell, with undo",Coding,Phone screen; Onsite coding,10,2026-12,members,https://justinterviewed.com/companies/openai/count-rectangles-covering-a-cell-with-undo
+OpenAI,Design a multiplayer typing race,System design,System design,10,2026-12,members,https://justinterviewed.com/companies/openai/design-a-multiplayer-typing-race
+OpenAI,GPU credit ledger with expiry,Coding,Phone screen; Onsite coding,10,2026-12,members,https://justinterviewed.com/companies/openai/gpu-credit-ledger-with-expiry
+OpenAI,Design smart power grid control,System design,System design,9,2026-12,members,https://justinterviewed.com/companies/openai/design-smart-power-grid-control
+OpenAI,Noisy annotator labels,ML,Onsite coding; Phone screen,9,2026-12,none,https://justinterviewed.com/companies/openai/noisy-annotator-labels
+OpenAI,Compare poker hands,Coding,Phone screen; Onsite coding,8,2026-12,members,https://justinterviewed.com/companies/openai/compare-poker-hands
+OpenAI,Save a key-value store to size-limited files,Coding,Phone screen,8,2026-12,members,https://justinterviewed.com/companies/openai/save-a-key-value-store-to-size-limited-files
+OpenAI,Debug a small GPT and add a KV cache,ML,Onsite coding; Phone screen,7,2026-12,none,https://justinterviewed.com/companies/openai/debug-a-small-gpt-and-add-a-kv-cache
+OpenAI,Prefix matrix products with forward and backward pass,ML,Onsite coding; AI-assisted coding; Phone screen,7,2026-12,members,https://justinterviewed.com/companies/openai/prefix-matrix-products-with-forward-and-backward-pass
+OpenAI,Design a browser-based development environment,System design,System design,6,2026-12,none,https://justinterviewed.com/companies/openai/design-a-browser-based-development-environment
+OpenAI,Design a PC game store and launcher backend,System design,System design,5,2026-12,members,https://justinterviewed.com/companies/openai/design-a-pc-game-store-and-launcher-backend
+OpenAI,Simulate a building's elevators,Coding,Phone screen; Onsite coding,5,2026-12,none,https://justinterviewed.com/companies/openai/simulate-a-building-s-elevators
+OpenAI,Walk through a past project,Behavioral,Behavioral; Onsite coding,5,2026-12,none,https://justinterviewed.com/companies/openai/walk-through-a-past-project
+OpenAI,Behavioral round,Behavioral,Behavioral,4,2026-12,none,https://justinterviewed.com/companies/openai/behavioral-round
+OpenAI,Numerically stable streaming entropy,ML,Onsite coding; AI-assisted coding,4,2026-12,members,https://justinterviewed.com/companies/openai/numerically-stable-streaming-entropy
+OpenAI,Find unusual images in an unlabeled collection,ML,ML design,3,2026-12,none,https://justinterviewed.com/companies/openai/find-unusual-images-in-an-unlabeled-collection
+OpenAI,In-memory graph store,Coding,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/openai/in-memory-graph-store
+OpenAI,Send notifications under daily and per-promotion caps,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/openai/send-notifications-under-daily-and-per-promotion-caps
+OpenAI,Design photo storage with content dedup,System design,System design,3,2026-11,members,https://justinterviewed.com/companies/openai/design-photo-storage-with-content-dedup
+OpenAI,Binary search when answers arrive one guess late,Coding,Phone screen,2,2026-11,members,https://justinterviewed.com/companies/openai/binary-search-when-answers-arrive-one-guess-late
+OpenAI,Design a CI/CD pipeline service for many teams,System design,System design,2,2026-11,members,https://justinterviewed.com/companies/openai/design-a-ci-cd-pipeline-service-for-many-teams
+OpenAI,Loss bounds and calibration error for a digit classifier,ML,ML design,2,2026-11,none,https://justinterviewed.com/companies/openai/loss-bounds-and-calibration-error-for-a-digit-classifier
+OpenAI,Route alerts with label-matching rules,Coding,Phone screen,2,2026-11,members,https://justinterviewed.com/companies/openai/route-alerts-with-label-matching-rules
+OpenAI,Stream parsing with sliding windows,Coding,Onsite coding,2,2026-11,none,https://justinterviewed.com/companies/openai/stream-parsing-with-sliding-windows
+OpenAI,Android Compose star rating form,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/openai/android-compose-star-rating-form
+OpenAI,Android: usage-limit message API and UI,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/openai/android-usage-limit-message-api-and-ui
+OpenAI,Decode nested repeat-count strings,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/openai/decode-nested-repeat-count-strings
+OpenAI,Point light source: sample hits and recover source,ML,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/openai/point-light-source-sample-hits-and-recover-source
+OpenAI,Design a payment processing system,System design,System design,9,2026-10,members,https://justinterviewed.com/companies/openai/design-a-payment-processing-system
+OpenAI,Allocate and free blocks from a free list,Coding,Phone screen,5,2026-10,members,https://justinterviewed.com/companies/openai/allocate-and-free-blocks-from-a-free-list
+OpenAI,Work queue with retries and a dead-letter queue,Coding,Phone screen; Onsite coding,4,2026-10,members,https://justinterviewed.com/companies/openai/work-queue-with-retries-and-a-dead-letter-queue
+OpenAI,Count active chats from message events,Coding,Phone screen,2,2026-10,members,https://justinterviewed.com/companies/openai/count-active-chats-from-message-events
+OpenAI,Design a chat assistant service,System design,System design,2,2026-10,none,https://justinterviewed.com/companies/openai/design-a-chat-assistant-service
+OpenAI,Design ChatGPT,System design,System design,2,2026-10,members,https://justinterviewed.com/companies/openai/design-chatgpt
+OpenAI,Design developer devboxes with a CI/CD pipeline,System design,System design,2,2026-10,none,https://justinterviewed.com/companies/openai/design-developer-devboxes-with-a-ci-cd-pipeline
+OpenAI,Fix a job scheduler from its bug reports,Coding,Phone screen; Onsite coding,2,2026-10,none,https://justinterviewed.com/companies/openai/fix-a-job-scheduler-from-its-bug-reports
+OpenAI,Indexed list with a checkpoint every k nodes,Coding,Onsite coding; Phone screen,2,2026-10,members,https://justinterviewed.com/companies/openai/indexed-list-with-a-checkpoint-every-k-nodes
+OpenAI,Refactor chat bot code,Coding,Onsite coding; Phone screen,2,2026-10,none,https://justinterviewed.com/companies/openai/refactor-chat-bot-code
+OpenAI,Count road paths through four kinds of shop,Coding,Online assessment,1,2026-10,members,https://justinterviewed.com/companies/openai/count-road-paths-through-four-kinds-of-shop
+OpenAI,Design live elimination trivia for 100 players,System design,System design,1,2026-10,members,https://justinterviewed.com/companies/openai/design-live-elimination-trivia-for-100-players
+OpenAI,Design metrics monitoring,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/openai/design-metrics-monitoring
+OpenAI,Follow one-way links to their end,Coding,Online assessment,1,2026-10,members,https://justinterviewed.com/companies/openai/follow-one-way-links-to-their-end
+OpenAI,Microorganisms in a row eating smaller neighbors,Coding,Online assessment,1,2026-10,members,https://justinterviewed.com/companies/openai/microorganisms-in-a-row-eating-smaller-neighbors
+OpenAI,ML coding: a geometry and probability puzzle,ML,,1,2026-10,none,https://justinterviewed.com/companies/openai/ml-coding-a-geometry-and-probability-puzzle
+OpenAI,Follow graph with snapshots and recommendations,Coding,Onsite coding; Phone screen,6,2026-09,members,https://justinterviewed.com/companies/openai/follow-graph-with-snapshots-and-recommendations
+OpenAI,Design async text-to-video generation,System design,System design,4,2026-09,members,https://justinterviewed.com/companies/openai/design-async-text-to-video-generation
+OpenAI,Design online chess,System design,System design,4,2026-09,members,https://justinterviewed.com/companies/openai/design-online-chess
+OpenAI,Why OpenAI and mission,Behavioral,Behavioral,4,2026-09,none,https://justinterviewed.com/companies/openai/why-openai-and-mission
+OpenAI,"Iterate IP addresses, then CIDR blocks",Coding,Phone screen; Onsite coding,3,2026-09,members,https://justinterviewed.com/companies/openai/iterate-ip-addresses-then-cidr-blocks
+OpenAI,Data science take-home: free-trial analysis,Data science,Take-home,2,2026-09,none,https://justinterviewed.com/companies/openai/data-science-take-home-free-trial-analysis
+OpenAI,Design an IoT device log platform,System design,System design,1,2026-09,members,https://justinterviewed.com/companies/openai/design-an-iot-device-log-platform
+OpenAI,Key-value store (few details reported),Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/openai/key-value-store-few-details-reported
+OpenAI,Count machines in a tree by message passing,Coding,System design; Phone screen,5,2026-08,members,https://justinterviewed.com/companies/openai/count-machines-in-a-tree-by-message-passing
+OpenAI,Find earliest supporting dependency version,Coding,Onsite coding; Phone screen,5,2026-08,none,https://justinterviewed.com/companies/openai/find-earliest-supporting-dependency-version
+OpenAI,Nearest neighbor written as a network layer,ML,Onsite coding; Phone screen,4,2026-08,none,https://justinterviewed.com/companies/openai/nearest-neighbor-written-as-a-network-layer
+OpenAI,Cross-functional collaboration round,Behavioral,Onsite; Onsite coding; Behavioral,3,2026-08,none,https://justinterviewed.com/companies/openai/cross-functional-collaboration-round
+OpenAI,Design a crossword solver,System design,System design,3,2026-08,none,https://justinterviewed.com/companies/openai/design-a-crossword-solver
+OpenAI,Monster battle game OOD,Coding,Phone screen; Onsite coding,3,2026-08,members,https://justinterviewed.com/companies/openai/monster-battle-game-ood
+OpenAI,Array with snapshots,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/openai/array-with-snapshots
+OpenAI,Build a mini Terraform,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/openai/build-a-mini-terraform
+OpenAI,Debug a rate limiter in a web app,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/openai/debug-a-rate-limiter-in-a-web-app
+OpenAI,Design an end-to-end real-time sensor ML system,ML,ML design,1,2026-08,none,https://justinterviewed.com/companies/openai/design-an-end-to-end-real-time-sensor-ml-system
+OpenAI,Engineering management interview,Behavioral,Behavioral,1,2026-08,none,https://justinterviewed.com/companies/openai/engineering-management-interview
+OpenAI,Implement a social media feed,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/openai/implement-a-social-media-feed
+OpenAI,Infrastructure deep dive with a team member,System design,System design,1,2026-08,none,https://justinterviewed.com/companies/openai/infrastructure-deep-dive-with-a-team-member
+OpenAI,"Lock with modes, then a fair version",Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/openai/lock-with-modes-then-a-fair-version
+OpenAI,ML design: agent harness and evals,ML,ML design,1,2026-08,none,https://justinterviewed.com/companies/openai/ml-design-agent-harness-and-evals
+OpenAI,Research presentation and field discussion,Behavioral,Behavioral,1,2026-08,none,https://justinterviewed.com/companies/openai/research-presentation-and-field-discussion
+OpenAI,Sharded matmul with backprop and bug hunt,ML,Onsite coding,1,2026-08,members,https://justinterviewed.com/companies/openai/sharded-matmul-with-backprop-and-bug-hunt
+OpenAI,"Balanced schedule of tasks, models and human labelers",Coding,Phone screen; Onsite coding,5,2026-07,members,https://justinterviewed.com/companies/openai/balanced-schedule-of-tasks-models-and-human-labelers
+OpenAI,Implement cd with path normalization,Coding,Phone screen,2,2026-07,none,https://justinterviewed.com/companies/openai/implement-cd-with-path-normalization
+OpenAI,Cross-entropy loss with masking and label smoothing,ML,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/openai/cross-entropy-loss-with-masking-and-label-smoothing
+OpenAI,Rebalance overlapping key-range shards,Coding,Phone screen; Onsite coding,3,2026-06,members,https://justinterviewed.com/companies/openai/rebalance-overlapping-key-range-shards
+OpenAI,Restart strategies for a random solve time,ML,Onsite coding,2,2026-05,none,https://justinterviewed.com/companies/openai/restart-strategies-for-a-random-solve-time
+OpenAI,"Text editor with undo, suggestions and shared editing",Coding,Phone screen,1,2026-04,members,https://justinterviewed.com/companies/openai/text-editor-with-undo-suggestions-and-shared-editing
+OpenAI,Type checker for a toy language,Coding,Onsite coding,2,2026-03,none,https://justinterviewed.com/companies/openai/type-checker-for-a-toy-language
+OpenAI,Read and extend a long PyTorch file,ML,Phone screen,1,2026-02,none,https://justinterviewed.com/companies/openai/read-and-extend-a-long-pytorch-file
+OpenAI,ML design: recommendation and search,ML,ML design,1,2025-11,none,https://justinterviewed.com/companies/openai/ml-design-recommendation-and-search
+OpenAI,Add a chat feature to an existing app,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/openai/add-a-chat-feature-to-an-existing-app
+OpenAI,API design for a code hosting product,System design,System design,0,,none,https://justinterviewed.com/companies/openai/api-design-for-a-code-hosting-product
+OpenAI,Behavioral: shipping without safety testing,Behavioral,Behavioral,0,,none,https://justinterviewed.com/companies/openai/behavioral-shipping-without-safety-testing
+OpenAI,Build a measurement system from fuzzy requirements,Data,Behavioral,0,,none,https://justinterviewed.com/companies/openai/build-a-measurement-system-from-fuzzy-requirements
+OpenAI,Culture round: provocative AI-future hypothetical,Behavioral,Behavioral,0,,none,https://justinterviewed.com/companies/openai/culture-round-provocative-ai-future-hypothetical
+OpenAI,Data pipeline for monthly active users,System design,System design,0,,none,https://justinterviewed.com/companies/openai/data-pipeline-for-monthly-active-users
+OpenAI,Deep learning fundamentals Q&A,ML,ML design,0,,none,https://justinterviewed.com/companies/openai/deep-learning-fundamentals-q-a
+OpenAI,Design a distributed rate limiter for an inference API,System design,System design,0,,none,https://justinterviewed.com/companies/openai/design-a-distributed-rate-limiter-for-an-inference-api
+OpenAI,Design a points-of-interest search app,System design,System design,0,,none,https://justinterviewed.com/companies/openai/design-a-points-of-interest-search-app
+OpenAI,Design a RAG chatbot,System design,System design,0,,none,https://justinterviewed.com/companies/openai/design-a-rag-chatbot
+OpenAI,Design an AI prompt playground,System design,System design,0,,none,https://justinterviewed.com/companies/openai/design-an-ai-prompt-playground
+OpenAI,Design an LLM product balancing safety and utility,System design,System design,0,,none,https://justinterviewed.com/companies/openai/design-an-llm-product-balancing-safety-and-utility
+OpenAI,Design high-volume webhook delivery,System design,Phone screen; System design,0,,none,https://justinterviewed.com/companies/openai/design-high-volume-webhook-delivery
+OpenAI,Design LLM training infrastructure,System design,System design,0,,none,https://justinterviewed.com/companies/openai/design-llm-training-infrastructure
+OpenAI,Design team chat with channels and threads,System design,System design,0,,none,https://justinterviewed.com/companies/openai/design-team-chat-with-channels-and-threads
+OpenAI,Design usage-limit enforcement,System design,System design,0,,none,https://justinterviewed.com/companies/openai/design-usage-limit-enforcement
+OpenAI,DS screen: SQL and A/B testing basics,Data science,Phone screen,0,,none,https://justinterviewed.com/companies/openai/ds-screen-sql-and-a-b-testing-basics
+OpenAI,EM role-play with a direct report,Behavioral,Behavioral,0,,none,https://justinterviewed.com/companies/openai/em-role-play-with-a-direct-report
+OpenAI,Find a concurrency bug in unfamiliar code,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/openai/find-a-concurrency-bug-in-unfamiliar-code
+OpenAI,Fixed-window sum over a stream,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/openai/fixed-window-sum-over-a-stream
+OpenAI,Implement a rate limiter,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/openai/implement-a-rate-limiter
+OpenAI,In-memory table store with SQL-style queries,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/openai/in-memory-table-store-with-sql-style-queries
+OpenAI,k-th smallest value in a sorted matrix,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/openai/k-th-smallest-value-in-a-sorted-matrix
+OpenAI,Least-recently-used cache,Coding,Onsite coding; Phone screen,0,,none,https://justinterviewed.com/companies/openai/least-recently-used-cache
+OpenAI,LSM-style store with memtable and tombstones,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/openai/lsm-style-store-with-memtable-and-tombstones
+OpenAI,Parse log entries and answer queries,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/openai/parse-log-entries-and-answer-queries
+OpenAI,PM case: redo OpenAI's strategy,Product,Behavioral,0,,none,https://justinterviewed.com/companies/openai/pm-case-redo-openai-s-strategy
+OpenAI,PM product sense: metrics and data outage,Product,Phone screen; Onsite,0,,none,https://justinterviewed.com/companies/openai/pm-product-sense-metrics-and-data-outage
+OpenAI,PM take-home: roadmap prioritization,Product,Take-home,0,,none,https://justinterviewed.com/companies/openai/pm-take-home-roadmap-prioritization
+OpenAI,Process out-of-order events,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/openai/process-out-of-order-events
+OpenAI,Recover letter order from sorted words,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/openai/recover-letter-order-from-sorted-words
+OpenAI,Resumable iterator with saved state,Coding,Onsite coding; Phone screen,0,,none,https://justinterviewed.com/companies/openai/resumable-iterator-with-saved-state
+OpenAI,Review experiment assignment code,Data science,Phone screen,0,,none,https://justinterviewed.com/companies/openai/review-experiment-assignment-code
+OpenAI,Rolling event counts over time windows,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/openai/rolling-event-counts-over-time-windows
+OpenAI,Spreadsheet cells that depend on other cells,Coding,,0,,none,https://justinterviewed.com/companies/openai/spreadsheet-cells-that-depend-on-other-cells
+OpenAI,Streaming token renderer with rollbacks,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/openai/streaming-token-renderer-with-rollbacks
+OpenAI,Tensor-parallel MLP forward and gradients,ML,Onsite coding,0,,none,https://justinterviewed.com/companies/openai/tensor-parallel-mlp-forward-and-gradients
+OpenAI,Time-based key-value store,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/openai/time-based-key-value-store
+OpenAI,Timed refactor and fix of existing code,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/openai/timed-refactor-and-fix-of-existing-code
+OpenAI,TPM scenario: competing cross-functional demands,Program,Behavioral,0,,none,https://justinterviewed.com/companies/openai/tpm-scenario-competing-cross-functional-demands
+Anthropic,"Crawl a site, then crawl it concurrently",Coding,Phone screen; Onsite coding,11,2026-12,members,https://justinterviewed.com/companies/anthropic/crawl-a-site-then-crawl-it-concurrently
+Anthropic,Build a trace timeline from sampled call stacks,Coding,Onsite coding; Phone screen,9,2026-12,free,https://justinterviewed.com/companies/anthropic/build-a-trace-timeline-from-sampled-call-stacks
+Anthropic,Design an inference API,System design,System design,9,2026-12,members,https://justinterviewed.com/companies/anthropic/design-an-inference-api
+Anthropic,Process a batch of images in parallel,Coding,Phone screen; Onsite coding,9,2026-12,members,https://justinterviewed.com/companies/anthropic/process-a-batch-of-images-in-parallel
+Anthropic,Why Anthropic and mission questions,Behavioral,Behavioral; Phone screen,9,2026-12,none,https://justinterviewed.com/companies/anthropic/why-anthropic-and-mission-questions
+Anthropic,Review a design doc for an inference service,System design,Phone screen; System design,7,2026-12,none,https://justinterviewed.com/companies/anthropic/review-a-design-doc-for-an-inference-service
+Anthropic,Review an AI-written pull request,Coding,Take-home; Onsite coding; AI-assisted coding,6,2026-12,members,https://justinterviewed.com/companies/anthropic/review-an-ai-written-pull-request
+Anthropic,"Fair coin from a biased coin, then uniform 1..n",Coding,Phone screen,3,2026-12,members,https://justinterviewed.com/companies/anthropic/fair-coin-from-a-biased-coin-then-uniform-1-n
+Anthropic,Hiring manager round,Behavioral,Behavioral,2,2026-12,none,https://justinterviewed.com/companies/anthropic/hiring-manager-round
+Anthropic,Design a prompt playground,System design,System design,4,2026-11,members,https://justinterviewed.com/companies/anthropic/design-a-prompt-playground
+Anthropic,API onboarding friction take-home,Product,Take-home,1,2026-11,none,https://justinterviewed.com/companies/anthropic/api-onboarding-friction-take-home
+Anthropic,Design a distributed task scheduler,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/anthropic/design-a-distributed-task-scheduler
+Anthropic,Reliable streaming message ingestion,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/anthropic/reliable-streaming-message-ingestion
+Anthropic,Tokenize and rebuild text with no word breaks,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/anthropic/tokenize-and-rebuild-text-with-no-word-breaks
+Anthropic,Culture and safety behavioral round,Behavioral,Behavioral,7,2026-10,none,https://justinterviewed.com/companies/anthropic/culture-and-safety-behavioral-round
+Anthropic,Design a 1:1 chat system,System design,System design,4,2026-10,members,https://justinterviewed.com/companies/anthropic/design-a-1-1-chat-system
+Anthropic,Improve an LLM agent's tools and prompt,Coding,Agent coding; Phone screen; Onsite coding,4,2026-10,none,https://justinterviewed.com/companies/anthropic/improve-an-llm-agent-s-tools-and-prompt
+Anthropic,Front end: hashtag selector with autocomplete,Coding,Phone screen,1,2026-10,none,https://justinterviewed.com/companies/anthropic/front-end-hashtag-selector-with-autocomplete
+Anthropic,Notebook task built on a class hierarchy,Coding,Phone screen,1,2026-10,none,https://justinterviewed.com/companies/anthropic/notebook-task-built-on-a-class-hierarchy
+Anthropic,Product-focused design in a shared doc,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/anthropic/product-focused-design-in-a-shared-doc
+Anthropic,Find duplicate files at scale,Coding,Phone screen; Onsite coding,7,2026-09,members,https://justinterviewed.com/companies/anthropic/find-duplicate-files-at-scale
+Anthropic,Bank accounts with held transfers and merges,Coding,Online assessment,5,2026-09,members,https://justinterviewed.com/companies/anthropic/bank-accounts-with-held-transfers-and-merges
+Anthropic,Memoizing LRU cache that survives a crash,Coding,Onsite coding; Phone screen,4,2026-09,members,https://justinterviewed.com/companies/anthropic/memoizing-lru-cache-that-survives-a-crash
+Anthropic,Mode and median across machines,Coding,Onsite coding; Phone screen,3,2026-09,members,https://justinterviewed.com/companies/anthropic/mode-and-median-across-machines
+Anthropic,Design a telemetry ingestion pipeline,System design,System design,2,2026-09,none,https://justinterviewed.com/companies/anthropic/design-a-telemetry-ingestion-pipeline
+Anthropic,Estimate matmul speed with a roofline model,ML,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/anthropic/estimate-matmul-speed-with-a-roofline-model
+Anthropic,Ship model weights to a GPU fleet,System design,System design,5,2026-08,members,https://justinterviewed.com/companies/anthropic/ship-model-weights-to-a-gpu-fleet
+Anthropic,"Task lists with priorities, quotas and expiry",Coding,Online assessment,3,2026-08,members,https://justinterviewed.com/companies/anthropic/task-lists-with-priorities-quotas-and-expiry
+Anthropic,Walk through a past project,Behavioral,Behavioral; Onsite coding,2,2026-08,none,https://justinterviewed.com/companies/anthropic/walk-through-a-past-project
+Anthropic,Debug a GRPO training step,ML,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/anthropic/debug-a-grpo-training-step
+Anthropic,Design a model-serving request router,System design,System design,1,2026-08,none,https://justinterviewed.com/companies/anthropic/design-a-model-serving-request-router
+Anthropic,EM behavioral under pressure,Behavioral,Behavioral,1,2026-08,none,https://justinterviewed.com/companies/anthropic/em-behavioral-under-pressure
+Anthropic,LLM-based classifier screen,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/anthropic/llm-based-classifier-screen
+Anthropic,"Recipe manager with search, users and versions",Coding,Online assessment,5,2026-06,members,https://justinterviewed.com/companies/anthropic/recipe-manager-with-search-users-and-versions
+Anthropic,Step-by-step DNS name resolver,Coding,Online assessment,3,2026-06,none,https://justinterviewed.com/companies/anthropic/step-by-step-dns-name-resolver
+Anthropic,Fellows take-home: an open research question,ML,Take-home,1,2026-06,none,https://justinterviewed.com/companies/anthropic/fellows-take-home-an-open-research-question
+Anthropic,Mix datasets by weight into resumable batches,Coding,System design,1,2026-06,none,https://justinterviewed.com/companies/anthropic/mix-datasets-by-weight-into-resumable-batches
+Anthropic,Simulate a cloud file storage service,Coding,Online assessment,2,2026-05,none,https://justinterviewed.com/companies/anthropic/simulate-a-cloud-file-storage-service
+Anthropic,"Track workers' office time, promotions and double pay",Coding,Online assessment,2,2026-05,none,https://justinterviewed.com/companies/anthropic/track-workers-office-time-promotions-and-double-pay
+Anthropic,Greedy tokenizer over a vocabulary,Coding,Phone screen,1,2025-02,members,https://justinterviewed.com/companies/anthropic/greedy-tokenizer-over-a-vocabulary
+Anthropic,Attention with einsum,ML,Onsite coding,0,,none,https://justinterviewed.com/companies/anthropic/attention-with-einsum
+Anthropic,Design a wallet payments flow,System design,System design,0,,none,https://justinterviewed.com/companies/anthropic/design-a-wallet-payments-flow
+Anthropic,Design an in-memory database with indexes,System design,System design,0,,none,https://justinterviewed.com/companies/anthropic/design-an-in-memory-database-with-indexes
+Anthropic,Find the infinite loop in a boot program,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/anthropic/find-the-infinite-loop-in-a-boot-program
+Anthropic,LLM token usage cost calculator,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/anthropic/llm-token-usage-cost-calculator
+Anthropic,Merge many sorted lists,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/anthropic/merge-many-sorted-lists
+Anthropic,ML design as a client role-play,ML,ML design,0,,none,https://justinterviewed.com/companies/anthropic/ml-design-as-a-client-role-play
+Anthropic,ML experiment config system,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/anthropic/ml-experiment-config-system
+Anthropic,Model harness and prompt cache questions,ML,Phone screen,0,,none,https://justinterviewed.com/companies/anthropic/model-harness-and-prompt-cache-questions
+Anthropic,Model sharding cost estimation,ML,System design,0,,none,https://justinterviewed.com/companies/anthropic/model-sharding-cost-estimation
+Anthropic,Network debugging role-play,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/anthropic/network-debugging-role-play
+Anthropic,Prompt and eval design,ML,Onsite coding; ML design,0,,none,https://justinterviewed.com/companies/anthropic/prompt-and-eval-design
+Anthropic,Take-home: double descent study,ML,Take-home,0,,none,https://justinterviewed.com/companies/anthropic/take-home-double-descent-study
+Anthropic,Take-home: kernel optimization,Coding,Take-home,0,,none,https://justinterviewed.com/companies/anthropic/take-home-kernel-optimization
+Anthropic,Take-home: ML study,ML,Take-home,0,,none,https://justinterviewed.com/companies/anthropic/take-home-ml-study
+Anthropic,Walk a file tree and match files,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/anthropic/walk-a-file-tree-and-match-files
+Stripe,Design a ledger,System design,System design,5,2026-12,none,https://justinterviewed.com/companies/stripe/design-a-ledger
+Stripe,"Accounts, users and roles",Coding,Phone screen,2,2026-12,members,https://justinterviewed.com/companies/stripe/accounts-users-and-roles
+Stripe,AI-assisted: route payments to partner banks,Coding,AI-assisted coding,2,2026-12,none,https://justinterviewed.com/companies/stripe/ai-assisted-route-payments-to-partner-banks
+Stripe,Bug squash: Python SQL toolkit,Coding,Onsite coding,2,2026-12,none,https://justinterviewed.com/companies/stripe/bug-squash-python-sql-toolkit
+Stripe,Month calendar without date libraries,Coding,Onsite coding; Phone screen,2,2026-12,members,https://justinterviewed.com/companies/stripe/month-calendar-without-date-libraries
+Stripe,Bug squash: unnamed library,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/stripe/bug-squash-unnamed-library
+Stripe,Accept and block rules for transactions,Coding,Onsite coding; AI-assisted coding,12,2026-11,members,https://justinterviewed.com/companies/stripe/accept-and-block-rules-for-transactions
+Stripe,Bug squash: template engine library,Coding,Bug squash; Onsite coding,12,2026-11,members,https://justinterviewed.com/companies/stripe/bug-squash-template-engine-library
+Stripe,Integration: bike map API,Coding,Onsite coding; Integration,12,2026-11,members,https://justinterviewed.com/companies/stripe/integration-bike-map-api
+Stripe,Match payments to invoices,Coding,Onsite coding; Phone screen; Integration,10,2026-11,none,https://justinterviewed.com/companies/stripe/match-payments-to-invoices
+Stripe,Route requests to the nearest healthy datacenter,Coding,Online assessment,8,2026-11,members,https://justinterviewed.com/companies/stripe/route-requests-to-the-nearest-healthy-datacenter
+Stripe,Find deployable time windows in a week,Coding,Online assessment,6,2026-11,members,https://justinterviewed.com/companies/stripe/find-deployable-time-windows-in-a-week
+Stripe,Bill chat usage under two pricing plans,Coding,Online assessment,5,2026-11,none,https://justinterviewed.com/companies/stripe/bill-chat-usage-under-two-pricing-plans
+Stripe,Find merchants that belong together,Coding,Onsite coding; Phone screen,5,2026-11,members,https://justinterviewed.com/companies/stripe/find-merchants-that-belong-together
+Stripe,Print a task hierarchy from records,Coding,Onsite coding; Phone screen,5,2026-11,members,https://justinterviewed.com/companies/stripe/print-a-task-hierarchy-from-records
+Stripe,Bug squash: validation library,Coding,Bug squash,4,2026-11,members,https://justinterviewed.com/companies/stripe/bug-squash-validation-library
+Stripe,Split charges between gift cards and a credit card,Coding,Online assessment,4,2026-11,members,https://justinterviewed.com/companies/stripe/split-charges-between-gift-cards-and-a-credit-card
+Stripe,Behavioral and hiring manager round,Behavioral,Behavioral,3,2026-11,none,https://justinterviewed.com/companies/stripe/behavioral-and-hiring-manager-round
+Stripe,Design a feature flag system,System design,System design,3,2026-11,none,https://justinterviewed.com/companies/stripe/design-a-feature-flag-system
+Stripe,Fees per transaction from a CSV,Coding,Phone screen,3,2026-11,none,https://justinterviewed.com/companies/stripe/fees-per-transaction-from-a-csv
+Stripe,Group transactions into payout days,Coding,Phone screen,3,2026-11,none,https://justinterviewed.com/companies/stripe/group-transactions-into-payout-days
+Stripe,Process each logical request once,Coding,Integration,3,2026-11,none,https://justinterviewed.com/companies/stripe/process-each-logical-request-once
+Stripe,ML integration: tabular dataset end to end,ML,ML design; Integration,2,2026-11,none,https://justinterviewed.com/companies/stripe/ml-integration-tabular-dataset-end-to-end
+Stripe,Reserve amount for merchant payouts,Coding,Onsite coding; Phone screen,2,2026-11,members,https://justinterviewed.com/companies/stripe/reserve-amount-for-merchant-payouts
+Stripe,AI-assisted: a four-part currency task,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/stripe/ai-assisted-a-four-part-currency-task
+Stripe,Bug squash: Flow to TypeScript port,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/stripe/bug-squash-flow-to-typescript-port
+Stripe,Bug squash: jackson-core,Coding,Bug squash,1,2026-11,none,https://justinterviewed.com/companies/stripe/bug-squash-jackson-core
+Stripe,Design promotion codes for checkout,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/stripe/design-promotion-codes-for-checkout
+Stripe,Group accounts that share metadata,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/stripe/group-accounts-that-share-metadata
+Stripe,Notification service with preferences and retries,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/stripe/notification-service-with-preferences-and-retries
+Stripe,React user list filter,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/stripe/react-user-list-filter
+Stripe,Value a brokerage account from its trades,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/stripe/value-a-brokerage-account-from-its-trades
+Stripe,When to send subscription emails,Coding,Onsite coding; Online assessment,8,2026-10,free,https://justinterviewed.com/companies/stripe/when-to-send-subscription-emails
+Stripe,Raise and clear alerts from error logs,Coding,Online assessment,6,2026-10,none,https://justinterviewed.com/companies/stripe/raise-and-clear-alerts-from-error-logs
+Stripe,Bug squash: HTTP requests library,Coding,Bug squash; Onsite coding,4,2026-10,none,https://justinterviewed.com/companies/stripe/bug-squash-http-requests-library
+Stripe,"KYC checks on business records, step by step",Coding,Phone screen,3,2026-10,members,https://justinterviewed.com/companies/stripe/kyc-checks-on-business-records-step-by-step
+Stripe,"Priority scheduling, then currency conversion",Coding,Onsite coding,2,2026-10,none,https://justinterviewed.com/companies/stripe/priority-scheduling-then-currency-conversion
+Stripe,Recruiter screen questions,Behavioral,Behavioral,1,2026-10,none,https://justinterviewed.com/companies/stripe/recruiter-screen-questions
+Stripe,Review a real pull request,Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/stripe/review-a-real-pull-request
+Stripe,Account balances with settlement delays,Coding,Online assessment,1,2026-09,members,https://justinterviewed.com/companies/stripe/account-balances-with-settlement-delays
+Stripe,Compare account balances across two files,Coding,Phone screen,1,2026-09,members,https://justinterviewed.com/companies/stripe/compare-account-balances-across-two-files
+Stripe,Move payments through approve and capture states,Coding,Online assessment,1,2026-09,none,https://justinterviewed.com/companies/stripe/move-payments-through-approve-and-capture-states
+Stripe,Sales mock discovery call,Sales,Behavioral,1,2026-09,none,https://justinterviewed.com/companies/stripe/sales-mock-discovery-call
+Stripe,Bug squash: SnakeYAML,Coding,Onsite coding; Bug squash,2,2026-08,none,https://justinterviewed.com/companies/stripe/bug-squash-snakeyaml
+Stripe,Design dispatch of responders to incidents,System design,System design,2,2026-08,none,https://justinterviewed.com/companies/stripe/design-dispatch-of-responders-to-incidents
+Stripe,DS predictive modeling take-home,Data science,Take-home,2,2026-08,none,https://justinterviewed.com/companies/stripe/ds-predictive-modeling-take-home
+Stripe,Order shipping cost with tiered rates,Coding,Onsite coding; Phone screen,2,2026-08,none,https://justinterviewed.com/companies/stripe/order-shipping-cost-with-tiered-rates
+Stripe,Reviewer assignment from git diff,Coding,Onsite coding; Integration,2,2026-08,none,https://justinterviewed.com/companies/stripe/reviewer-assignment-from-git-diff
+Stripe,Account availability scheduler,Coding,Onsite coding,1,2026-08,members,https://justinterviewed.com/companies/stripe/account-availability-scheduler
+Stripe,Bug squash: Java JSON library,Coding,Bug squash,1,2026-08,none,https://justinterviewed.com/companies/stripe/bug-squash-java-json-library
+Stripe,Design a metrics monitoring system,System design,System design,1,2026-08,none,https://justinterviewed.com/companies/stripe/design-a-metrics-monitoring-system
+Stripe,Merchant lending product case,Data science,Behavioral,1,2026-08,none,https://justinterviewed.com/companies/stripe/merchant-lending-product-case
+Stripe,Multi-step React form with validation,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/stripe/multi-step-react-form-with-validation
+Stripe,Passport number validation form,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/stripe/passport-number-validation-form
+Stripe,SQL ETL case,Data science,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/stripe/sql-etl-case
+Stripe,Score merchants for fraud from their transactions,Coding,Phone screen; Online assessment,2,2026-07,none,https://justinterviewed.com/companies/stripe/score-merchants-for-fraud-from-their-transactions
+Stripe,Find users linked through shared devices and cards,Coding,Online assessment,1,2026-05,none,https://justinterviewed.com/companies/stripe/find-users-linked-through-shared-devices-and-cards
+Stripe,ML design: fraud detection,ML,ML design,1,2026-05,none,https://justinterviewed.com/companies/stripe/ml-design-fraud-detection
+Stripe,Join two CSV files on a named column,Coding,Online assessment,2,2026-04,members,https://justinterviewed.com/companies/stripe/join-two-csv-files-on-a-named-column
+Stripe,Cheapest route through layers of factories,Coding,Phone screen,1,2026-04,none,https://justinterviewed.com/companies/stripe/cheapest-route-through-layers-of-factories
+Stripe,Half-hour slots from weekly working hours,Coding,Phone screen,1,2026-04,members,https://justinterviewed.com/companies/stripe/half-hour-slots-from-weekly-working-hours
+Stripe,Balance notebook connections across servers,Coding,Online assessment,3,2026-02,members,https://justinterviewed.com/companies/stripe/balance-notebook-connections-across-servers
+Stripe,Abbreviate the parts of a path,Coding,Onsite coding,1,2026-02,members,https://justinterviewed.com/companies/stripe/abbreviate-the-parts-of-a-path
+Stripe,Validate business data rows with your own tests,Coding,Phone screen,1,2026-02,none,https://justinterviewed.com/companies/stripe/validate-business-data-rows-with-your-own-tests
+Stripe,Integration: chain of API calls,Coding,Integration,2,2025-11,none,https://justinterviewed.com/companies/stripe/integration-chain-of-api-calls
+Stripe,Settle account balances between parties,Coding,Onsite coding,1,2025-11,none,https://justinterviewed.com/companies/stripe/settle-account-balances-between-parties
+Stripe,Accept-Language header matching,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/accept-language-header-matching
+Stripe,Aggregate receivables,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/aggregate-receivables
+Stripe,Analyst estimation case,Analytics,Behavioral,0,,none,https://justinterviewed.com/companies/stripe/analyst-estimation-case
+Stripe,Annual communications plan case,Product,Take-home,0,,none,https://justinterviewed.com/companies/stripe/annual-communications-plan-case
+Stripe,Checkout session funnel from events,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/stripe/checkout-session-funnel-from-events
+Stripe,Design a ticketing system,System design,System design,0,,none,https://justinterviewed.com/companies/stripe/design-a-ticketing-system
+Stripe,Design a video channel feature,System design,System design,0,,none,https://justinterviewed.com/companies/stripe/design-a-video-channel-feature
+Stripe,Design an ATM for an international airport,Product,Behavioral,0,,none,https://justinterviewed.com/companies/stripe/design-an-atm-for-an-international-airport
+Stripe,Design an e-signature service,System design,System design,0,,none,https://justinterviewed.com/companies/stripe/design-an-e-signature-service
+Stripe,Design at-least-once webhook delivery,System design,System design,0,,none,https://justinterviewed.com/companies/stripe/design-at-least-once-webhook-delivery
+Stripe,Design real-time payments without duplicate charges,System design,System design,0,,none,https://justinterviewed.com/companies/stripe/design-real-time-payments-without-duplicate-charges
+Stripe,"Designer portfolio, exercise and app critique",Design,Behavioral,0,,none,https://justinterviewed.com/companies/stripe/designer-portfolio-exercise-and-app-critique
+Stripe,Draw characters from a bitmap font,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/draw-characters-from-a-bitmap-font
+Stripe,DS case: classical ML model plus product metrics,ML,ML design,0,,none,https://justinterviewed.com/companies/stripe/ds-case-classical-ml-model-plus-product-metrics
+Stripe,DS product case: diagnose and expand a merchant product,Data science,Take-home,0,,none,https://justinterviewed.com/companies/stripe/ds-product-case-diagnose-and-expand-a-merchant-product
+Stripe,EM cross-team conflict,Behavioral,Behavioral,0,,none,https://justinterviewed.com/companies/stripe/em-cross-team-conflict
+Stripe,Forecast loss from past loss histograms,ML,ML design,0,,none,https://justinterviewed.com/companies/stripe/forecast-loss-from-past-loss-histograms
+Stripe,Fraud rules over authorizations,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/stripe/fraud-rules-over-authorizations
+Stripe,Go-to-market strategy for a new country,Product,Take-home,0,,none,https://justinterviewed.com/companies/stripe/go-to-market-strategy-for-a-new-country
+Stripe,Improve developer onboarding,Product,Behavioral,0,,none,https://justinterviewed.com/companies/stripe/improve-developer-onboarding
+Stripe,Inventory stock management,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/inventory-stock-management
+Stripe,Metrics and segmentation for the platform product,Analytics,Behavioral,0,,none,https://justinterviewed.com/companies/stripe/metrics-and-segmentation-for-the-platform-product
+Stripe,Mock user database with create and update APIs,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/mock-user-database-with-create-and-update-apis
+Stripe,Multi-part CSV-style string parsing,Coding,Phone screen; Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/multi-part-csv-style-string-parsing
+Stripe,Network design and fundamentals,System design,System design,0,,none,https://justinterviewed.com/companies/stripe/network-design-and-fundamentals
+Stripe,Payment retry service take-home,Coding,Take-home,0,,none,https://justinterviewed.com/companies/stripe/payment-retry-service-take-home
+Stripe,Payments API scenario assignment,Coding,Take-home; Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/payments-api-scenario-assignment
+Stripe,PM product sense: improve a product for a user group,Product,Behavioral,0,,none,https://justinterviewed.com/companies/stripe/pm-product-sense-improve-a-product-for-a-user-group
+Stripe,Rate limiter with multiple rules,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/rate-limiter-with-multiple-rules
+Stripe,Reply to customer support emails task,Support,Take-home,0,,none,https://justinterviewed.com/companies/stripe/reply-to-customer-support-emails-task
+Stripe,Sales data trends take-home,Analytics,Take-home,0,,none,https://justinterviewed.com/companies/stripe/sales-data-trends-take-home
+Stripe,Server uptime tracking,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/server-uptime-tracking
+Stripe,SQL 7-day rolling average,SQL,Phone screen,0,,none,https://justinterviewed.com/companies/stripe/sql-7-day-rolling-average
+Stripe,SQL with rank functions and CTEs,SQL,Phone screen,0,,none,https://justinterviewed.com/companies/stripe/sql-with-rank-functions-and-ctes
+Stripe,Store closing time penalty,Coding,Onsite coding,0,,none,https://justinterviewed.com/companies/stripe/store-closing-time-penalty
+Stripe,Stripe business model case,Finance,Take-home,0,,none,https://justinterviewed.com/companies/stripe/stripe-business-model-case
+Stripe,Support scenario plus data analysis take-home,Support,Take-home,0,,none,https://justinterviewed.com/companies/stripe/support-scenario-plus-data-analysis-take-home
+Stripe,Transaction data object manipulation,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/stripe/transaction-data-object-manipulation
+Stripe,Transaction fraud checks,Coding,Phone screen,0,,none,https://justinterviewed.com/companies/stripe/transaction-fraud-checks
+Stripe,Which customers get a new feature,Analytics,Behavioral,0,,none,https://justinterviewed.com/companies/stripe/which-customers-get-a-new-feature
+Stripe,Written task: email and agenda for an undocumented process,Analytics,Take-home,0,,none,https://justinterviewed.com/companies/stripe/written-task-email-and-agenda-for-an-undocumented-process
+Databricks,Key-value store that reports its own load,Coding,Phone screen; Onsite coding,6,2026-11,members,https://justinterviewed.com/companies/databricks/key-value-store-that-reports-its-own-load
+Databricks,Thread-safe durable log writer,Coding,Onsite coding; System design,9,2026-10,free,https://justinterviewed.com/companies/databricks/thread-safe-durable-log-writer
+Databricks,Design an online bookstore,System design,System design,6,2026-10,none,https://justinterviewed.com/companies/databricks/design-an-online-bookstore
+Databricks,Fastest commute on a grid by transport mode,Coding,Phone screen,5,2026-10,members,https://justinterviewed.com/companies/databricks/fastest-commute-on-a-grid-by-transport-mode
+Databricks,Tic-tac-toe on any board size,Coding,Onsite coding,5,2026-10,members,https://justinterviewed.com/companies/databricks/tic-tac-toe-on-any-board-size
+Databricks,Design a team chat app,System design,System design,4,2026-10,none,https://justinterviewed.com/companies/databricks/design-a-team-chat-app
+Databricks,Path between two nodes of a Fibonacci-shaped tree,Coding,Onsite coding; Phone screen,3,2026-10,members,https://justinterviewed.com/companies/databricks/path-between-two-nodes-of-a-fibonacci-shaped-tree
+Databricks,Customer revenue with referral credit,Coding,Onsite coding; Phone screen,5,2026-09,members,https://justinterviewed.com/companies/databricks/customer-revenue-with-referral-credit
+Databricks,Cheapest way to encrypt a file tree,Coding,Onsite coding; Phone screen,2,2026-09,none,https://justinterviewed.com/companies/databricks/cheapest-way-to-encrypt-a-file-tree
+Databricks,Allow or deny IPs from ordered CIDR rules,Coding,Phone screen; Onsite coding,4,2026-08,members,https://justinterviewed.com/companies/databricks/allow-or-deny-ips-from-ordered-cidr-rules
+Databricks,Earliest substring that is a rearrangement of a pattern,Coding,Phone screen,3,2026-08,members,https://justinterviewed.com/companies/databricks/earliest-substring-that-is-a-rearrangement-of-a-pattern
+Databricks,ML design: detect harmful LLM output,ML,ML design,3,2026-08,none,https://justinterviewed.com/companies/databricks/ml-design-detect-harmful-llm-output
+Databricks,Run-length and bit-packing encoder and decoder,Coding,Onsite coding; Phone screen; System design,3,2026-08,none,https://justinterviewed.com/companies/databricks/run-length-and-bit-packing-encoder-and-decoder
+Databricks,Delete one position from a string given as index ranges,Coding,Onsite coding,2,2026-08,members,https://justinterviewed.com/companies/databricks/delete-one-position-from-a-string-given-as-index-ranges
+Databricks,Route database calls through circuit breakers,Coding,Phone screen,2,2026-08,members,https://justinterviewed.com/companies/databricks/route-database-calls-through-circuit-breakers
+Databricks,In-memory key-value cache with a write-ahead log,Coding,System design; Onsite coding,4,2026-07,none,https://justinterviewed.com/companies/databricks/in-memory-key-value-cache-with-a-write-ahead-log
+Databricks,Design a shared music playlist,System design,System design,3,2026-07,none,https://justinterviewed.com/companies/databricks/design-a-shared-music-playlist
+Databricks,Set whose iterators see a frozen snapshot,Coding,Phone screen; Onsite coding,3,2026-07,members,https://justinterviewed.com/companies/databricks/set-whose-iterators-see-a-frozen-snapshot
+Databricks,Join node groups with uniformly random edges,Coding,Phone screen,2,2026-05,members,https://justinterviewed.com/companies/databricks/join-node-groups-with-uniformly-random-edges
+Databricks,Design a distributed file system,System design,System design,1,2026-05,none,https://justinterviewed.com/companies/databricks/design-a-distributed-file-system
+Databricks,"Write one string as ranges of another, then delete a character",Coding,Onsite coding,1,2026-05,none,https://justinterviewed.com/companies/databricks/write-one-string-as-ranges-of-another-then-delete-a-character
+Databricks,Array with deferred element-wise operations,Coding,Onsite coding,3,2026-04,none,https://justinterviewed.com/companies/databricks/array-with-deferred-element-wise-operations
+Databricks,Linear regression by gradient descent from scratch,ML,Onsite coding,2,2026-04,none,https://justinterviewed.com/companies/databricks/linear-regression-by-gradient-descent-from-scratch
+Databricks,Design a stock trading service over a broker API,System design,System design,1,2026-04,none,https://justinterviewed.com/companies/databricks/design-a-stock-trading-service-over-a-broker-api
+Databricks,Run jobs made of dependent tasks,Coding,Onsite coding,1,2026-04,none,https://justinterviewed.com/companies/databricks/run-jobs-made-of-dependent-tasks
+Databricks,Optimize a SQL query plan tree,Coding,Onsite coding,1,2026-01,none,https://justinterviewed.com/companies/databricks/optimize-a-sql-query-plan-tree
+xAI,Speed up decoding by drafting from the original code,ML,,1,2026-10,none,https://justinterviewed.com/companies/xai/speed-up-decoding-by-drafting-from-the-original-code
+xAI,In-memory key-value store,Coding,System design; Online assessment,3,2026-04,none,https://justinterviewed.com/companies/xai/in-memory-key-value-store
+xAI,Iterator that can save and restore its position,Coding,Onsite coding,1,2026-04,none,https://justinterviewed.com/companies/xai/iterator-that-can-save-and-restore-its-position
+xAI,"Matrix multiply across devices, data parallel and sharded",ML,,1,2026-04,none,https://justinterviewed.com/companies/xai/matrix-multiply-across-devices-data-parallel-and-sharded
+xAI,Token bucket rate limiter,Coding,Onsite coding,1,2026-04,none,https://justinterviewed.com/companies/xai/token-bucket-rate-limiter
+xAI,Design notifications for new posts,System design,System design,1,2026-03,none,https://justinterviewed.com/companies/xai/design-notifications-for-new-posts
+xAI,Flatten and rebuild nested containers,Coding,Phone screen,1,2026-02,members,https://justinterviewed.com/companies/xai/flatten-and-rebuild-nested-containers
+xAI,Least-recently-used cache variant,Coding,Phone screen,1,2026-02,none,https://justinterviewed.com/companies/xai/least-recently-used-cache-variant
+xAI,Take-home: insights service for social posts,Coding,Take-home; Online assessment,4,2026-01,free,https://justinterviewed.com/companies/xai/take-home-insights-service-for-social-posts
+xAI,Rate limiter for incoming and outgoing calls,System design,System design; Online assessment; Take-home,3,2026-01,none,https://justinterviewed.com/companies/xai/rate-limiter-for-incoming-and-outgoing-calls
+xAI,Sort integers with multiple threads,Coding,Phone screen,3,2026-01,none,https://justinterviewed.com/companies/xai/sort-integers-with-multiple-threads
+xAI,Most distinct values after small shifts,Coding,,2,2026-01,none,https://justinterviewed.com/companies/xai/most-distinct-values-after-small-shifts
+xAI,"Processes versus threads, plus a past project",Behavioral,Phone screen,2,2026-01,none,https://justinterviewed.com/companies/xai/processes-versus-threads-plus-a-past-project
+xAI,Checkers game backend,Coding,Onsite coding,1,2026-01,none,https://justinterviewed.com/companies/xai/checkers-game-backend
+xAI,Generate an hour-long film with agents,ML,Phone screen,1,2026-01,none,https://justinterviewed.com/companies/xai/generate-an-hour-long-film-with-agents
+xAI,k-th value in each window of a stream,Coding,Onsite coding,1,2026-01,none,https://justinterviewed.com/companies/xai/k-th-value-in-each-window-of-a-stream
+xAI,Total listening time per live audio room,Coding,Onsite coding,1,2026-01,members,https://justinterviewed.com/companies/xai/total-listening-time-per-live-audio-room
+xAI,Batched decoding with a refilling queue,ML,,1,2025-12,none,https://justinterviewed.com/companies/xai/batched-decoding-with-a-refilling-queue
+xAI,Find faulty machines with group tests,Coding,,1,2025-12,none,https://justinterviewed.com/companies/xai/find-faulty-machines-with-group-tests
+xAI,Fix a race in concurrent deposits,Coding,Phone screen,1,2025-11,members,https://justinterviewed.com/companies/xai/fix-a-race-in-concurrent-deposits
+Uber,Design validation and retry for a multi-step LLM pipeline,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/uber/design-validation-and-retry-for-a-multi-step-llm-pipeline
+Uber,Multi-floor parking lot classes,Coding,Phone screen; Onsite coding,5,2026-10,members,https://justinterviewed.com/companies/uber/multi-floor-parking-lot-classes
+Uber,Locate robots from distances to blockers,Coding,Phone screen,4,2026-10,free,https://justinterviewed.com/companies/uber/locate-robots-from-distances-to-blockers
+Uber,Meeting rooms and bookings,Coding,Phone screen; Onsite coding,3,2026-10,none,https://justinterviewed.com/companies/uber/meeting-rooms-and-bookings
+Uber,Minimize a black-box convex function,ML,Phone screen,2,2026-10,none,https://justinterviewed.com/companies/uber/minimize-a-black-box-convex-function
+Uber,Serialize and rebuild a tree,Coding,Onsite coding; Phone screen,2,2026-10,members,https://justinterviewed.com/companies/uber/serialize-and-rebuild-a-tree
+Uber,Count islands as land is added,Coding,Phone screen; Onsite coding,4,2026-09,none,https://justinterviewed.com/companies/uber/count-islands-as-land-is-added
+Uber,Robot route through charging stations,Coding,Phone screen,2,2026-09,members,https://justinterviewed.com/companies/uber/robot-route-through-charging-stations
+Uber,Sorted squares of a sorted array,Coding,Onsite coding; Phone screen,2,2026-09,none,https://justinterviewed.com/companies/uber/sorted-squares-of-a-sorted-array
+Uber,Shortest increasing path to a value in a grid,Coding,Onsite coding,1,2026-09,members,https://justinterviewed.com/companies/uber/shortest-increasing-path-to-a-value-in-a-grid
+Uber,Closest K points to a location,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/uber/closest-k-points-to-a-location
+Uber,Design a nearby-driver lookup service,System design,System design,1,2026-08,none,https://justinterviewed.com/companies/uber/design-a-nearby-driver-lookup-service
+Uber,"Navigate a file system with mkdir, pwd and cd",Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/uber/navigate-a-file-system-with-mkdir-pwd-and-cd
+Uber,Reveal cells in a minesweeper board,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/uber/reveal-cells-in-a-minesweeper-board
+Uber,First visitor seen only once,Coding,Onsite coding; Phone screen,3,2026-07,none,https://justinterviewed.com/companies/uber/first-visitor-seen-only-once
+Uber,Longest subarray within a difference limit,Coding,Phone screen; Onsite coding,2,2026-07,none,https://justinterviewed.com/companies/uber/longest-subarray-within-a-difference-limit
+Uber,Design stock price alerts,System design,System design,1,2026-07,none,https://justinterviewed.com/companies/uber/design-stock-price-alerts
+Uber,Event counter over a time window,Coding,Onsite coding,1,2026-07,none,https://justinterviewed.com/companies/uber/event-counter-over-a-time-window
+Uber,Find a word in a letter grid,Coding,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/uber/find-a-word-in-a-letter-grid
+Uber,Spend a budget to speed up a chain of services,Coding,Online assessment,5,2026-06,none,https://justinterviewed.com/companies/uber/spend-a-budget-to-speed-up-a-chain-of-services
+Uber,Fewest triggers to clear chain-reacting points,Coding,Online assessment,4,2026-06,none,https://justinterviewed.com/companies/uber/fewest-triggers-to-clear-chain-reacting-points
+Uber,Evaluate nested add and subtract calls,Coding,Onsite coding; Phone screen,3,2026-06,members,https://justinterviewed.com/companies/uber/evaluate-nested-add-and-subtract-calls
+Uber,Implement a thread-safe rate limiter,Coding,Onsite coding,3,2026-06,members,https://justinterviewed.com/companies/uber/implement-a-thread-safe-rate-limiter
+Uber,Build a quadtree from a grid and back,Coding,Onsite coding; Phone screen,2,2026-06,members,https://justinterviewed.com/companies/uber/build-a-quadtree-from-a-grid-and-back
+Uber,Design a chat messenger,System design,System design,2,2026-06,none,https://justinterviewed.com/companies/uber/design-a-chat-messenger
+Uber,Design rider and driver matching,System design,System design,2,2026-06,none,https://justinterviewed.com/companies/uber/design-rider-and-driver-matching
+Uber,Fewest buses between two stops,Coding,Phone screen; Onsite coding,2,2026-06,none,https://justinterviewed.com/companies/uber/fewest-buses-between-two-stops
+Uber,Check two objects for deep equality,Coding,Onsite coding,1,2026-06,none,https://justinterviewed.com/companies/uber/check-two-objects-for-deep-equality
+Uber,Design an app user-behavior data platform,System design,System design,1,2026-06,none,https://justinterviewed.com/companies/uber/design-an-app-user-behavior-data-platform
+Uber,First column containing a one in a sorted-row matrix,Coding,Phone screen,1,2026-06,none,https://justinterviewed.com/companies/uber/first-column-containing-a-one-in-a-sorted-row-matrix
+Uber,Follow graph where each snapshot returns a version id,Coding,,1,2026-06,members,https://justinterviewed.com/companies/uber/follow-graph-where-each-snapshot-returns-a-version-id
+Uber,Generate a random bingo card,Coding,Onsite coding,1,2026-06,none,https://justinterviewed.com/companies/uber/generate-a-random-bingo-card
+Uber,Maximum of each sliding window,Coding,Onsite coding,1,2026-06,none,https://justinterviewed.com/companies/uber/maximum-of-each-sliding-window
+Uber,Median of two sorted arrays,Coding,Onsite coding,1,2026-06,none,https://justinterviewed.com/companies/uber/median-of-two-sorted-arrays
+Uber,Quadtree for points with range queries,Coding,Onsite coding,1,2026-06,members,https://justinterviewed.com/companies/uber/quadtree-for-points-with-range-queries
+Uber,Rotate a square matrix in place,Coding,Phone screen,1,2026-06,none,https://justinterviewed.com/companies/uber/rotate-a-square-matrix-in-place
+Uber,Split a string into dictionary words,Coding,Onsite coding,1,2026-06,none,https://justinterviewed.com/companies/uber/split-a-string-into-dictionary-words
+Uber,Food delivery cart and pricing engine,Coding,System design; Onsite coding,4,2026-05,none,https://justinterviewed.com/companies/uber/food-delivery-cart-and-pricing-engine
+Uber,Maximize the sum with jumps of one or special primes,Coding,Online assessment,4,2026-05,none,https://justinterviewed.com/companies/uber/maximize-the-sum-with-jumps-of-one-or-special-primes
+Uber,Simulate a tennis bracket by rank,Coding,Phone screen,3,2026-05,members,https://justinterviewed.com/companies/uber/simulate-a-tennis-bracket-by-rank
+Uber,Design a driver location heatmap,System design,System design,2,2026-05,none,https://justinterviewed.com/companies/uber/design-a-driver-location-heatmap
+Uber,Design restaurant search for food delivery,System design,System design,2,2026-05,none,https://justinterviewed.com/companies/uber/design-restaurant-search-for-food-delivery
+Uber,Find a word along straight grid lines,Coding,Onsite coding; Phone screen,2,2026-05,members,https://justinterviewed.com/companies/uber/find-a-word-along-straight-grid-lines
+Uber,Attribute conversions to the last click,Coding,Phone screen,1,2026-05,members,https://justinterviewed.com/companies/uber/attribute-conversions-to-the-last-click
+Uber,Cells reachable below each query value,Coding,Phone screen,1,2026-05,none,https://justinterviewed.com/companies/uber/cells-reachable-below-each-query-value
+Uber,Earliest time all riders are connected,Coding,Phone screen,1,2026-05,members,https://justinterviewed.com/companies/uber/earliest-time-all-riders-are-connected
+Uber,Fewest edge flips for every root of a directed tree,Coding,Online assessment,1,2026-05,none,https://justinterviewed.com/companies/uber/fewest-edge-flips-for-every-root-of-a-directed-tree
+Uber,Fill blanks with the nearest letter,Coding,Phone screen,1,2026-05,members,https://justinterviewed.com/companies/uber/fill-blanks-with-the-nearest-letter
+Uber,Seat each newcomer farthest from others,Coding,Onsite coding,1,2026-05,members,https://justinterviewed.com/companies/uber/seat-each-newcomer-farthest-from-others
+Uber,ML algorithms coded from scratch,ML,Onsite coding,3,2026-04,members,https://justinterviewed.com/companies/uber/ml-algorithms-coded-from-scratch
+Uber,Add two step functions,Coding,Phone screen,1,2026-04,members,https://justinterviewed.com/companies/uber/add-two-step-functions
+Uber,Design a daily puzzle with scoring,System design,System design,1,2026-04,none,https://justinterviewed.com/companies/uber/design-a-daily-puzzle-with-scoring
+Uber,Fix a money transfer bug with an AI assistant,Coding,Onsite coding,1,2026-04,members,https://justinterviewed.com/companies/uber/fix-a-money-transfer-bug-with-an-ai-assistant
+Uber,Letter strings from a phone number,Coding,Onsite coding,2,2026-03,members,https://justinterviewed.com/companies/uber/letter-strings-from-a-phone-number
+Uber,ML design: recommendations and feed ranking,ML,ML design,2,2026-03,none,https://justinterviewed.com/companies/uber/ml-design-recommendations-and-feed-ranking
+Uber,Count ancestor paths that can form a palindrome,Coding,Online assessment,1,2026-03,none,https://justinterviewed.com/companies/uber/count-ancestor-paths-that-can-form-a-palindrome
+Uber,Design most-popular items per restaurant,System design,System design,1,2026-03,none,https://justinterviewed.com/companies/uber/design-most-popular-items-per-restaurant
+Uber,Most items bought from a start stall within a budget,Coding,Online assessment,1,2026-02,none,https://justinterviewed.com/companies/uber/most-items-bought-from-a-start-stall-within-a-budget
+Uber,Experiment design for arrival-time effects,Data science,System design,1,2026-01,members,https://justinterviewed.com/companies/uber/experiment-design-for-arrival-time-effects
+Uber,Track customer revenue with referrals,Coding,Phone screen,1,2026-01,none,https://justinterviewed.com/companies/uber/track-customer-revenue-with-referrals
+Uber,Which first-k values sit together in a permutation,Coding,Online assessment,1,2026-01,none,https://justinterviewed.com/companies/uber/which-first-k-values-sit-together-in-a-permutation
+Uber,Energy-limited climbs through levels,Coding,Online assessment,1,2025-11,none,https://justinterviewed.com/companies/uber/energy-limited-climbs-through-levels
+Uber,Order tasks by their dependencies,Coding,Onsite coding,1,2025-11,none,https://justinterviewed.com/companies/uber/order-tasks-by-their-dependencies
+Uber,Recover letter order from sorted words,Coding,Phone screen,1,2025-09,none,https://justinterviewed.com/companies/uber/recover-letter-order-from-sorted-words
+Uber,Earliest finish for repeated round trips,Coding,Online assessment,1,2025-07,none,https://justinterviewed.com/companies/uber/earliest-finish-for-repeated-round-trips
+Uber,k-th largest value in a binary search tree,Coding,Phone screen,1,2025-06,none,https://justinterviewed.com/companies/uber/k-th-largest-value-in-a-binary-search-tree
+Uber,Most profit from buying and selling a stock,Coding,,0,,none,https://justinterviewed.com/companies/uber/most-profit-from-buying-and-selling-a-stock
+Snowflake,Nearest person and cake in a row,Coding,Phone screen; Onsite coding,4,2026-11,members,https://justinterviewed.com/companies/snowflake/nearest-person-and-cake-in-a-row
+Snowflake,Did the last move connect four?,Coding,Phone screen,3,2026-11,members,https://justinterviewed.com/companies/snowflake/did-the-last-move-connect-four
+Snowflake,Design a client logging library,System design,System design,2,2026-11,none,https://justinterviewed.com/companies/snowflake/design-a-client-logging-library
+Snowflake,Tree height after deleting nodes,Coding,Phone screen,6,2026-10,free,https://justinterviewed.com/companies/snowflake/tree-height-after-deleting-nodes
+Snowflake,Calculator driven by text commands,Coding,Phone screen,5,2026-10,members,https://justinterviewed.com/companies/snowflake/calculator-driven-by-text-commands
+Snowflake,Rate limiter with client tiers,Coding,Phone screen; AI-assisted coding,3,2026-10,members,https://justinterviewed.com/companies/snowflake/rate-limiter-with-client-tiers
+Snowflake,Key-value store with commit and rollback,Coding,Phone screen,2,2026-10,none,https://justinterviewed.com/companies/snowflake/key-value-store-with-commit-and-rollback
+Snowflake,Stream filter with a changing blocklist,Coding,Phone screen,2,2026-10,none,https://justinterviewed.com/companies/snowflake/stream-filter-with-a-changing-blocklist
+Snowflake,Sum the outer boundary of a binary tree,Coding,Phone screen,2,2026-10,members,https://justinterviewed.com/companies/snowflake/sum-the-outer-boundary-of-a-binary-tree
+Snowflake,Check and find matching card triples,Coding,Phone screen,1,2026-10,members,https://justinterviewed.com/companies/snowflake/check-and-find-matching-card-triples
+Snowflake,Propagate permissions down a DAG,Coding,Phone screen,4,2026-09,members,https://justinterviewed.com/companies/snowflake/propagate-permissions-down-a-dag
+Snowflake,Design a web crawler,System design,System design,1,2026-09,none,https://justinterviewed.com/companies/snowflake/design-a-web-crawler
+Snowflake,Encode a list of strings into one string,Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/snowflake/encode-a-list-of-strings-into-one-string
+Snowflake,Fewest buses to cover a timetable,Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/snowflake/fewest-buses-to-cover-a-timetable
+Snowflake,Walk through a past project before coding,Behavioral,,1,2026-09,none,https://justinterviewed.com/companies/snowflake/walk-through-a-past-project-before-coding
+Snowflake,"Design a job scheduler with cron, pause and resume",System design,System design,3,2026-08,none,https://justinterviewed.com/companies/snowflake/design-a-job-scheduler-with-cron-pause-and-resume
+Snowflake,Rate limiter that reports dropped requests,Coding,Onsite coding; Phone screen,3,2026-08,members,https://justinterviewed.com/companies/snowflake/rate-limiter-that-reports-dropped-requests
+Snowflake,Count events of a type in a time range,Coding,Phone screen,2,2026-08,members,https://justinterviewed.com/companies/snowflake/count-events-of-a-type-in-a-time-range
+Snowflake,In-memory file system,Coding,Phone screen,2,2026-08,none,https://justinterviewed.com/companies/snowflake/in-memory-file-system
+Snowflake,Deep copy a linked list with extra pointers,Coding,,1,2026-08,none,https://justinterviewed.com/companies/snowflake/deep-copy-a-linked-list-with-extra-pointers
+Snowflake,React kanban board with arrow moves,Coding,,1,2026-08,none,https://justinterviewed.com/companies/snowflake/react-kanban-board-with-arrow-moves
+Snowflake,Task executor by priority,Coding,Onsite coding,1,2026-08,members,https://justinterviewed.com/companies/snowflake/task-executor-by-priority
+Snowflake,Fewest clicks between wiki pages,Coding,Phone screen; Onsite coding,3,2026-07,members,https://justinterviewed.com/companies/snowflake/fewest-clicks-between-wiki-pages
+Snowflake,Build a tree of subtree sums,Coding,Phone screen,2,2026-07,none,https://justinterviewed.com/companies/snowflake/build-a-tree-of-subtree-sums
+Snowflake,Order courses with prerequisites,Coding,Phone screen; Onsite coding,5,2026-06,members,https://justinterviewed.com/companies/snowflake/order-courses-with-prerequisites
+Snowflake,Most credits from at most k courses,Coding,Phone screen,2,2026-06,members,https://justinterviewed.com/companies/snowflake/most-credits-from-at-most-k-courses
+Snowflake,Tax owed across income brackets,Coding,Phone screen,2,2026-06,none,https://justinterviewed.com/companies/snowflake/tax-owed-across-income-brackets
+Snowflake,Count tree nodes across hosts by messages,Coding,Onsite coding,1,2026-06,members,https://justinterviewed.com/companies/snowflake/count-tree-nodes-across-hosts-by-messages
+Snowflake,Delete a node from a forest stored as parents,Coding,Phone screen,1,2026-06,none,https://justinterviewed.com/companies/snowflake/delete-a-node-from-a-forest-stored-as-parents
+Snowflake,Design a service that feeds bug tickets to an AI fixer,System design,System design,1,2026-06,none,https://justinterviewed.com/companies/snowflake/design-a-service-that-feeds-bug-tickets-to-an-ai-fixer
+Snowflake,Design an audit log service,System design,System design,1,2026-06,none,https://justinterviewed.com/companies/snowflake/design-an-audit-log-service
+Snowflake,Does repeated digit-squaring reach one?,Coding,Phone screen,1,2026-06,none,https://justinterviewed.com/companies/snowflake/does-repeated-digit-squaring-reach-one
+Snowflake,"Reach a target with add, double and halve",Coding,Phone screen,1,2026-06,members,https://justinterviewed.com/companies/snowflake/reach-a-target-with-add-double-and-halve
+Snowflake,Reverse letter and digit runs in a string,Coding,Phone screen,1,2026-06,members,https://justinterviewed.com/companies/snowflake/reverse-letter-and-digit-runs-in-a-string
+Snowflake,Sort a three-color collection in place,Coding,Onsite coding,1,2026-06,members,https://justinterviewed.com/companies/snowflake/sort-a-three-color-collection-in-place
+Snowflake,SQL: long projects and budget per employee,SQL,,1,2026-06,none,https://justinterviewed.com/companies/snowflake/sql-long-projects-and-budget-per-employee
+Snowflake,Design a client layer over REST calls,System design,System design,1,2026-05,none,https://justinterviewed.com/companies/snowflake/design-a-client-layer-over-rest-calls
+Snowflake,Document store with AND/OR term queries,Coding,Phone screen,1,2026-04,members,https://justinterviewed.com/companies/snowflake/document-store-with-and-or-term-queries
+Snowflake,Path between two nodes of a binary tree,Coding,Phone screen,1,2026-04,none,https://justinterviewed.com/companies/snowflake/path-between-two-nodes-of-a-binary-tree
+Snowflake,Front-end grid game: robot collects candy,Coding,Phone screen,1,2026-03,none,https://justinterviewed.com/companies/snowflake/front-end-grid-game-robot-collects-candy
+Snowflake,Fewest coins when change is allowed,Coding,,1,2026-02,members,https://justinterviewed.com/companies/snowflake/fewest-coins-when-change-is-allowed
+Snowflake,"Top search terms, one count per user",Coding,Phone screen,1,2026-02,none,https://justinterviewed.com/companies/snowflake/top-search-terms-one-count-per-user
+Snowflake,Track a line of succession,Coding,Phone screen,1,2026-02,none,https://justinterviewed.com/companies/snowflake/track-a-line-of-succession
+Snowflake,Find recipes as runs in an ingredient list,Coding,Onsite coding,1,2026-01,members,https://justinterviewed.com/companies/snowflake/find-recipes-as-runs-in-an-ingredient-list
+Snowflake,Pick one query type to maximize revenue,Coding,Onsite coding,1,2026-01,none,https://justinterviewed.com/companies/snowflake/pick-one-query-type-to-maximize-revenue
+Snowflake,Design a permission-check service,System design,System design,1,2025-12,none,https://justinterviewed.com/companies/snowflake/design-a-permission-check-service
+Snowflake,Pre-order walk that skips invalid nodes,Coding,Phone screen,1,2025-12,none,https://justinterviewed.com/companies/snowflake/pre-order-walk-that-skips-invalid-nodes
+Snowflake,Design object storage with deduplication,System design,System design,1,2025-11,none,https://justinterviewed.com/companies/snowflake/design-object-storage-with-deduplication
+Snowflake,Is this tic-tac-toe board reachable?,Coding,Phone screen,1,2025-11,none,https://justinterviewed.com/companies/snowflake/is-this-tic-tac-toe-board-reachable
+Apple,Java and back-end fundamentals quiz,Behavioral,Behavioral; Phone screen,2,2026-11,none,https://justinterviewed.com/companies/apple/java-and-back-end-fundamentals-quiz
+Apple,Check a search tree whose values have unknown type,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/apple/check-a-search-tree-whose-values-have-unknown-type
+Apple,Count hits in the last five minutes,Coding,Phone screen; Onsite coding,3,2026-10,free,https://justinterviewed.com/companies/apple/count-hits-in-the-last-five-minutes
+Apple,Count nodes in a chain using only neighbor messages,Coding,Phone screen,3,2026-10,members,https://justinterviewed.com/companies/apple/count-nodes-in-a-chain-using-only-neighbor-messages
+Apple,Design file and object storage with device sync,System design,System design,3,2026-10,none,https://justinterviewed.com/companies/apple/design-file-and-object-storage-with-device-sync
+Apple,"Count islands, or capture regions with union-find",Coding,Phone screen,2,2026-10,none,https://justinterviewed.com/companies/apple/count-islands-or-capture-regions-with-union-find
+Apple,Design a distributed log system that counts keywords,System design,System design,2,2026-10,none,https://justinterviewed.com/companies/apple/design-a-distributed-log-system-that-counts-keywords
+Apple,"Least-recently-used cache, then fewer writes and concurrency",Coding,System design; Behavioral,2,2026-10,members,https://justinterviewed.com/companies/apple/least-recently-used-cache-then-fewer-writes-and-concurrency
+Apple,Operating system and concurrency questions,Behavioral,Onsite coding,2,2026-10,none,https://justinterviewed.com/companies/apple/operating-system-and-concurrency-questions
+Apple,"Build a blocking queue, a barrier and a lock",Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/apple/build-a-blocking-queue-a-barrier-and-a-lock
+Apple,Consistent hashing ring and Kubernetes troubleshooting,Coding,Phone screen,1,2026-10,none,https://justinterviewed.com/companies/apple/consistent-hashing-ring-and-kubernetes-troubleshooting
+Apple,Days until a grid of plants stops getting infected,Coding,Phone screen,1,2026-10,members,https://justinterviewed.com/companies/apple/days-until-a-grid-of-plants-stops-getting-infected
+Apple,Expand a run-length encoded string,Coding,Phone screen,1,2026-10,none,https://justinterviewed.com/companies/apple/expand-a-run-length-encoded-string
+Apple,Is the store open at a given time,Coding,Phone screen,1,2026-10,members,https://justinterviewed.com/companies/apple/is-the-store-open-at-a-given-time
+Apple,Service that writes hardware signals to object storage,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/apple/service-that-writes-hardware-signals-to-object-storage
+Apple,Thread-safe linked list with fine-grained locks,Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/apple/thread-safe-linked-list-with-fine-grained-locks
+Apple,Top trending URLs over a time window,Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/apple/top-trending-urls-over-a-time-window
+Apple,Software QA loop: benchmark testing deep dive,Behavioral,Onsite coding,2,2026-09,none,https://justinterviewed.com/companies/apple/software-qa-loop-benchmark-testing-deep-dive
+Apple,Chance a diagonal walker stays inside a cube grid,Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/apple/chance-a-diagonal-walker-stays-inside-a-cube-grid
+Apple,Forecast daily storage demand for data centers,ML,,1,2026-09,none,https://justinterviewed.com/companies/apple/forecast-daily-storage-demand-for-data-centers
+Apple,Build a hash map and explain resizing,Coding,Phone screen,2,2026-08,none,https://justinterviewed.com/companies/apple/build-a-hash-map-and-explain-resizing
+Apple,Design a distributed rate limiter,System design,System design,2,2026-08,none,https://justinterviewed.com/companies/apple/design-a-distributed-rate-limiter
+Apple,Deep-copy a list with random links,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/apple/deep-copy-a-list-with-random-links
+Apple,Design a bulk move of 200 TB of media to GPUs,System design,System design,1,2026-08,none,https://justinterviewed.com/companies/apple/design-a-bulk-move-of-200-tb-of-media-to-gpus
+Apple,Design wallpaper sync across a user's devices,System design,System design,1,2026-08,none,https://justinterviewed.com/companies/apple/design-wallpaper-sync-across-a-user-s-devices
+Apple,K closest pairs in a sorted array,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/apple/k-closest-pairs-in-a-sorted-array
+Apple,Multiply two sparse matrices,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/apple/multiply-two-sparse-matrices
+Apple,Tree nodes exactly k edges from a target,Coding,Onsite coding,1,2026-08,members,https://justinterviewed.com/companies/apple/tree-nodes-exactly-k-edges-from-a-target
+Apple,Turn a search tree into a sorted circular list,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/apple/turn-a-search-tree-into-a-sorted-circular-list
+Apple,Merge overlapping ranges,Coding,Phone screen,2,2026-07,none,https://justinterviewed.com/companies/apple/merge-overlapping-ranges
+Apple,"Random pick, then weighted random pick",Coding,Behavioral; Phone screen,2,2026-07,members,https://justinterviewed.com/companies/apple/random-pick-then-weighted-random-pick
+Apple,Insert a range into sorted non-overlapping ranges,Coding,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/apple/insert-a-range-into-sorted-non-overlapping-ranges
+Apple,Map words to their synonym groups,Coding,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/apple/map-words-to-their-synonym-groups
+Apple,Subsets that add up to a target,Coding,Phone screen,1,2026-07,members,https://justinterviewed.com/companies/apple/subsets-that-add-up-to-a-target
+Apple,Walk through your own project's code,Behavioral,,1,2026-07,none,https://justinterviewed.com/companies/apple/walk-through-your-own-project-s-code
+Apple,Rapid-fire ML and generative model questions,ML,Onsite coding; Phone screen,3,2026-06,none,https://justinterviewed.com/companies/apple/rapid-fire-ml-and-generative-model-questions
+Apple,"Write attention, then add heads and masking",ML,Phone screen; Onsite coding,3,2026-06,none,https://justinterviewed.com/companies/apple/write-attention-then-add-heads-and-masking
+Apple,Front-end screen: React concepts and a debounce,Coding,Phone screen,2,2026-06,none,https://justinterviewed.com/companies/apple/front-end-screen-react-concepts-and-a-debounce
+Apple,Check whether a sudoku board is valid,Coding,Phone screen,1,2026-06,none,https://justinterviewed.com/companies/apple/check-whether-a-sudoku-board-is-valid
+Apple,Hotel booking classes with conflict checks,Coding,Phone screen,1,2026-06,none,https://justinterviewed.com/companies/apple/hotel-booking-classes-with-conflict-checks
+Apple,ML design: a chatbot,ML,ML design,1,2026-06,none,https://justinterviewed.com/companies/apple/ml-design-a-chatbot
+Apple,Top N entries from a batch of logs,Coding,Phone screen,1,2026-06,none,https://justinterviewed.com/companies/apple/top-n-entries-from-a-batch-of-logs
+Apple,Does repeated digit squaring reach 1,Coding,,1,2026-05,none,https://justinterviewed.com/companies/apple/does-repeated-digit-squaring-reach-1
+Apple,Filter Kubernetes services and follow dependencies,Coding,Onsite coding,1,2026-05,none,https://justinterviewed.com/companies/apple/filter-kubernetes-services-and-follow-dependencies
+Apple,Rotate a square matrix a quarter turn,Coding,Phone screen,1,2026-05,none,https://justinterviewed.com/companies/apple/rotate-a-square-matrix-a-quarter-turn
+Apple,"Shortest grid path, then unblock cells",Coding,,1,2026-05,none,https://justinterviewed.com/companies/apple/shortest-grid-path-then-unblock-cells
+Apple,Design an ad click aggregation system,System design,System design,2,2026-04,none,https://justinterviewed.com/companies/apple/design-an-ad-click-aggregation-system
+Apple,Earliest arrival across bus timetables,Coding,Phone screen,1,2026-04,none,https://justinterviewed.com/companies/apple/earliest-arrival-across-bus-timetables
+Apple,Eat the most fruit before it spoils,Coding,Phone screen,1,2026-04,members,https://justinterviewed.com/companies/apple/eat-the-most-fruit-before-it-spoils
+Apple,Find the image most similar to a query,ML,Onsite coding,1,2026-04,none,https://justinterviewed.com/companies/apple/find-the-image-most-similar-to-a-query
+Apple,"Write an image filter, then speed it up on device",Coding,Onsite coding,1,2026-04,none,https://justinterviewed.com/companies/apple/write-an-image-filter-then-speed-it-up-on-device
+Apple,ML case study: voice assistant responses,ML,Onsite coding; Phone screen,2,2026-03,none,https://justinterviewed.com/companies/apple/ml-case-study-voice-assistant-responses
+Apple,Write k-means clustering by hand,ML,ML design; Onsite coding,2,2026-03,none,https://justinterviewed.com/companies/apple/write-k-means-clustering-by-hand
+Apple,Design verification: random constraints and CPU architecture,Coding,Phone screen,1,2026-03,none,https://justinterviewed.com/companies/apple/design-verification-random-constraints-and-cpu-architecture
+Apple,Card deck classes with fair shuffle and draw,Coding,Phone screen,1,2026-02,none,https://justinterviewed.com/companies/apple/card-deck-classes-with-fair-shuffle-and-draw
+Apple,Fix a broken U-Net and answer vision ML questions,ML,Phone screen,1,2026-02,none,https://justinterviewed.com/companies/apple/fix-a-broken-u-net-and-answer-vision-ml-questions
+Apple,Pick a flight plan within budget and few transfers,Coding,Phone screen,1,2026-02,none,https://justinterviewed.com/companies/apple/pick-a-flight-plan-within-budget-and-few-transfers
+Apple,Zero out repeats and sort without a library sort,Coding,Behavioral,1,2026-02,none,https://justinterviewed.com/companies/apple/zero-out-repeats-and-sort-without-a-library-sort
+Apple,Airplane seat map and reservations in C,Coding,Phone screen,1,2026-01,members,https://justinterviewed.com/companies/apple/airplane-seat-map-and-reservations-in-c
+Apple,Find the median using a rank oracle,Coding,Onsite coding,1,2026-01,none,https://justinterviewed.com/companies/apple/find-the-median-using-a-rank-oracle
+Apple,Shortest distance between two islands,Coding,Onsite coding,1,2026-01,none,https://justinterviewed.com/companies/apple/shortest-distance-between-two-islands
+Apple,Design a distributed task scheduler,System design,System design,1,2025-11,none,https://justinterviewed.com/companies/apple/design-a-distributed-task-scheduler
+Apple,Rank IPs by failed logins from a system log,Coding,Behavioral,1,2025-11,none,https://justinterviewed.com/companies/apple/rank-ips-by-failed-logins-from-a-system-log
+Waymo,Let each drone stay or drop one row without conflicts,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/waymo/let-each-drone-stay-or-drop-one-row-without-conflicts
+Waymo,Stable softmax and multi-head attention in NumPy,ML,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/waymo/stable-softmax-and-multi-head-attention-in-numpy
+Waymo,Derive the policy gradient by hand,ML,,1,2026-11,none,https://justinterviewed.com/companies/waymo/derive-the-policy-gradient-by-hand
+Waymo,Total runtime of tasks with a per-type cooldown,Coding,Phone screen,1,2026-10,members,https://justinterviewed.com/companies/waymo/total-runtime-of-tasks-with-a-per-type-cooldown
+Waymo,Compare rare-event rates between two versions,Data science,Onsite coding,2,2026-09,none,https://justinterviewed.com/companies/waymo/compare-rare-event-rates-between-two-versions
+Waymo,Design map data collection for a vehicle fleet,System design,System design,2,2026-09,none,https://justinterviewed.com/companies/waymo/design-map-data-collection-for-a-vehicle-fleet
+Waymo,Merge one object's history across two tracking systems,Coding,Onsite coding,2,2026-09,members,https://justinterviewed.com/companies/waymo/merge-one-object-s-history-across-two-tracking-systems
+Waymo,Design a driving simulation system,System design,System design,1,2026-09,none,https://justinterviewed.com/companies/waymo/design-a-driving-simulation-system
+Waymo,Dictionary words behind a string with repeated letters,Coding,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/waymo/dictionary-words-behind-a-string-with-repeated-letters
+Waymo,Estimate an event rate from unequally sampled units,Data science,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/waymo/estimate-an-event-rate-from-unequally-sampled-units
+Waymo,Islands in a grid and their border with water,Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/waymo/islands-in-a-grid-and-their-border-with-water
+Waymo,Looping ten-command program that drives a car with fuel,Coding,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/waymo/looping-ten-command-program-that-drives-a-car-with-fuel
+Waymo,Robot round trip back to the origin around obstacles,Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/waymo/robot-round-trip-back-to-the-origin-around-obstacles
+Waymo,"Sample points in a circle, then detect a half circle",Data science,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/waymo/sample-points-in-a-circle-then-detect-a-half-circle
+Waymo,Why an offline win disappears after launch,Data science,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/waymo/why-an-offline-win-disappears-after-launch
+Waymo,Count value frequencies in a C++ array,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/waymo/count-value-frequencies-in-a-c-array
+Waymo,Debug a C++ lock that protects nothing,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/waymo/debug-a-c-lock-that-protects-nothing
+Waymo,Decide if a vehicle is ready from maintenance events,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/waymo/decide-if-a-vehicle-is-ready-from-maintenance-events
+Waymo,Design command messaging between robot cars and the cloud,System design,System design,1,2026-08,none,https://justinterviewed.com/companies/waymo/design-command-messaging-between-robot-cars-and-the-cloud
+Waymo,Format bytes as hex dump lines,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/waymo/format-bytes-as-hex-dump-lines
+Waymo,Generate a random board with one connected region per token,Coding,Onsite coding,1,2026-08,none,https://justinterviewed.com/companies/waymo/generate-a-random-board-with-one-connected-region-per-token
+Waymo,Headcount score for each person in an org tree,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/waymo/headcount-score-for-each-person-in-an-org-tree
+Waymo,Resume deep dive: tools used and how results were measured,Behavioral,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/waymo/resume-deep-dive-tools-used-and-how-results-were-measured
+Waymo,Match a string against a pattern with wildcards,Coding,Onsite coding,2,2026-07,none,https://justinterviewed.com/companies/waymo/match-a-string-against-a-pattern-with-wildcards
+Waymo,Best non-adjacent sum around a circle,Coding,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/waymo/best-non-adjacent-sum-around-a-circle
+Waymo,Combine three numbers with operators to hit a target,Coding,Phone screen,1,2026-07,members,https://justinterviewed.com/companies/waymo/combine-three-numbers-with-operators-to-hit-a-target
+Waymo,Count squares formed where segments cross,Coding,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/waymo/count-squares-formed-where-segments-cross
+Waymo,Design a global cache for small images,System design,System design,1,2026-07,none,https://justinterviewed.com/companies/waymo/design-a-global-cache-for-small-images
+Waymo,Design a player matchmaking service,System design,System design,1,2026-07,none,https://justinterviewed.com/companies/waymo/design-a-player-matchmaking-service
+Waymo,Empty cell with the least total distance to every building,Coding,Onsite coding,1,2026-07,none,https://justinterviewed.com/companies/waymo/empty-cell-with-the-least-total-distance-to-every-building
+Waymo,Fewest fuel stops to reach a destination,Coding,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/waymo/fewest-fuel-stops-to-reach-a-destination
+Waymo,"Front-end onsite: UI bugs, promises, chat design, search box",Coding,Onsite coding,1,2026-07,none,https://justinterviewed.com/companies/waymo/front-end-onsite-ui-bugs-promises-chat-design-search-box
+Waymo,How many people each person in a line can see,Coding,Onsite coding,1,2026-07,none,https://justinterviewed.com/companies/waymo/how-many-people-each-person-in-a-line-can-see
+Waymo,Max pooling that also returns where each max is,ML,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/waymo/max-pooling-that-also-returns-where-each-max-is
+Waymo,"Prune a tree by substring, then render it in a UI",Coding,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/waymo/prune-a-tree-by-substring-then-render-it-in-a-ui
+Waymo,Can the first player win picking from either end,Coding,Phone screen,1,2026-06,none,https://justinterviewed.com/companies/waymo/can-the-first-player-win-picking-from-either-end
+Waymo,Check whether parent-child pairs form a forest,Coding,Phone screen,1,2026-06,members,https://justinterviewed.com/companies/waymo/check-whether-parent-child-pairs-form-a-forest
+Waymo,Classes that find time ranges from two signal streams,Coding,Phone screen,1,2026-06,none,https://justinterviewed.com/companies/waymo/classes-that-find-time-ranges-from-two-signal-streams
+Waymo,Walk through past projects with ML questions,Behavioral,Onsite coding; ML design,2,2026-05,none,https://justinterviewed.com/companies/waymo/walk-through-past-projects-with-ml-questions
+Waymo,Write k-means clustering from scratch,ML,Phone screen; Onsite coding,2,2026-05,none,https://justinterviewed.com/companies/waymo/write-k-means-clustering-from-scratch
+Waymo,Android: build a ride pickup screen,Coding,Phone screen,1,2026-05,none,https://justinterviewed.com/companies/waymo/android-build-a-ride-pickup-screen
+Waymo,Count same-color squares in a letter grid,Coding,Phone screen,1,2026-05,none,https://justinterviewed.com/companies/waymo/count-same-color-squares-in-a-letter-grid
+Waymo,Design model inference for 100 million daily users,System design,System design,1,2026-05,none,https://justinterviewed.com/companies/waymo/design-model-inference-for-100-million-daily-users
+Waymo,Find bugs in array and tensor helper code,Coding,Onsite coding,1,2026-05,none,https://justinterviewed.com/companies/waymo/find-bugs-in-array-and-tensor-helper-code
+Waymo,Hash map and prefix sum problem,Coding,Phone screen,1,2026-05,none,https://justinterviewed.com/companies/waymo/hash-map-and-prefix-sum-problem
+Waymo,One move sequence that exits a maze from any start,Coding,Onsite coding,1,2026-05,members,https://justinterviewed.com/companies/waymo/one-move-sequence-that-exits-a-maze-from-any-start
+Waymo,Turn a raw CSV string into data other teams can use,Coding,Phone screen; Behavioral,3,2026-04,free,https://justinterviewed.com/companies/waymo/turn-a-raw-csv-string-into-data-other-teams-can-use
+Waymo,Data fluency: test a hypothesis from sample data,Data science,Onsite coding,1,2026-04,none,https://justinterviewed.com/companies/waymo/data-fluency-test-a-hypothesis-from-sample-data
+Waymo,Data fluency: which of two driving experiments is better,Data science,Onsite coding,1,2026-04,none,https://justinterviewed.com/companies/waymo/data-fluency-which-of-two-driving-experiments-is-better
+Waymo,Design the control logic for a bank of elevators,System design,System design,1,2026-04,none,https://justinterviewed.com/companies/waymo/design-the-control-logic-for-a-bank-of-elevators
+Waymo,Director behavioral: rules versus efficiency,Behavioral,Behavioral,1,2026-04,none,https://justinterviewed.com/companies/waymo/director-behavioral-rules-versus-efficiency
+Waymo,Fastest route through a grid with traffic lights,Coding,Phone screen,1,2026-04,members,https://justinterviewed.com/companies/waymo/fastest-route-through-a-grid-with-traffic-lights
+Waymo,Fewest knight moves on a fixed-size board,Coding,Phone screen,1,2026-04,members,https://justinterviewed.com/companies/waymo/fewest-knight-moves-on-a-fixed-size-board
+Waymo,Largest axis-aligned rectangle from a set of points,Coding,Onsite coding,1,2026-04,none,https://justinterviewed.com/companies/waymo/largest-axis-aligned-rectangle-from-a-set-of-points
+Waymo,ML design: choose where to drop off a rider,ML,ML design,1,2026-04,none,https://justinterviewed.com/companies/waymo/ml-design-choose-where-to-drop-off-a-rider
+Waymo,Forward and backward pass for softmax cross-entropy,ML,,1,2026-03,none,https://justinterviewed.com/companies/waymo/forward-and-backward-pass-for-softmax-cross-entropy
+Waymo,Return all words that start with a prefix,Coding,Phone screen,1,2026-03,members,https://justinterviewed.com/companies/waymo/return-all-words-that-start-with-a-prefix
+Waymo,Expected extra wins before a first failure,Data science,Onsite coding,1,2026-01,none,https://justinterviewed.com/companies/waymo/expected-extra-wins-before-a-first-failure
+Waymo,Merge overlapping time intervals per group in a DataFrame,Data science,Onsite coding,1,2026-01,none,https://justinterviewed.com/companies/waymo/merge-overlapping-time-intervals-per-group-in-a-dataframe
+Waymo,Reason about a faulty radar with Bayes' rule,Data science,Onsite coding,1,2026-01,none,https://justinterviewed.com/companies/waymo/reason-about-a-faulty-radar-with-bayes-rule
+Waymo,ML design: predict nearby behavior from sensor data,ML,ML design,2,2025-11,none,https://justinterviewed.com/companies/waymo/ml-design-predict-nearby-behavior-from-sensor-data
+Waymo,Fit a two-variable linear equation by gradient descent,ML,Onsite coding,1,2025-09,none,https://justinterviewed.com/companies/waymo/fit-a-two-variable-linear-equation-by-gradient-descent
+Waymo,Write a transformer by hand,ML,Onsite coding,1,2025-09,none,https://justinterviewed.com/companies/waymo/write-a-transformer-by-hand
+Waymo,Moving average over a data stream,Coding,Phone screen,1,2025-03,none,https://justinterviewed.com/companies/waymo/moving-average-over-a-data-stream
+Waymo,Explore an unknown space with a robot's two calls,Coding,,1,2025-01,none,https://justinterviewed.com/companies/waymo/explore-an-unknown-space-with-a-robot-s-two-calls
+Capital One,Best profit after rewriting one window of a trading plan,Coding,Online assessment,1,2026-12,none,https://justinterviewed.com/companies/capitalone/best-profit-after-rewriting-one-window-of-a-trading-plan
+Capital One,Count codes divisible by 3 with at least two 7s,Coding,Online assessment,1,2026-12,none,https://justinterviewed.com/companies/capitalone/count-codes-divisible-by-3-with-at-least-two-7s
+Capital One,Count commands run when history replays are followed,Coding,Online assessment,1,2026-12,none,https://justinterviewed.com/companies/capitalone/count-commands-run-when-history-replays-are-followed
+Capital One,Draw a two-person chat window as text,Coding,Online assessment,1,2026-12,none,https://justinterviewed.com/companies/capitalone/draw-a-two-person-chat-window-as-text
+Capital One,"Merge housing data, then build and score a price model",Data science,Online assessment,1,2026-12,none,https://justinterviewed.com/companies/capitalone/merge-housing-data-then-build-and-score-a-price-model
+Capital One,Validate transactions on virtual card numbers,Coding,,6,2026-11,free,https://justinterviewed.com/companies/capitalone/validate-transactions-on-virtual-card-numbers
+Capital One,Behavioral: challenging the status quo and hard goals,Behavioral,Behavioral,5,2026-11,none,https://justinterviewed.com/companies/capitalone/behavioral-challenging-the-status-quo-and-hard-goals
+Capital One,Design a credit card account system,System design,System design,4,2026-11,members,https://justinterviewed.com/companies/capitalone/design-a-credit-card-account-system
+Capital One,"Fix a payments app bug, then add refunds, with an AI assistant",Coding,AI-assisted coding,4,2026-11,members,https://justinterviewed.com/companies/capitalone/fix-a-payments-app-bug-then-add-refunds-with-an-ai-assistant
+Capital One,Count pairs of overlapping squares from their centers,Coding,Online assessment,2,2026-11,none,https://justinterviewed.com/companies/capitalone/count-pairs-of-overlapping-squares-from-their-centers
+Capital One,Count how many messages mention each user,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/capitalone/count-how-many-messages-mention-each-user
+Capital One,"Customer chatbot case: data, tables and code",Coding,,1,2026-11,none,https://justinterviewed.com/companies/capitalone/customer-chatbot-case-data-tables-and-code
+Capital One,Design an online banking app,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/capitalone/design-an-online-banking-app
+Capital One,Machine learning knowledge questions,ML,,1,2026-11,none,https://justinterviewed.com/companies/capitalone/machine-learning-knowledge-questions
+Capital One,Minutes until the next scheduled departure,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/capitalone/minutes-until-the-next-scheduled-departure
+Capital One,Place obstacles on a line and check free stretches,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/capitalone/place-obstacles-on-a-line-and-check-free-stretches
+Capital One,Smallest array value inside a range,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/capitalone/smallest-array-value-inside-a-range
+Capital One,Sum the distinct values on the best square borders,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/capitalone/sum-the-distinct-values-on-the-best-square-borders
+Capital One,Spread of rot across a grid after a set number of days,Coding,Online assessment,2,2026-10,none,https://justinterviewed.com/companies/capitalone/spread-of-rot-across-a-grid-after-a-set-number-of-days
+Capital One,"Count subarrays that follow an up, flat, down pattern",Coding,Online assessment,1,2026-10,none,https://justinterviewed.com/companies/capitalone/count-subarrays-that-follow-an-up-flat-down-pattern
+Capital One,Count three-digit numbers with all different digits,Coding,Online assessment,1,2026-10,none,https://justinterviewed.com/companies/capitalone/count-three-digit-numbers-with-all-different-digits
+Capital One,Bank account class with transfers and top accounts,Coding,,2,2026-09,members,https://justinterviewed.com/companies/capitalone/bank-account-class-with-transfers-and-top-accounts
+Capital One,Explain and test an unfamiliar data project,Data science,,2,2026-09,none,https://justinterviewed.com/companies/capitalone/explain-and-test-an-unfamiliar-data-project
+Capital One,Longest straight run for a robot that must avoid deadly lines,Coding,Online assessment,2,2026-09,none,https://justinterviewed.com/companies/capitalone/longest-straight-run-for-a-robot-that-must-avoid-deadly-lines
+Capital One,Role-play: explain a regression model to a product manager,Data science,,2,2026-09,none,https://justinterviewed.com/companies/capitalone/role-play-explain-a-regression-model-to-a-product-manager
+Capital One,Data science case: price a vegan burger,Data science,,1,2026-09,none,https://justinterviewed.com/companies/capitalone/data-science-case-price-a-vegan-burger
+Capital One,Design an enterprise agent platform,System design,System design,1,2026-09,none,https://justinterviewed.com/companies/capitalone/design-an-enterprise-agent-platform
+Capital One,Fix a similarity API and its broken tests,Coding,,1,2026-09,none,https://justinterviewed.com/companies/capitalone/fix-a-similarity-api-and-its-broken-tests
+Capital One,Sort three colors in place,Coding,,1,2026-09,none,https://justinterviewed.com/companies/capitalone/sort-three-colors-in-place
+Capital One,Count numbers with an odd number of digits,Coding,Online assessment,1,2026-05,none,https://justinterviewed.com/companies/capitalone/count-numbers-with-an-odd-number-of-digits
+Capital One,Count unbroken segments as houses are removed,Coding,Online assessment,1,2026-05,none,https://justinterviewed.com/companies/capitalone/count-unbroken-segments-as-houses-are-removed
+Capital One,Longest run of one repeated character,Coding,Online assessment,1,2026-05,none,https://justinterviewed.com/companies/capitalone/longest-run-of-one-repeated-character
+Capital One,Data science case: amusement park profitability,Data science,,1,2025-12,none,https://justinterviewed.com/companies/capitalone/data-science-case-amusement-park-profitability
+Square,Count 2x2 blocks by black cells on a huge grid,Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/square/count-2x2-blocks-by-black-cells-on-a-huge-grid
+Square,Predict the next word and generate sentences from a text,Coding,Phone screen,3,2026-07,free,https://justinterviewed.com/companies/square/predict-the-next-word-and-generate-sentences-from-a-text
+Square,Hiring manager screen: past project and payment systems,Behavioral,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/square/hiring-manager-screen-past-project-and-payment-systems
+Square,How you build software with AI tools,Behavioral,Phone screen,1,2026-07,none,https://justinterviewed.com/companies/square/how-you-build-software-with-ai-tools
+Square,Look up card details by number prefix,Coding,Phone screen,1,2026-07,members,https://justinterviewed.com/companies/square/look-up-card-details-by-number-prefix
+Square,Who is connected through customer payments,Coding,Phone screen,1,2025-12,members,https://justinterviewed.com/companies/square/who-is-connected-through-customer-payments
+Square,Drop pieces in columns and check for N in a row,Coding,Phone screen,1,2025-11,none,https://justinterviewed.com/companies/square/drop-pieces-in-columns-and-check-for-n-in-a-row
+Square,Design a hotel room booking service,System design,System design,3,2025-03,none,https://justinterviewed.com/companies/square/design-a-hotel-room-booking-service
+Square,Build a frequency-based binary code tree,Coding,Onsite coding,1,2025-03,none,https://justinterviewed.com/companies/square/build-a-frequency-based-binary-code-tree
+Square,Fill a chosen template's placeholders,Coding,Onsite coding,1,2025-03,none,https://justinterviewed.com/companies/square/fill-a-chosen-template-s-placeholders
+Square,Find referrals and referral chains in Python,Data science,,1,2025-03,none,https://justinterviewed.com/companies/square/find-referrals-and-referral-chains-in-python
+Square,Short SQL questions on banking data,SQL,,1,2025-03,none,https://justinterviewed.com/companies/square/short-sql-questions-on-banking-data
+Square,Choose crops to buy for the most profit on a budget,Coding,Onsite coding,1,2025-02,none,https://justinterviewed.com/companies/square/choose-crops-to-buy-for-the-most-profit-on-a-budget
+Square,Front end: knockout tournament bracket,Coding,Phone screen,1,2025-02,none,https://justinterviewed.com/companies/square/front-end-knockout-tournament-bracket
+Square,"Generate a mine board, then neighbor counts",Coding,Phone screen,1,2025-02,none,https://justinterviewed.com/companies/square/generate-a-mine-board-then-neighbor-counts
+Square,"Score a five-card hand by suit, pairs and fifteens",Coding,Phone screen,1,2024-10,none,https://justinterviewed.com/companies/square/score-a-five-card-hand-by-suit-pairs-and-fifteens
+Square,"Score players by rank in each category, with ties",Coding,Phone screen,1,2024-02,members,https://justinterviewed.com/companies/square/score-players-by-rank-in-each-category-with-ties
+Square,Split staff shifts into who-is-on-duty segments,Coding,Onsite coding,1,2024-02,none,https://justinterviewed.com/companies/square/split-staff-shifts-into-who-is-on-duty-segments
+Square,Grid game with a moving player and enemies,Coding,Phone screen,1,2023-03,none,https://justinterviewed.com/companies/square/grid-game-with-a-moving-player-and-enemies
+Square,Check colored and sized pieces against count rules,Coding,Phone screen,1,2022-04,none,https://justinterviewed.com/companies/square/check-colored-and-sized-pieces-against-count-rules
+Roblox,Allow or deny requests in a sliding time window,Coding,Phone screen,3,2026-12,free,https://justinterviewed.com/companies/roblox/allow-or-deny-requests-in-a-sliding-time-window
+Roblox,Clear runs of three on a board and drop pieces,Coding,Onsite coding,1,2026-12,members,https://justinterviewed.com/companies/roblox/clear-runs-of-three-on-a-board-and-drop-pieces
+Roblox,"Hiring manager behavioral: setbacks, learning and AI use",Behavioral,Behavioral,1,2026-12,none,https://justinterviewed.com/companies/roblox/hiring-manager-behavioral-setbacks-learning-and-ai-use
+Roblox,ML design: safety moderation,ML,ML design,1,2026-12,none,https://justinterviewed.com/companies/roblox/ml-design-safety-moderation
+Roblox,Predict flight prices with pandas and scikit-learn,ML,,1,2026-12,none,https://justinterviewed.com/companies/roblox/predict-flight-prices-with-pandas-and-scikit-learn
+Roblox,Present a recent project,Behavioral,,1,2026-12,none,https://justinterviewed.com/companies/roblox/present-a-recent-project
+Roblox,Most frequent call chain in a function trace,Coding,Onsite coding; Phone screen,3,2026-11,none,https://justinterviewed.com/companies/roblox/most-frequent-call-chain-in-a-function-trace
+Roblox,Design likes and unlikes with counts,System design,System design,2,2026-11,none,https://justinterviewed.com/companies/roblox/design-likes-and-unlikes-with-counts
+Roblox,Design an asset loader for a desktop client,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/roblox/design-an-asset-loader-for-a-desktop-client
+Roblox,ML design: recommend games to players,ML,ML design,1,2026-11,none,https://justinterviewed.com/companies/roblox/ml-design-recommend-games-to-players
+Roblox,Search autocomplete coded with a trie,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/roblox/search-autocomplete-coded-with-a-trie
+Roblox,Place obstacles on a number line and check block space,Coding,,1,2026-10,none,https://justinterviewed.com/companies/roblox/place-obstacles-on-a-number-line-and-check-block-space
+Roblox,Front-end design: a dropdown menu component,System design,System design,1,2026-06,none,https://justinterviewed.com/companies/roblox/front-end-design-a-dropdown-menu-component
+Roblox,Ways for people to wear different hats,Coding,Onsite coding,1,2026-06,none,https://justinterviewed.com/companies/roblox/ways-for-people-to-wear-different-hats
+Roblox,Design a payment hold that releases later,System design,System design,1,2026-02,none,https://justinterviewed.com/companies/roblox/design-a-payment-hold-that-releases-later
+Roblox,Design a shared to-do list,System design,System design,1,2025-05,none,https://justinterviewed.com/companies/roblox/design-a-shared-to-do-list
+Roblox,Design a wallet for transfers between accounts,System design,System design,1,2025-03,none,https://justinterviewed.com/companies/roblox/design-a-wallet-for-transfers-between-accounts
+ByteDance,Recover letter order from sorted words,Coding,,2,2026-12,none,https://justinterviewed.com/companies/bytedance/recover-letter-order-from-sorted-words
+ByteDance,Binary search in a rotated sorted array,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/bytedance/binary-search-in-a-rotated-sorted-array
+ByteDance,Build a hash map from scratch,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/build-a-hash-map-from-scratch
+ByteDance,Contrastive image-text loss in pseudocode,ML,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/contrastive-image-text-loss-in-pseudocode
+ByteDance,Count islands in a grid,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/count-islands-in-a-grid
+ByteDance,Count subarrays that sum to k,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/count-subarrays-that-sum-to-k
+ByteDance,Design ad click and conversion tracking,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/bytedance/design-ad-click-and-conversion-tracking
+ByteDance,Design identity resolution from third-party logs,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/bytedance/design-identity-resolution-from-third-party-logs
+ByteDance,Distance between two nodes of a weighted tree,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/distance-between-two-nodes-of-a-weighted-tree
+ByteDance,"Distance from a point to a 3D segment, explained aloud",Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/distance-from-a-point-to-a-3d-segment-explained-aloud
+ByteDance,Evaluate an arithmetic expression string,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/evaluate-an-arithmetic-expression-string
+ByteDance,Fewest intervals to remove so none overlap,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/fewest-intervals-to-remove-so-none-overlap
+ByteDance,"Find words in a letter grid, then many words with a trie",Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/find-words-in-a-letter-grid-then-many-words-with-a-trie
+ByteDance,Largest number after swapping two digits once,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/largest-number-after-swapping-two-digits-once
+ByteDance,"Linux, networking and a high-CPU troubleshooting drill",Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/bytedance/linux-networking-and-a-high-cpu-troubleshooting-drill
+ByteDance,Maximum of every fixed-size window,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/maximum-of-every-fixed-size-window
+ByteDance,ML design: detect compromised accounts,ML,ML design,1,2026-12,none,https://justinterviewed.com/companies/bytedance/ml-design-detect-compromised-accounts
+ByteDance,"ML foundations questions on adapters, agents and vision-language models",ML,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/ml-foundations-questions-on-adapters-agents-and-vision-language-models
+ByteDance,Most frequent k values in an array,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/bytedance/most-frequent-k-values-in-an-array
+ByteDance,Order flow state machine with your own AI tool,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/order-flow-state-machine-with-your-own-ai-tool
+ByteDance,"Rooms needed for meetings, then alternate-order sorting",Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/rooms-needed-for-meetings-then-alternate-order-sorting
+ByteDance,Shortest grid path when you may clear k obstacles,Coding,,1,2026-12,members,https://justinterviewed.com/companies/bytedance/shortest-grid-path-when-you-may-clear-k-obstacles
+ByteDance,Smallest substring containing every target character,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/bytedance/smallest-substring-containing-every-target-character
+ByteDance,Values that fill more than a third of an array,Coding,,1,2026-12,none,https://justinterviewed.com/companies/bytedance/values-that-fill-more-than-a-third-of-an-array
+ByteDance,Can every course be finished given prerequisites,Coding,Phone screen,2,2026-11,none,https://justinterviewed.com/companies/bytedance/can-every-course-be-finished-given-prerequisites
+ByteDance,Count ways to place n non-attacking queens,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/bytedance/count-ways-to-place-n-non-attacking-queens
+ByteDance,Fewest operations to make two arrays similar,Coding,,1,2026-11,none,https://justinterviewed.com/companies/bytedance/fewest-operations-to-make-two-arrays-similar
+ByteDance,Largest rectangle problem named by number,Coding,,1,2026-11,none,https://justinterviewed.com/companies/bytedance/largest-rectangle-problem-named-by-number
+ByteDance,Retrieval questions for a search team,ML,,1,2026-11,none,https://justinterviewed.com/companies/bytedance/retrieval-questions-for-a-search-team
+ByteDance,Reverse a linked list,Coding,,1,2026-11,none,https://justinterviewed.com/companies/bytedance/reverse-a-linked-list
+ByteDance,Service with the most requests in any time window,Coding,,1,2026-11,none,https://justinterviewed.com/companies/bytedance/service-with-the-most-requests-in-any-time-window
+ByteDance,SQL and executive metrics for one-to-one messaging,Data science,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/bytedance/sql-and-executive-metrics-for-one-to-one-messaging
+ByteDance,Write quicksort from scratch,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/bytedance/write-quicksort-from-scratch
+ByteDance,Most fish from ponds whose yield drops each hour,Coding,,1,2026-10,free,https://justinterviewed.com/companies/bytedance/most-fish-from-ponds-whose-yield-drops-each-hour
+ByteDance,Split people into two groups that avoid dislikes,Coding,Phone screen,1,2026-10,members,https://justinterviewed.com/companies/bytedance/split-people-into-two-groups-that-avoid-dislikes
+ByteDance,Write a transformer decoder from scratch,ML,,1,2026-10,none,https://justinterviewed.com/companies/bytedance/write-a-transformer-decoder-from-scratch
+ByteDance,Hiring manager round for a reliability engineer,Behavioral,,1,2026-09,none,https://justinterviewed.com/companies/bytedance/hiring-manager-round-for-a-reliability-engineer
+ByteDance,Merge overlapping intervals,Coding,,1,2026-08,none,https://justinterviewed.com/companies/bytedance/merge-overlapping-intervals
+ByteDance,Update a database record safely,Coding,,1,2026-08,none,https://justinterviewed.com/companies/bytedance/update-a-database-record-safely
+Amazon,Throttle each user's requests in a time window,Coding,Onsite coding,2,2026-12,none,https://justinterviewed.com/companies/amazon/throttle-each-user-s-requests-in-a-time-window
+Amazon,A set whose entries expire after a time,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/amazon/a-set-whose-entries-expire-after-a-time
+Amazon,Design a customers-also-bought feature,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/amazon/design-a-customers-also-bought-feature
+Amazon,"Drop repeated entries from a list, then at scale",Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/amazon/drop-repeated-entries-from-a-list-then-at-scale
+Amazon,Find every position of a word in a document,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/amazon/find-every-position-of-a-word-in-a-document
+Amazon,Group accounts linked by shared attributes,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/amazon/group-accounts-linked-by-shared-attributes
+Amazon,Nodes visible from the right side of a binary tree,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/amazon/nodes-visible-from-the-right-side-of-a-binary-tree
+Amazon,Robotics design: push items aside to stow in a cluttered bin,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/amazon/robotics-design-push-items-aside-to-stow-in-a-cluttered-bin
+Amazon,Least recently used cache,Coding,Onsite coding,2,2026-11,none,https://justinterviewed.com/companies/amazon/least-recently-used-cache
+Amazon,Object design for a package locker system,Coding,Onsite coding,2,2026-11,none,https://justinterviewed.com/companies/amazon/object-design-for-a-package-locker-system
+Amazon,Object design for a pizza price calculator,Coding,Onsite coding,2,2026-11,none,https://justinterviewed.com/companies/amazon/object-design-for-a-pizza-price-calculator
+Amazon,AI-assisted assessment: fix back-end bugs in a review site,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/amazon/ai-assisted-assessment-fix-back-end-bugs-in-a-review-site
+Amazon,Circular primes below one million,Coding,,1,2026-11,none,https://justinterviewed.com/companies/amazon/circular-primes-below-one-million
+Amazon,Design a refund processing workflow,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/amazon/design-a-refund-processing-workflow
+Amazon,Design a video service with several quality levels,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/amazon/design-a-video-service-with-several-quality-levels
+Amazon,"Design ad click aggregation, focused on the analytics store",System design,System design,1,2026-11,none,https://justinterviewed.com/companies/amazon/design-ad-click-aggregation-focused-on-the-analytics-store
+Amazon,Design an inventory system,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/amazon/design-an-inventory-system
+Amazon,Fix issue and subtask creation in a full-stack tracker app,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/amazon/fix-issue-and-subtask-creation-in-a-full-stack-tracker-app
+Amazon,Highest bitwise AND after a budget of increments,Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/amazon/highest-bitwise-and-after-a-budget-of-increments
+Amazon,"Largest root-to-leaf, then leaf-to-leaf, path sum",Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/amazon/largest-root-to-leaf-then-leaf-to-leaf-path-sum
+Amazon,Leadership principle questions,Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/amazon/leadership-principle-questions
+Amazon,Longest run of consecutive login days,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/amazon/longest-run-of-consecutive-login-days
+Amazon,"Merge k sorted linked lists, a variant",Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/amazon/merge-k-sorted-linked-lists-a-variant
+Amazon,Message buffer with priority eviction and size-limited drain,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/amazon/message-buffer-with-priority-eviction-and-size-limited-drain
+Amazon,Place a delivery center to minimize inconvenience,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/amazon/place-a-delivery-center-to-minimize-inconvenience
+Amazon,Route packets to servers that join and leave,Coding,Phone screen,1,2026-11,free,https://justinterviewed.com/companies/amazon/route-packets-to-servers-that-join-and-leave
+Amazon,Second largest value in an array with duplicates,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/amazon/second-largest-value-in-an-array-with-duplicates
+Amazon,A course order variant,Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/amazon/a-course-order-variant
+Amazon,Decide whether two people in a family tree are related,Coding,Onsite coding,1,2026-10,members,https://justinterviewed.com/companies/amazon/decide-whether-two-people-in-a-family-tree-are-related
+Amazon,Design a shopping cart that keeps inventory consistent,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/amazon/design-a-shopping-cart-that-keeps-inventory-consistent
+Amazon,Design a URL shortener,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/amazon/design-a-url-shortener
+Amazon,Design an agent-based security event detection service,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/amazon/design-an-agent-based-security-event-detection-service
+Amazon,Find a book title typed with extra or missing spaces,Coding,Onsite coding,1,2026-10,members,https://justinterviewed.com/companies/amazon/find-a-book-title-typed-with-extra-or-missing-spaces
+Amazon,"Run streamed tasks on time, with cancel",Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/amazon/run-streamed-tasks-on-time-with-cancel
+Amazon,Design a job scheduler that runs each job exactly once,System design,System design,1,2026-09,none,https://justinterviewed.com/companies/amazon/design-a-job-scheduler-that-runs-each-job-exactly-once
+Amazon,Iterator with next and hasNext,Coding,,1,2026-08,none,https://justinterviewed.com/companies/amazon/iterator-with-next-and-hasnext
+Amazon,Object design for a shopping cart,Coding,,1,2026-08,none,https://justinterviewed.com/companies/amazon/object-design-for-a-shopping-cart
+Amazon,Top k frequent values,Coding,,1,2026-08,none,https://justinterviewed.com/companies/amazon/top-k-frequent-values
+Amazon,Build a binary tree from parent-child descriptions,Coding,Onsite coding,1,2026-07,none,https://justinterviewed.com/companies/amazon/build-a-binary-tree-from-parent-child-descriptions
+Amazon,Search files by name and size,Coding,Onsite coding,1,2026-07,none,https://justinterviewed.com/companies/amazon/search-files-by-name-and-size
+Microsoft,Least recently used cache,Coding,Phone screen,2,2026-12,members,https://justinterviewed.com/companies/microsoft/least-recently-used-cache
+Microsoft,Are two people connected through friendships,Coding,,1,2026-12,none,https://justinterviewed.com/companies/microsoft/are-two-people-connected-through-friendships
+Microsoft,Can a string be split into dictionary words,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/microsoft/can-a-string-be-split-into-dictionary-words
+Microsoft,Design an ad allocation simulator with exclusions,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/microsoft/design-an-ad-allocation-simulator-with-exclusions
+Microsoft,Design hotel booking in 20 minutes,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/microsoft/design-hotel-booking-in-20-minutes
+Microsoft,Design replay of live traffic to test a new build,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/microsoft/design-replay-of-live-traffic-to-test-a-new-build
+Microsoft,Extend a North America service to Europe,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/microsoft/extend-a-north-america-service-to-europe
+Microsoft,Fewest values to delete to halve an array,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/microsoft/fewest-values-to-delete-to-halve-an-array
+Microsoft,Join shuffled segments by their start and end markers,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/microsoft/join-shuffled-segments-by-their-start-and-end-markers
+Microsoft,"Largest subarray sum, then over a repeated array",Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/microsoft/largest-subarray-sum-then-over-a-repeated-array
+Microsoft,Longest word built one letter at a time,Coding,,1,2026-12,none,https://justinterviewed.com/companies/microsoft/longest-word-built-one-letter-at-a-time
+Microsoft,Maximum of every fixed-size window,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/microsoft/maximum-of-every-fixed-size-window
+Microsoft,ML design: predict employee attrition,ML,ML design,1,2026-12,none,https://justinterviewed.com/companies/microsoft/ml-design-predict-employee-attrition
+Microsoft,Per-client sliding window rate limiter,Coding,,1,2026-12,members,https://justinterviewed.com/companies/microsoft/per-client-sliding-window-rate-limiter
+Microsoft,Print each message at most once every 3 seconds,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/microsoft/print-each-message-at-most-once-every-3-seconds
+Microsoft,The kth missing positive number,Coding,,1,2026-12,none,https://justinterviewed.com/companies/microsoft/the-kth-missing-positive-number
+Microsoft,Translate a sentence word by word,Coding,,1,2026-12,members,https://justinterviewed.com/companies/microsoft/translate-a-sentence-word-by-word
+Microsoft,All subsequences of a string in sorted order,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/microsoft/all-subsequences-of-a-string-in-sorted-order
+Microsoft,Check that brackets are balanced,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/microsoft/check-that-brackets-are-balanced
+Microsoft,"Code an online shop, then design it as a system",Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/microsoft/code-an-online-shop-then-design-it-as-a-system
+Microsoft,"Config store with create, read, update, delete and priorities",Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/microsoft/config-store-with-create-read-update-delete-and-priorities
+Microsoft,Count subarrays whose product is a perfect square,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/microsoft/count-subarrays-whose-product-is-a-perfect-square
+Microsoft,Count subarrays with equal even and odd counts,Coding,,1,2026-11,none,https://justinterviewed.com/companies/microsoft/count-subarrays-with-equal-even-and-odd-counts
+Microsoft,Count track visits with a difference array,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/microsoft/count-track-visits-with-a-difference-array
+Microsoft,Largest team where one member overlaps everyone,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/microsoft/largest-team-where-one-member-overlaps-everyone
+Microsoft,Least time to process tasks with priority positions,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/microsoft/least-time-to-process-tasks-with-priority-positions
+Microsoft,Longest substring without repeated characters,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/microsoft/longest-substring-without-repeated-characters
+Microsoft,Serve fast data from two slow dependent services,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/microsoft/serve-fast-data-from-two-slow-dependent-services
+Microsoft,Spread through a grid from many sources,Coding,,1,2026-11,none,https://justinterviewed.com/companies/microsoft/spread-through-a-grid-from-many-sources
+Microsoft,A meeting rooms variant,Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/microsoft/a-meeting-rooms-variant
+Microsoft,A next permutation variant,Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/microsoft/a-next-permutation-variant
+Microsoft,Copy a doubly linked list with extra pointers,Coding,Behavioral,1,2026-10,none,https://justinterviewed.com/companies/microsoft/copy-a-doubly-linked-list-with-extra-pointers
+Microsoft,Data science cases on causal inference,Data science,,1,2026-10,none,https://justinterviewed.com/companies/microsoft/data-science-cases-on-causal-inference
+Microsoft,Design a compute control plane and load balancer,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/microsoft/design-a-compute-control-plane-and-load-balancer
+Microsoft,Design online tic-tac-toe with REST only,System design,Behavioral,1,2026-10,none,https://justinterviewed.com/companies/microsoft/design-online-tic-tac-toe-with-rest-only
+Microsoft,Design product pages with tracked share links and rewards,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/microsoft/design-product-pages-with-tracked-share-links-and-rewards
+Microsoft,Design storage for massive logs,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/microsoft/design-storage-for-massive-logs
+Microsoft,Smallest ship capacity to deliver within D days,Coding,,1,2026-10,none,https://justinterviewed.com/companies/microsoft/smallest-ship-capacity-to-deliver-within-d-days
+Microsoft,Top k frequent values,Coding,Phone screen,1,2026-10,none,https://justinterviewed.com/companies/microsoft/top-k-frequent-values
+Microsoft,Convert a hex string to an IPv4 address,Coding,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/microsoft/convert-a-hex-string-to-an-ipv4-address
+Microsoft,Give table columns stable unique names,Coding,Onsite coding,1,2026-09,free,https://justinterviewed.com/companies/microsoft/give-table-columns-stable-unique-names
+Microsoft,Parse an integer string in any base,Coding,Phone screen,1,2026-09,members,https://justinterviewed.com/companies/microsoft/parse-an-integer-string-in-any-base
+Microsoft,Recover sorted digits from scrambled digit words,Coding,Onsite coding,1,2026-09,members,https://justinterviewed.com/companies/microsoft/recover-sorted-digits-from-scrambled-digit-words
+Microsoft,0-1 knapsack in a story,Coding,Online assessment,1,2026-08,none,https://justinterviewed.com/companies/microsoft/0-1-knapsack-in-a-story
+Microsoft,Count non-decreasing arrays with given digit sums,Coding,Online assessment,1,2026-01,none,https://justinterviewed.com/companies/microsoft/count-non-decreasing-arrays-with-given-digit-sums
+Microsoft,Ways to write n as consecutive numbers,Coding,Online assessment,1,2026-01,none,https://justinterviewed.com/companies/microsoft/ways-to-write-n-as-consecutive-numbers
+Google,Primes that stay prime as digits are removed,Coding,Onsite coding,2,2026-12,none,https://justinterviewed.com/companies/google/primes-that-stay-prime-as-digits-are-removed
+Google,Serve the highest-score ad without repeating it,Coding,Onsite coding,2,2026-12,members,https://justinterviewed.com/companies/google/serve-the-highest-score-ad-without-repeating-it
+Google,Split shifts into segments of who is working,Coding,Onsite coding,2,2026-12,free,https://justinterviewed.com/companies/google/split-shifts-into-segments-of-who-is-working
+Google,Add ranges and test points,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/google/add-ranges-and-test-points
+Google,AI coding: find bugs in a build system,Coding,AI-assisted coding,1,2026-12,none,https://justinterviewed.com/companies/google/ai-coding-find-bugs-in-a-build-system
+Google,AI coding: per-device scores over time windows,Coding,AI-assisted coding,1,2026-12,none,https://justinterviewed.com/companies/google/ai-coding-per-device-scores-over-time-windows
+Google,AI-assisted code reading: a circuit breaker,Coding,AI-assisted coding,1,2026-12,none,https://justinterviewed.com/companies/google/ai-assisted-code-reading-a-circuit-breaker
+Google,Behavioral round with follow-ups on each story,Behavioral,,1,2026-12,none,https://justinterviewed.com/companies/google/behavioral-round-with-follow-ups-on-each-story
+Google,Count subarrays with exactly k distinct values,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/google/count-subarrays-with-exactly-k-distinct-values
+Google,"Earliest time everyone is connected, then unfriends",Coding,Onsite coding,1,2026-12,members,https://justinterviewed.com/companies/google/earliest-time-everyone-is-connected-then-unfriends
+Google,Fewest hand moves to play a piece,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/google/fewest-hand-moves-to-play-a-piece
+Google,Largest files under a directory,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/google/largest-files-under-a-directory
+Google,Most profit from non-overlapping jobs,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/google/most-profit-from-non-overlapping-jobs
+Google,Move L and R through X to reach a target string,Coding,Onsite coding,1,2026-12,members,https://justinterviewed.com/companies/google/move-l-and-r-through-x-to-reach-a-target-string
+Google,"Technical design conversation: failures, metrics, tradeoffs",System design,,1,2026-12,none,https://justinterviewed.com/companies/google/technical-design-conversation-failures-metrics-tradeoffs
+Google,Total document lengths through an async lookup API,Coding,,1,2026-12,none,https://justinterviewed.com/companies/google/total-document-lengths-through-an-async-lookup-api
+Google,Which tiles complete a winning hand,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/google/which-tiles-complete-a-winning-hand
+Google,Apply range updates with a difference array,Coding,,1,2026-11,none,https://justinterviewed.com/companies/google/apply-range-updates-with-a-difference-array
+Google,Count adjacent substrings with the same letter set,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/google/count-adjacent-substrings-with-the-same-letter-set
+Google,Design an agent that handles returns,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/google/design-an-agent-that-handles-returns
+Google,Longest subarray whose max and min stay within a limit,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/google/longest-subarray-whose-max-and-min-stay-within-a-limit
+Google,"ML design: score images as positive, negative or neutral",ML,,1,2026-11,none,https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral
+Google,Security questions: cloud migration and an attacker's view,System design,,1,2026-11,none,https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view
+Google,Words a swipe across a keyboard could mean,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/google/words-a-swipe-across-a-keyboard-could-mean
+Google,Data science cases on experiment design,Data science,,1,2026-10,none,https://justinterviewed.com/companies/google/data-science-cases-on-experiment-design
+Google,"Analyst case: spam review with a classifier, an agent and people",Analytics,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/google/analyst-case-spam-review-with-a-classifier-an-agent-and-people
+Google,Analyst SQL with vague metric definitions,SQL,,1,2026-09,none,https://justinterviewed.com/companies/google/analyst-sql-with-vague-metric-definitions
+Google,Count graph paths that spell each prefix of a word,Coding,Phone screen,1,2026-08,members,https://justinterviewed.com/companies/google/count-graph-paths-that-spell-each-prefix-of-a-word
+Google,Fewest racks for servers under bandwidth and power,Coding,,1,2026-08,none,https://justinterviewed.com/companies/google/fewest-racks-for-servers-under-bandwidth-and-power
+Google,Count numbers with distinct digits and no valley,Coding,Onsite coding,1,2026-07,members,https://justinterviewed.com/companies/google/count-numbers-with-distinct-digits-and-no-valley
+Google,Longest downhill path where momentum allows a climb,Coding,Onsite coding,1,2026-07,members,https://justinterviewed.com/companies/google/longest-downhill-path-where-momentum-allows-a-climb
+Google,Detect and remove words in a character stream,Coding,Onsite coding,1,2026-02,none,https://justinterviewed.com/companies/google/detect-and-remove-words-in-a-character-stream
+Google,"Reflect and rotate a matrix, then sparse and 3D",Coding,Onsite coding,1,2026-02,none,https://justinterviewed.com/companies/google/reflect-and-rotate-a-matrix-then-sparse-and-3d
+Oracle,Assign jobs to workers by capacity,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/oracle/assign-jobs-to-workers-by-capacity
+Oracle,Count requests dropped under three rate limits,Coding,Onsite coding,1,2026-11,free,https://justinterviewed.com/companies/oracle/count-requests-dropped-under-three-rate-limits
+Oracle,Design a URL shortener,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/oracle/design-a-url-shortener
+Oracle,Design a VM provisioning service,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/oracle/design-a-vm-provisioning-service
+Oracle,Logger that passes messages through handlers,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/oracle/logger-that-passes-messages-through-handlers
+Oracle,Remove parentheses from a plus and minus expression,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/oracle/remove-parentheses-from-a-plus-and-minus-expression
+Oracle,Shortest substring to delete so letters are unique,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/oracle/shortest-substring-to-delete-so-letters-are-unique
+Oracle,Shortest window with required counts of elements,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/oracle/shortest-window-with-required-counts-of-elements
+Oracle,Traffic lights with a pedestrian button,Coding,System design,1,2026-11,members,https://justinterviewed.com/companies/oracle/traffic-lights-with-a-pedestrian-button
+Oracle,"Coin change, then each coin used once",Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/oracle/coin-change-then-each-coin-used-once
+Oracle,"Count islands, then the largest island after one change",Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/oracle/count-islands-then-the-largest-island-after-one-change
+Oracle,"Make an expensive service cheap, then thread-safe",Coding,System design,1,2026-10,members,https://justinterviewed.com/companies/oracle/make-an-expensive-service-cheap-then-thread-safe
+Oracle,Object design for a chess game,Coding,System design,1,2026-10,none,https://justinterviewed.com/companies/oracle/object-design-for-a-chess-game
+Oracle,Patch and deploy storage hosts without customer impact,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/oracle/patch-and-deploy-storage-hosts-without-customer-impact
+Oracle,Remove runs of k equal adjacent characters,Coding,Phone screen,1,2026-10,none,https://justinterviewed.com/companies/oracle/remove-runs-of-k-equal-adjacent-characters
+Oracle,Shortest subarray whose distinct values reach a target,Coding,Phone screen,1,2026-10,members,https://justinterviewed.com/companies/oracle/shortest-subarray-whose-distinct-values-reach-a-target
+Oracle,Design GPU health checks that trigger repairs,System design,System design,1,2026-09,none,https://justinterviewed.com/companies/oracle/design-gpu-health-checks-that-trigger-repairs
+Oracle,Fewest jumps to reach the end of an array,Coding,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/oracle/fewest-jumps-to-reach-the-end-of-an-array
+Oracle,"Tokens that expire, renew and get counted",Coding,Phone screen,1,2026-09,members,https://justinterviewed.com/companies/oracle/tokens-that-expire-renew-and-get-counted
+Oracle,Add one to a number stored as digits,Coding,,1,2026-08,members,https://justinterviewed.com/companies/oracle/add-one-to-a-number-stored-as-digits
+Oracle,Design a distributed rate limiter,System design,System design,1,2026-08,none,https://justinterviewed.com/companies/oracle/design-a-distributed-rate-limiter
+Oracle,Design a healthcare data ingestion pipeline,System design,System design,1,2026-08,none,https://justinterviewed.com/companies/oracle/design-a-healthcare-data-ingestion-pipeline
+Oracle,"Most frequent k values, larger value wins ties",Coding,,1,2026-08,members,https://justinterviewed.com/companies/oracle/most-frequent-k-values-larger-value-wins-ties
+Oracle,Split a string into exactly three palindromes,Coding,,1,2026-08,members,https://justinterviewed.com/companies/oracle/split-a-string-into-exactly-three-palindromes
+Meta,AI coding: extend a maze solver step by step,Coding,AI-assisted coding,2,2026-12,none,https://justinterviewed.com/companies/meta/ai-coding-extend-a-maze-solver-step-by-step
+Meta,AI coding: friend recommendations at scale,Coding,AI-assisted coding,2,2026-12,none,https://justinterviewed.com/companies/meta/ai-coding-friend-recommendations-at-scale
+Meta,Data engineering onsite: three scenarios,Data,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/meta/data-engineering-onsite-three-scenarios
+Meta,Data engineering screen: online grocery app,Data,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/meta/data-engineering-screen-online-grocery-app
+Meta,Decide whether a string is a valid number,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/meta/decide-whether-a-string-is-a-valid-number
+Meta,Design a food delivery service,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/meta/design-a-food-delivery-service
+Meta,Design search over posts with only a key-value store,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/meta/design-search-over-posts-with-only-a-key-value-store
+Meta,Dot product of two sparse vectors,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/meta/dot-product-of-two-sparse-vectors
+Meta,Find any local minimum in an array,Coding,,1,2026-12,none,https://justinterviewed.com/companies/meta/find-any-local-minimum-in-an-array
+Meta,Least total index movement to sort an array,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/meta/least-total-index-movement-to-sort-an-array
+Meta,Median of every sliding window,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/meta/median-of-every-sliding-window
+Meta,ML coding: IoU and beam search,ML,,1,2026-12,none,https://justinterviewed.com/companies/meta/ml-coding-iou-and-beam-search
+Meta,ML design: adapt a model to data from new hardware,ML,ML design,1,2026-12,none,https://justinterviewed.com/companies/meta/ml-design-adapt-a-model-to-data-from-new-hardware
+Meta,Multiply sparse matrices given in dense form,Coding,,1,2026-12,free,https://justinterviewed.com/companies/meta/multiply-sparse-matrices-given-in-dense-form
+Meta,Troubleshoot a single-host website returning errors,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/meta/troubleshoot-a-single-host-website-returning-errors
+Meta,AI coding: most unique characters problem,Coding,AI-assisted coding,2,2026-11,none,https://justinterviewed.com/companies/meta/ai-coding-most-unique-characters-problem
+Meta,AI coding: schedule dish steps across chefs,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/meta/ai-coding-schedule-dish-steps-across-chefs
+Meta,AI system design: agentic ticket triage,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/meta/ai-system-design-agentic-ticket-triage
+Meta,Banking system assessment in levels,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/meta/banking-system-assessment-in-levels
+Meta,Design a music player with charts shared with friends,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/meta/design-a-music-player-with-charts-shared-with-friends
+Meta,Design a news feed,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/meta/design-a-news-feed
+Meta,Dot product of vectors with long runs,Coding,,1,2026-11,none,https://justinterviewed.com/companies/meta/dot-product-of-vectors-with-long-runs
+Meta,Implement multi-head attention,ML,,1,2026-11,none,https://justinterviewed.com/companies/meta/implement-multi-head-attention
+Meta,AI coding: clear a deck by picking cards that sum to 15,Coding,AI-assisted coding,2,2026-10,none,https://justinterviewed.com/companies/meta/ai-coding-clear-a-deck-by-picking-cards-that-sum-to-15
+Meta,Data engineering screen: SQL and Python sets,Data,Phone screen,1,2026-10,none,https://justinterviewed.com/companies/meta/data-engineering-screen-sql-and-python-sets
+Meta,ML design: ads recommendation,ML,ML design,1,2026-10,none,https://justinterviewed.com/companies/meta/ml-design-ads-recommendation
+Meta,Check a word against an abbreviation,Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/meta/check-a-word-against-an-abbreviation
+Meta,Data engineering leadership screen,Behavioral,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/meta/data-engineering-leadership-screen
+Meta,Data engineering screen: game monetization,Data,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/meta/data-engineering-screen-game-monetization
+Meta,Design a game leaderboard that shows the closest scores,System design,System design,1,2026-09,none,https://justinterviewed.com/companies/meta/design-a-game-leaderboard-that-shows-the-closest-scores
+Meta,Design a ride sharing service,System design,System design,1,2026-09,none,https://justinterviewed.com/companies/meta/design-a-ride-sharing-service
+Meta,Shortest clear path through a binary grid,Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/meta/shortest-clear-path-through-a-binary-grid
+Meta,Production engineer coding: dinosaur speeds,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/meta/production-engineer-coding-dinosaur-speeds
+Meta,Production engineer: Linux debugging and systems,Coding,Phone screen,1,2026-08,none,https://justinterviewed.com/companies/meta/production-engineer-linux-debugging-and-systems
+Meta,AI coding: a substring question,Coding,AI-assisted coding,1,2026-05,none,https://justinterviewed.com/companies/meta/ai-coding-a-substring-question
+Meta,AI coding: paranoid echo,Coding,AI-assisted coding,1,2026-05,none,https://justinterviewed.com/companies/meta/ai-coding-paranoid-echo
+Meta,ML design: event recommendation,ML,ML design,1,2026-05,none,https://justinterviewed.com/companies/meta/ml-design-event-recommendation
+Meta,ML design: short video ranking,ML,ML design,1,2026-05,none,https://justinterviewed.com/companies/meta/ml-design-short-video-ranking
+LinkedIn,AI coding: speed up and quantize a character model,Coding,AI-assisted coding,1,2026-12,none,https://justinterviewed.com/companies/linkedin/ai-coding-speed-up-and-quantize-a-character-model
+LinkedIn,Alert monitor with windows and per-minute spikes,Coding,Onsite coding,1,2026-12,free,https://justinterviewed.com/companies/linkedin/alert-monitor-with-windows-and-per-minute-spikes
+LinkedIn,Coding with AI: beat a ranking baseline,Coding,AI-assisted coding,1,2026-12,none,https://justinterviewed.com/companies/linkedin/coding-with-ai-beat-a-ranking-baseline
+LinkedIn,Design a key-value store,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/linkedin/design-a-key-value-store
+LinkedIn,Improve a multi-stage ranking system with LLMs,ML,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/linkedin/improve-a-multi-stage-ranking-system-with-llms
+LinkedIn,Improve a two-stage resume retrieval system,ML,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/linkedin/improve-a-two-stage-resume-retrieval-system
+LinkedIn,Java and operating system basics in a screen,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/linkedin/java-and-operating-system-basics-in-a-screen
+LinkedIn,ML design: optimize ads for qualified leads,ML,ML design,1,2026-12,none,https://justinterviewed.com/companies/linkedin/ml-design-optimize-ads-for-qualified-leads
+LinkedIn,ML design: split a candidate budget across feed sources,ML,ML design,1,2026-12,none,https://justinterviewed.com/companies/linkedin/ml-design-split-a-candidate-budget-across-feed-sources
+LinkedIn,ML fundamentals: logistic regression in depth,ML,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/linkedin/ml-fundamentals-logistic-regression-in-depth
+LinkedIn,Tallest stack of blocks that can bear the load,Coding,Onsite coding,1,2026-12,members,https://justinterviewed.com/companies/linkedin/tallest-stack-of-blocks-that-can-bear-the-load
+LinkedIn,"Weighted sum of a nested list, deepest counts least",Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/linkedin/weighted-sum-of-a-nested-list-deepest-counts-least
+LinkedIn,"Unique permutations, and where two lists meet",Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/linkedin/unique-permutations-and-where-two-lists-meet
+Netflix,Design social media sentiment tracking,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/netflix/design-social-media-sentiment-tracking
+Netflix,Keep same-category ads apart in a ranked list,Coding,System design,1,2026-12,none,https://justinterviewed.com/companies/netflix/keep-same-category-ads-apart-in-a-ranked-list
+Netflix,"Parking lot with small, medium and large spots",Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/netflix/parking-lot-with-small-medium-and-large-spots
+Netflix,Cache that evicts the heaviest entries first,Coding,Onsite coding,1,2026-11,free,https://justinterviewed.com/companies/netflix/cache-that-evicts-the-heaviest-entries-first
+Netflix,Cache where every entry expires after the same time,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/netflix/cache-where-every-entry-expires-after-the-same-time
+Netflix,Design an ad frequency cap,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/netflix/design-an-ad-frequency-cap
+Netflix,Data model for publisher rules such as minimum bids,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/netflix/data-model-for-publisher-rules-such-as-minimum-bids
+Netflix,Design a product page with live prices and checkout,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/netflix/design-a-product-page-with-live-prices-and-checkout
+Netflix,Fewest terms to finish courses with prerequisites,Coding,Phone screen,1,2026-10,none,https://justinterviewed.com/companies/netflix/fewest-terms-to-finish-courses-with-prerequisites
+Netflix,"Run commands with undo, then redo",Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/netflix/run-commands-with-undo-then-redo
+Nuro,Design aggregation of vehicle metrics,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/nuro/design-aggregation-of-vehicle-metrics
+Nuro,Design a job scheduler with GPU and CPU stages,System design,System design,2,2026-10,none,https://justinterviewed.com/companies/nuro/design-a-job-scheduler-with-gpu-and-cpu-stages
+Nuro,Assign each robot a nearest item on a grid,Coding,Phone screen,1,2026-10,free,https://justinterviewed.com/companies/nuro/assign-each-robot-a-nearest-item-on-a-grid
+Nuro,Merge k sorted streams of timestamped records in C++,Coding,,1,2026-10,members,https://justinterviewed.com/companies/nuro/merge-k-sorted-streams-of-timestamped-records-in-c
+Nuro,Weighted random letters with add and remove,Coding,,1,2026-10,none,https://justinterviewed.com/companies/nuro/weighted-random-letters-with-add-and-remove
+Nuro,Design a shared distributed training platform,System design,ML design,1,2026-09,none,https://justinterviewed.com/companies/nuro/design-a-shared-distributed-training-platform
+Nuro,"Order tasks by dependencies, then with threads",Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/nuro/order-tasks-by-dependencies-then-with-threads
+Nuro,Thread-safe task store that dispatches to workers,Coding,Onsite coding,1,2026-09,none,https://justinterviewed.com/companies/nuro/thread-safe-task-store-that-dispatches-to-workers
+Goldman Sachs,Fewest edits to give letters equal counts,Coding,,1,2026-12,members,https://justinterviewed.com/companies/goldmansachs/fewest-edits-to-give-letters-equal-counts
+Goldman Sachs,"Split an array into three groups, minimize gaps",Coding,,1,2026-12,free,https://justinterviewed.com/companies/goldmansachs/split-an-array-into-three-groups-minimize-gaps
+Goldman Sachs,Timed probability and linear algebra questions,Finance,,1,2026-12,none,https://justinterviewed.com/companies/goldmansachs/timed-probability-and-linear-algebra-questions
+Goldman Sachs,Estimate pi with a square of cardboard and a die,Coding,,1,2026-10,members,https://justinterviewed.com/companies/goldmansachs/estimate-pi-with-a-square-of-cardboard-and-a-die
+Goldman Sachs,Power of ten check and Newton's square root,Coding,,1,2026-10,none,https://justinterviewed.com/companies/goldmansachs/power-of-ten-check-and-newton-s-square-root
+Goldman Sachs,Shortest tour through every city,Coding,,1,2026-10,none,https://justinterviewed.com/companies/goldmansachs/shortest-tour-through-every-city
+Goldman Sachs,Collect the most rocks on a grid path,Coding,,1,2026-09,members,https://justinterviewed.com/companies/goldmansachs/collect-the-most-rocks-on-a-grid-path
+Goldman Sachs,First character that does not repeat,Coding,,1,2026-09,none,https://justinterviewed.com/companies/goldmansachs/first-character-that-does-not-repeat
+Pinterest,Are two pins related through shared boards,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/pinterest/are-two-pins-related-through-shared-boards
+Pinterest,Design a leaderboard,System design,System design,1,2026-12,none,https://justinterviewed.com/companies/pinterest/design-a-leaderboard
+Pinterest,Elevator problem,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/pinterest/elevator-problem
+Pinterest,Add and multiply sparse matrices,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/pinterest/add-and-multiply-sparse-matrices
+Pinterest,ML design: detect unsafe pins,ML,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/pinterest/ml-design-detect-unsafe-pins
+Pinterest,ML design: which board a user saves a pin to,ML,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/pinterest/ml-design-which-board-a-user-saves-a-pin-to
+Pinterest,Query policy violation records,Coding,Onsite coding,1,2026-11,free,https://justinterviewed.com/companies/pinterest/query-policy-violation-records
+Pinterest,Top pins when k changes per call,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/pinterest/top-pins-when-k-changes-per-call
