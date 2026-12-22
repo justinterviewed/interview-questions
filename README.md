@@ -1,8 +1,8 @@
 # Real interview questions by company
 
-Questions candidates were asked in interviews at 23 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+Questions candidates were asked in interviews at 37 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**909 questions, 1,459 first-hand reports, 216 full write-ups (23 free to read). Newest report: 2026-12. Data as of 2026-12-21.**
+**1,070 questions, 1,644 first-hand reports, 216 full write-ups (23 free to read). Newest report: 2026-12. Data as of 2026-12-21.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -36,7 +36,7 @@ The 25 most recently reported questions, most reported first within a month.
 | 2026-12 | [Stripe](companies/stripe.md) | [Design a ledger](https://justinterviewed.com/companies/stripe/design-a-ledger?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 5 |  |
 | 2026-12 | [OpenAI](companies/openai.md) | [Behavioral round](https://justinterviewed.com/companies/openai/behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 4 |  |
 | 2026-12 | [OpenAI](companies/openai.md) | [Numerically stable streaming entropy](https://justinterviewed.com/companies/openai/numerically-stable-streaming-entropy?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | 4 | Members |
-| 2026-12 | [OpenAI](companies/openai.md) | [Find unusual images in an unlabeled collection](https://justinterviewed.com/companies/openai/find-unusual-images-in-an-unlabeled-collection?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | 3 |  |
+| 2026-12 | [DoorDash](companies/doordash.md) | [Aggregate a bootstrap API from several services](https://justinterviewed.com/companies/doordash/aggregate-a-bootstrap-api-from-several-services?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 4 |  |
 
 ## Most reported
 
@@ -92,6 +92,20 @@ The 20 questions with the most first-hand reports.
 | [Nuro](companies/nuro.md) | 8 | 9 | 2026-12 | [Assign each robot a nearest item on a grid](https://justinterviewed.com/companies/nuro/assign-each-robot-a-nearest-item-on-a-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Goldman Sachs](companies/goldmansachs.md) | 8 | 8 | 2026-12 | [Split an array into three groups, minimize gaps](https://justinterviewed.com/companies/goldmansachs/split-an-array-into-three-groups-minimize-gaps?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Pinterest](companies/pinterest.md) | 8 | 8 | 2026-12 | [Query policy violation records](https://justinterviewed.com/companies/pinterest/query-policy-violation-records?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Airbnb](companies/airbnb.md) | 17 | 19 | 2026-12 |  |
+| [Citadel](companies/citadel.md) | 12 | 13 | 2026-12 |  |
+| [Disney](companies/disney.md) | 9 | 9 | 2026-09 |  |
+| [DoorDash](companies/doordash.md) | 10 | 13 | 2026-12 |  |
+| [Jump Trading](companies/jumptrading.md) | 12 | 12 | 2026-12 |  |
+| [Anduril](companies/anduril.md) | 8 | 8 | 2026-12 |  |
+| [Snapchat](companies/snapchat.md) | 10 | 11 | 2026-12 |  |
+| [Pure Storage](companies/purestorage.md) | 8 | 13 | 2026-12 |  |
+| [Whatnot](companies/whatnot.md) | 9 | 16 | 2026-11 |  |
+| [Reddit](companies/reddit.md) | 11 | 11 | 2026-12 |  |
+| [Confluent](companies/confluent.md) | 10 | 11 | 2026-12 |  |
+| [Tesla](companies/tesla.md) | 8 | 8 | 2026-11 |  |
+| [Bloomberg](companies/bloomberg.md) | 17 | 18 | 2026-12 |  |
+| [Salesforce](companies/salesforce.md) | 20 | 23 | 2026-12 |  |
 
 ## How the list is made
 
