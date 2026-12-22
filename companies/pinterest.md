@@ -8,8 +8,8 @@
 | [Design a leaderboard](https://justinterviewed.com/companies/pinterest/design-a-leaderboard?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |
 | [Elevator problem](https://justinterviewed.com/companies/pinterest/elevator-problem?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [Add and multiply sparse matrices](https://justinterviewed.com/companies/pinterest/add-and-multiply-sparse-matrices?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
-| [ML design: detect unsafe pins](https://justinterviewed.com/companies/pinterest/ml-design-detect-unsafe-pins?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-11 |  |
-| [ML design: which board a user saves a pin to](https://justinterviewed.com/companies/pinterest/ml-design-which-board-a-user-saves-a-pin-to?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-11 |  |
+| [ML design: detect unsafe pins](https://justinterviewed.com/companies/pinterest/ml-design-detect-unsafe-pins?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite | 1 | 2026-11 | Members |
+| [ML design: which board a user saves a pin to](https://justinterviewed.com/companies/pinterest/ml-design-which-board-a-user-saves-a-pin-to?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite | 1 | 2026-11 | Members |
 | [Query policy violation records](https://justinterviewed.com/companies/pinterest/query-policy-violation-records?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Free |
 | [Top pins when k changes per call](https://justinterviewed.com/companies/pinterest/top-pins-when-k-changes-per-call?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 

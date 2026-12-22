@@ -2,7 +2,7 @@
 
 Questions candidates were asked in interviews at 80 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,150 questions, 1,811 first-hand reports, 813 full write-ups (45 free to read). Newest report: 2026-12. Data as of 2026-12-22.**
+**1,150 questions, 1,810 first-hand reports, 862 full write-ups (45 free to read). Newest report: 2026-12. Data as of 2026-12-22.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -71,7 +71,7 @@ The 20 questions with the most first-hand reports.
 | :-- | --: | --: | :-- | :-- |
 | [OpenAI](companies/openai.md) | 118 | 305 | 2026-12 | [In-memory graph store](https://justinterviewed.com/companies/openai/in-memory-graph-store?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Anthropic](companies/anthropic.md) | 55 | 160 | 2026-12 | [Build a trace timeline from sampled call stacks](https://justinterviewed.com/companies/anthropic/build-a-trace-timeline-from-sampled-call-stacks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Stripe](companies/stripe.md) | 109 | 221 | 2026-12 | [When to send subscription emails](https://justinterviewed.com/companies/stripe/when-to-send-subscription-emails?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Stripe](companies/stripe.md) | 109 | 220 | 2026-12 | [When to send subscription emails](https://justinterviewed.com/companies/stripe/when-to-send-subscription-emails?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Databricks](companies/databricks.md) | 26 | 86 | 2026-12 | [Thread-safe durable log writer](https://justinterviewed.com/companies/databricks/thread-safe-durable-log-writer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [xAI](companies/xai.md) | 20 | 29 | 2026-10 | [Take-home: insights service for social posts](https://justinterviewed.com/companies/xai/take-home-insights-service-for-social-posts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Uber](companies/uber.md) | 68 | 115 | 2026-12 | [Locate robots from distances to blockers](https://justinterviewed.com/companies/uber/locate-robots-from-distances-to-blockers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |

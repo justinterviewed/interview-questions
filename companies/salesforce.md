@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Design a metrics monitoring and alerting system](https://justinterviewed.com/companies/salesforce/design-a-metrics-monitoring-and-alerting-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 |  |
+| [Design a metrics monitoring and alerting system](https://justinterviewed.com/companies/salesforce/design-a-metrics-monitoring-and-alerting-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 | Members |
 | [Fewest meeting rooms](https://justinterviewed.com/companies/salesforce/fewest-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round, Phone screen | 2 | 2026-12 | Members |
 | [Assessment: a prompt task, easy coding, SQL and a quiz](https://justinterviewed.com/companies/salesforce/assessment-a-prompt-task-easy-coding-sql-and-a-quiz?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
 | [Fellowship deep dive: product judgment and trade-offs](https://justinterviewed.com/companies/salesforce/fellowship-deep-dive-product-judgment-and-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-12 | Members |
@@ -14,7 +14,7 @@
 | [Assessment: accept a message once per K time units](https://justinterviewed.com/companies/salesforce/assessment-accept-a-message-once-per-k-time-units?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Count triplets with a sum below a target](https://justinterviewed.com/companies/salesforce/count-triplets-with-a-sum-below-a-target?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Combinations that add up to a target](https://justinterviewed.com/companies/salesforce/combinations-that-add-up-to-a-target?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
-| [Rate limit internal build jobs](https://justinterviewed.com/companies/salesforce/rate-limit-internal-build-jobs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-10 |  |
+| [Rate limit internal build jobs](https://justinterviewed.com/companies/salesforce/rate-limit-internal-build-jobs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-10 | Members |
 | [Assessment: compress a string in place](https://justinterviewed.com/companies/salesforce/assessment-compress-a-string-in-place?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-09 | Members |
 | [Assessment: fewest power-of-two steps to zero](https://justinterviewed.com/companies/salesforce/assessment-fewest-power-of-two-steps-to-zero?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-09 | Members |
 | [Design a coffee shop ordering system](https://justinterviewed.com/companies/salesforce/design-a-coffee-shop-ordering-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-09 |  |
