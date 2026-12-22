@@ -6,7 +6,7 @@
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Design a donation system](https://justinterviewed.com/companies/whatnot/design-a-donation-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 5 | 2026-11 | Free |
 | [Merge two sorted arrays of squares](https://justinterviewed.com/companies/whatnot/merge-two-sorted-arrays-of-squares?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 | Members |
-| [Product sense: improve the app](https://justinterviewed.com/companies/whatnot/product-sense-improve-the-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Product |  | 2 | 2026-11 |  |
+| [Product sense: improve the app](https://justinterviewed.com/companies/whatnot/product-sense-improve-the-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Product |  | 2 | 2026-11 | Members |
 | [Remove adjacent duplicates, then whole runs](https://justinterviewed.com/companies/whatnot/remove-adjacent-duplicates-then-whole-runs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 2 | 2026-11 | Members |
 | [AI-assisted: extend an auction system](https://justinterviewed.com/companies/whatnot/ai-assisted-extend-an-auction-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 | Members |
 | [Count user journeys in a prefix tree](https://justinterviewed.com/companies/whatnot/count-user-journeys-in-a-prefix-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |

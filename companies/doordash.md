@@ -13,6 +13,6 @@
 | [Debug a restaurant order system](https://justinterviewed.com/companies/doordash/debug-a-restaurant-order-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Design a three-day donation event](https://justinterviewed.com/companies/doordash/design-a-three-day-donation-event?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Top orders to pack by earliest dasher arrival](https://justinterviewed.com/companies/doordash/top-orders-to-pack-by-earliest-dasher-arrival?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
-| [Data science screen: a schema case and reading AI-written code](https://justinterviewed.com/companies/doordash/data-science-screen-a-schema-case-and-reading-ai-written-code?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | AI-assisted coding | 1 | 2026-10 |  |
+| [Data science screen: a schema case and reading AI-written code](https://justinterviewed.com/companies/doordash/data-science-screen-a-schema-case-and-reading-ai-written-code?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | AI-assisted coding | 1 | 2026-10 | Members |
 
 [All companies](../README.md)

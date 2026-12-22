@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Data science case: a new short-video tab](https://justinterviewed.com/companies/snapchat/data-science-case-a-new-short-video-tab?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Phone screen | 1 | 2026-12 |  |
+| [Data science case: a new short-video tab](https://justinterviewed.com/companies/snapchat/data-science-case-a-new-short-video-tab?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Phone screen | 1 | 2026-12 | Members |
 | [ML design: short video recommendation and ranking](https://justinterviewed.com/companies/snapchat/ml-design-short-video-recommendation-and-ranking?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 2 | 2026-11 | Free |
 | [AI-assisted: build one-on-one chat from scratch](https://justinterviewed.com/companies/snapchat/ai-assisted-build-one-on-one-chat-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 |  |
 | [Design a photo memories feature](https://justinterviewed.com/companies/snapchat/design-a-photo-memories-feature?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |

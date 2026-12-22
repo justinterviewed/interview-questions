@@ -2,7 +2,7 @@
 
 Questions candidates were asked in interviews at 80 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,150 questions, 1,816 first-hand reports, 766 full write-ups (45 free to read). Newest report: 2026-12. Data as of 2026-12-22.**
+**1,150 questions, 1,811 first-hand reports, 790 full write-ups (45 free to read). Newest report: 2026-12. Data as of 2026-12-22.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -33,10 +33,10 @@ The 25 most recently reported questions, most reported first within a month.
 | 2026-12 | [Databricks](companies/databricks.md) | [Fastest commute on a grid by transport mode](https://justinterviewed.com/companies/databricks/fastest-commute-on-a-grid-by-transport-mode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 6 | Members |
 | 2026-12 | [OpenAI](companies/openai.md) | [Design a PC game store and launcher backend](https://justinterviewed.com/companies/openai/design-a-pc-game-store-and-launcher-backend?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 5 | Members |
 | 2026-12 | [OpenAI](companies/openai.md) | [Simulate a building's elevators](https://justinterviewed.com/companies/openai/simulate-a-building-s-elevators?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 5 | Members |
-| 2026-12 | [OpenAI](companies/openai.md) | [Walk through a past project](https://justinterviewed.com/companies/openai/walk-through-a-past-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 5 |  |
 | 2026-12 | [Stripe](companies/stripe.md) | [Design a ledger](https://justinterviewed.com/companies/stripe/design-a-ledger?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 5 | Members |
 | 2026-12 | [OpenAI](companies/openai.md) | [Behavioral round](https://justinterviewed.com/companies/openai/behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 4 |  |
 | 2026-12 | [OpenAI](companies/openai.md) | [Numerically stable streaming entropy](https://justinterviewed.com/companies/openai/numerically-stable-streaming-entropy?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | 4 | Members |
+| 2026-12 | [OpenAI](companies/openai.md) | [Walk through a past project](https://justinterviewed.com/companies/openai/walk-through-a-past-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 4 | Members |
 
 ## Most reported
 
@@ -46,15 +46,15 @@ The 20 questions with the most first-hand reports.
 | --: | :-- | :-- | :-- | :-- | :-- |
 | 30 | [OpenAI](companies/openai.md) | [Spread of infection across a grid](https://justinterviewed.com/companies/openai/spread-of-infection-across-a-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-12 | Members |
 | 16 | [Anthropic](companies/anthropic.md) | [Design an inference API](https://justinterviewed.com/companies/anthropic/design-an-inference-api?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 2026-12 | Members |
-| 15 | [Stripe](companies/stripe.md) | [Bug squash: template engine library](https://justinterviewed.com/companies/stripe/bug-squash-template-engine-library?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-11 | Members |
 | 15 | [Stripe](companies/stripe.md) | [Integration: bike map API](https://justinterviewed.com/companies/stripe/integration-bike-map-api?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-11 | Members |
 | 14 | [Stripe](companies/stripe.md) | [Accept and block rules for transactions](https://justinterviewed.com/companies/stripe/accept-and-block-rules-for-transactions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-11 | Members |
+| 14 | [Stripe](companies/stripe.md) | [Bug squash: template engine library](https://justinterviewed.com/companies/stripe/bug-squash-template-engine-library?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-11 | Members |
 | 12 | [Anthropic](companies/anthropic.md) | [Why Anthropic and mission questions](https://justinterviewed.com/companies/anthropic/why-anthropic-and-mission-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 2026-12 | Members |
 | 12 | [Stripe](companies/stripe.md) | [Find deployable time windows in a week](https://justinterviewed.com/companies/stripe/find-deployable-time-windows-in-a-week?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-11 | Members |
-| 12 | [Stripe](companies/stripe.md) | [Match payments to invoices](https://justinterviewed.com/companies/stripe/match-payments-to-invoices?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-11 | Members |
 | 11 | [OpenAI](companies/openai.md) | [Design a multiplayer typing race](https://justinterviewed.com/companies/openai/design-a-multiplayer-typing-race?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 2026-12 | Members |
 | 11 | [OpenAI](companies/openai.md) | [Design smart power grid control](https://justinterviewed.com/companies/openai/design-smart-power-grid-control?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 2026-12 | Members |
 | 11 | [Anthropic](companies/anthropic.md) | [Crawl a site, then crawl it concurrently](https://justinterviewed.com/companies/anthropic/crawl-a-site-then-crawl-it-concurrently?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-12 | Members |
+| 11 | [Stripe](companies/stripe.md) | [Match payments to invoices](https://justinterviewed.com/companies/stripe/match-payments-to-invoices?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-11 | Members |
 | 11 | [Anthropic](companies/anthropic.md) | [Culture and safety behavioral round](https://justinterviewed.com/companies/anthropic/culture-and-safety-behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 2026-10 | Members |
 | 10 | [OpenAI](companies/openai.md) | [Count rectangles covering a cell, with undo](https://justinterviewed.com/companies/openai/count-rectangles-covering-a-cell-with-undo?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-12 | Members |
 | 10 | [OpenAI](companies/openai.md) | [GPU credit ledger with expiry](https://justinterviewed.com/companies/openai/gpu-credit-ledger-with-expiry?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 2026-12 | Members |
@@ -69,9 +69,9 @@ The 20 questions with the most first-hand reports.
 
 | Company | Questions | First-hand reports | Newest report | Free write-up |
 | :-- | --: | --: | :-- | :-- |
-| [OpenAI](companies/openai.md) | 118 | 306 | 2026-12 | [In-memory graph store](https://justinterviewed.com/companies/openai/in-memory-graph-store?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Anthropic](companies/anthropic.md) | 55 | 161 | 2026-12 | [Build a trace timeline from sampled call stacks](https://justinterviewed.com/companies/anthropic/build-a-trace-timeline-from-sampled-call-stacks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Stripe](companies/stripe.md) | 109 | 224 | 2026-12 | [When to send subscription emails](https://justinterviewed.com/companies/stripe/when-to-send-subscription-emails?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [OpenAI](companies/openai.md) | 118 | 305 | 2026-12 | [In-memory graph store](https://justinterviewed.com/companies/openai/in-memory-graph-store?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Anthropic](companies/anthropic.md) | 55 | 160 | 2026-12 | [Build a trace timeline from sampled call stacks](https://justinterviewed.com/companies/anthropic/build-a-trace-timeline-from-sampled-call-stacks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Stripe](companies/stripe.md) | 109 | 221 | 2026-12 | [When to send subscription emails](https://justinterviewed.com/companies/stripe/when-to-send-subscription-emails?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Databricks](companies/databricks.md) | 26 | 86 | 2026-12 | [Thread-safe durable log writer](https://justinterviewed.com/companies/databricks/thread-safe-durable-log-writer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [xAI](companies/xai.md) | 20 | 29 | 2026-10 | [Take-home: insights service for social posts](https://justinterviewed.com/companies/xai/take-home-insights-service-for-social-posts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Uber](companies/uber.md) | 68 | 115 | 2026-12 | [Locate robots from distances to blockers](https://justinterviewed.com/companies/uber/locate-robots-from-distances-to-blockers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |

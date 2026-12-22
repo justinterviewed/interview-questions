@@ -40,7 +40,7 @@
 | [Most fish from ponds whose yield drops each hour](https://justinterviewed.com/companies/bytedance/most-fish-from-ponds-whose-yield-drops-each-hour?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-10 | Free |
 | [Split people into two groups that avoid dislikes](https://justinterviewed.com/companies/bytedance/split-people-into-two-groups-that-avoid-dislikes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
 | [Write a transformer decoder from scratch](https://justinterviewed.com/companies/bytedance/write-a-transformer-decoder-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-10 | Members |
-| [Hiring manager round for a reliability engineer](https://justinterviewed.com/companies/bytedance/hiring-manager-round-for-a-reliability-engineer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-09 |  |
+| [Hiring manager round for a reliability engineer](https://justinterviewed.com/companies/bytedance/hiring-manager-round-for-a-reliability-engineer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-09 | Members |
 | [Merge overlapping intervals](https://justinterviewed.com/companies/bytedance/merge-overlapping-intervals?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Update a database record safely](https://justinterviewed.com/companies/bytedance/update-a-database-record-safely?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 |  |
 
