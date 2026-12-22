@@ -4,9 +4,9 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Check a sudoku board is valid](https://justinterviewed.com/companies/verkada/check-a-sudoku-board-is-valid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 |  |
+| [Check a sudoku board is valid](https://justinterviewed.com/companies/verkada/check-a-sudoku-board-is-valid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [Design a door access control system](https://justinterviewed.com/companies/verkada/design-a-door-access-control-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
 | [Design an ad server with impression budgets](https://justinterviewed.com/companies/verkada/design-an-ad-server-with-impression-budgets?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Free |
-| [Match a letter sequence through interference](https://justinterviewed.com/companies/verkada/match-a-letter-sequence-through-interference?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
+| [Match a letter sequence through interference](https://justinterviewed.com/companies/verkada/match-a-letter-sequence-through-interference?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 
 [All companies](../README.md)

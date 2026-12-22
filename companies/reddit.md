@@ -13,7 +13,7 @@
 | [Check a word ladder, then find the shortest](https://justinterviewed.com/companies/reddit/check-a-word-ladder-then-find-the-shortest?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
 | [Design a live chat system](https://justinterviewed.com/companies/reddit/design-a-live-chat-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 |  |
 | [Design a notification system](https://justinterviewed.com/companies/reddit/design-a-notification-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 |  |
-| [Flag users who send too many requests](https://justinterviewed.com/companies/reddit/flag-users-who-send-too-many-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 |  |
+| [Flag users who send too many requests](https://justinterviewed.com/companies/reddit/flag-users-who-send-too-many-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
 | [Tennis scoring: game, set and display](https://justinterviewed.com/companies/reddit/tennis-scoring-game-set-and-display?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
 
 [All companies](../README.md)

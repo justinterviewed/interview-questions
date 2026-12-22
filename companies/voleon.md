@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Layer ordering for a slide editor](https://justinterviewed.com/companies/voleon/layer-ordering-for-a-slide-editor?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | System design | 1 | 2026-12 |  |
+| [Layer ordering for a slide editor](https://justinterviewed.com/companies/voleon/layer-ordering-for-a-slide-editor?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | System design | 1 | 2026-12 | Members |
 
 [All companies](../README.md)

@@ -4,10 +4,10 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Build a tenant quota enforcer in a scaffold](https://justinterviewed.com/companies/apple/build-a-tenant-quota-enforcer-in-a-scaffold?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 |  |
+| [Build a tenant quota enforcer in a scaffold](https://justinterviewed.com/companies/apple/build-a-tenant-quota-enforcer-in-a-scaffold?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [Build an agent loop in a scaffold](https://justinterviewed.com/companies/apple/build-an-agent-loop-in-a-scaffold?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Complete binary tree: find a node, then count nodes](https://justinterviewed.com/companies/apple/complete-binary-tree-find-a-node-then-count-nodes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
-| [Computer vision onsite: plane fit, camera visibility, splatting](https://justinterviewed.com/companies/apple/computer-vision-onsite-plane-fit-camera-visibility-splatting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-12 |  |
+| [Computer vision onsite: plane fit, camera visibility, splatting](https://justinterviewed.com/companies/apple/computer-vision-onsite-plane-fit-camera-visibility-splatting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-12 | Members |
 | [Java and back-end fundamentals quiz](https://justinterviewed.com/companies/apple/java-and-back-end-fundamentals-quiz?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 |  |
 | [Check a search tree whose values have unknown type](https://justinterviewed.com/companies/apple/check-a-search-tree-whose-values-have-unknown-type?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Count hits in the last five minutes](https://justinterviewed.com/companies/apple/count-hits-in-the-last-five-minutes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 3 | 2026-10 | Free |

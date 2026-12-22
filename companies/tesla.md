@@ -10,7 +10,7 @@
 | [Add missing features to a terminal game](https://justinterviewed.com/companies/tesla/add-missing-features-to-a-terminal-game?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-09 |  |
 | [Design blob storage for build artifacts](https://justinterviewed.com/companies/tesla/design-blob-storage-for-build-artifacts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-09 |  |
 | [From a code push to the car](https://justinterviewed.com/companies/tesla/from-a-code-push-to-the-car?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-09 | Free |
-| [Linux: find why new workloads crash](https://justinterviewed.com/companies/tesla/linux-find-why-new-workloads-crash?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-09 |  |
+| [Linux: find why new workloads crash](https://justinterviewed.com/companies/tesla/linux-find-why-new-workloads-crash?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-09 | Members |
 | [Singly to doubly linked list, then splice branches](https://justinterviewed.com/companies/tesla/singly-to-doubly-linked-list-then-splice-branches?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-09 | Members |
 
 [All companies](../README.md)

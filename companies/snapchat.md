@@ -9,10 +9,10 @@
 | [AI-assisted: build one-on-one chat from scratch](https://justinterviewed.com/companies/snapchat/ai-assisted-build-one-on-one-chat-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 |  |
 | [Design a photo memories feature](https://justinterviewed.com/companies/snapchat/design-a-photo-memories-feature?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design limited-quantity discount codes](https://justinterviewed.com/companies/snapchat/design-limited-quantity-discount-codes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
-| [Split an array to minimize the largest sum](https://justinterviewed.com/companies/snapchat/split-an-array-to-minimize-the-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
+| [Split an array to minimize the largest sum](https://justinterviewed.com/companies/snapchat/split-an-array-to-minimize-the-largest-sum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Traverse a parent-child graph under a condition](https://justinterviewed.com/companies/snapchat/traverse-a-parent-child-graph-under-a-condition?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 |  |
 | [Find the peak of a rise-then-fall array](https://justinterviewed.com/companies/snapchat/find-the-peak-of-a-rise-then-fall-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-10 | Members |
 | [ML design: detect harmful content](https://justinterviewed.com/companies/snapchat/ml-design-detect-harmful-content?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-10 | Members |
-| [ML fundamentals: optimizers, metrics and calibration](https://justinterviewed.com/companies/snapchat/ml-fundamentals-optimizers-metrics-and-calibration?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-10 |  |
+| [ML fundamentals: optimizers, metrics and calibration](https://justinterviewed.com/companies/snapchat/ml-fundamentals-optimizers-metrics-and-calibration?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-10 | Members |
 
 [All companies](../README.md)
