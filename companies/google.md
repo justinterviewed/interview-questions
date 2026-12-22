@@ -37,6 +37,6 @@
 | [Count numbers with distinct digits and no valley](https://justinterviewed.com/companies/google/count-numbers-with-distinct-digits-and-no-valley?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
 | [Longest downhill path where momentum allows a climb](https://justinterviewed.com/companies/google/longest-downhill-path-where-momentum-allows-a-climb?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
 | [Detect and remove words in a character stream](https://justinterviewed.com/companies/google/detect-and-remove-words-in-a-character-stream?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 | Members |
-| [Reflect and rotate a matrix, then sparse and 3D](https://justinterviewed.com/companies/google/reflect-and-rotate-a-matrix-then-sparse-and-3d?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 |  |
+| [Reflect and rotate a matrix, then sparse and 3D](https://justinterviewed.com/companies/google/reflect-and-rotate-a-matrix-then-sparse-and-3d?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 | Members |
 
 [All companies](../README.md)
