@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Sparse array and sparse matrix classes](https://justinterviewed.com/companies/bloomberg/sparse-array-and-sparse-matrix-classes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-12 | Members |
+| [Sparse array and sparse matrix classes](https://justinterviewed.com/companies/bloomberg/sparse-array-and-sparse-matrix-classes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round, Phone screen | 2 | 2026-12 | Members |
 | [Count triples that can form a triangle](https://justinterviewed.com/companies/bloomberg/count-triples-that-can-form-a-triangle?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [ML fundamentals: predict an income bracket](https://justinterviewed.com/companies/bloomberg/ml-fundamentals-predict-an-income-bracket?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-12 |  |
 | [Rows of Pascal's triangle](https://justinterviewed.com/companies/bloomberg/rows-of-pascal-s-triangle?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
@@ -20,6 +20,6 @@
 | [Report seen values and keep them sorted](https://justinterviewed.com/companies/bloomberg/report-seen-values-and-keep-them-sorted?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Top k frequent words, then from a stream](https://justinterviewed.com/companies/bloomberg/top-k-frequent-words-then-from-a-stream?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
 | [Design a fair distributed job scheduler](https://justinterviewed.com/companies/bloomberg/design-a-fair-distributed-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 | Free |
-| [Flag fraudulent transactions by amount and place](https://justinterviewed.com/companies/bloomberg/flag-fraudulent-transactions-by-amount-and-place?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-09 |  |
+| [Flag fraudulent transactions by amount and place](https://justinterviewed.com/companies/bloomberg/flag-fraudulent-transactions-by-amount-and-place?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-09 |  |
 
 [All companies](../README.md)
