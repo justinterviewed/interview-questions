@@ -33,9 +33,9 @@
 | [Design an enterprise agent platform](https://justinterviewed.com/companies/capitalone/design-an-enterprise-agent-platform?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-09 |  |
 | [Fix a similarity API and its broken tests](https://justinterviewed.com/companies/capitalone/fix-a-similarity-api-and-its-broken-tests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-09 |  |
 | [Sort three colors in place](https://justinterviewed.com/companies/capitalone/sort-three-colors-in-place?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-09 |  |
-| [Count numbers with an odd number of digits](https://justinterviewed.com/companies/capitalone/count-numbers-with-an-odd-number-of-digits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-05 |  |
-| [Count unbroken segments as houses are removed](https://justinterviewed.com/companies/capitalone/count-unbroken-segments-as-houses-are-removed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-05 |  |
-| [Longest run of one repeated character](https://justinterviewed.com/companies/capitalone/longest-run-of-one-repeated-character?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-05 |  |
+| [Count numbers with an odd number of digits](https://justinterviewed.com/companies/capitalone/count-numbers-with-an-odd-number-of-digits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-05 | Members |
+| [Count unbroken segments as houses are removed](https://justinterviewed.com/companies/capitalone/count-unbroken-segments-as-houses-are-removed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-05 | Members |
+| [Longest run of one repeated character](https://justinterviewed.com/companies/capitalone/longest-run-of-one-repeated-character?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-05 | Members |
 | [Data science case: amusement park profitability](https://justinterviewed.com/companies/capitalone/data-science-case-amusement-park-profitability?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2025-12 |  |
 
 [All companies](../README.md)

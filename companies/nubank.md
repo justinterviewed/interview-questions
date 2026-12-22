@@ -1,0 +1,11 @@
+# Nubank interview questions
+
+3 questions candidates reported at Nubank, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/nubank?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+
+| Question | Type | Round | Reports | Last reported | Write-up |
+| :-- | :-- | :-- | --: | :-- | :-- |
+| [AI coding in an existing codebase](https://justinterviewed.com/companies/nubank/ai-coding-in-an-existing-codebase?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 |  |
+| [Engineering manager behavioral and a culture call](https://justinterviewed.com/companies/nubank/engineering-manager-behavioral-and-a-culture-call?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-12 |  |
+| [Experience round: projects and the team's domain](https://justinterviewed.com/companies/nubank/experience-round-projects-and-the-team-s-domain?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-12 |  |
+
+[All companies](../README.md)

@@ -1,0 +1,12 @@
+# Rippling interview questions
+
+4 questions candidates reported at Rippling, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/rippling?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+
+| Question | Type | Round | Reports | Last reported | Write-up |
+| :-- | :-- | :-- | --: | :-- | :-- |
+| [AI coding: schedule future-dated employee changes](https://justinterviewed.com/companies/rippling/ai-coding-schedule-future-dated-employee-changes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-12 |  |
+| [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 |  |
+| [Project deep dive from a three-slide deck](https://justinterviewed.com/companies/rippling/project-deep-dive-from-a-three-slide-deck?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Onsite | 2 | 2026-12 |  |
+| [Delivery billing with a cost that changes over time](https://justinterviewed.com/companies/rippling/delivery-billing-with-a-cost-that-changes-over-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
+
+[All companies](../README.md)

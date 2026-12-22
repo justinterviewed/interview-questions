@@ -1,6 +1,6 @@
 # Google interview questions
 
-33 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+34 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -12,7 +12,7 @@
 | [AI coding: per-device scores over time windows](https://justinterviewed.com/companies/google/ai-coding-per-device-scores-over-time-windows?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 | Members |
 | [AI-assisted code reading: a circuit breaker](https://justinterviewed.com/companies/google/ai-assisted-code-reading-a-circuit-breaker?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 | Members |
 | [Behavioral round with follow-ups on each story](https://justinterviewed.com/companies/google/behavioral-round-with-follow-ups-on-each-story?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-12 |  |
-| [Count subarrays with exactly k distinct values](https://justinterviewed.com/companies/google/count-subarrays-with-exactly-k-distinct-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
+| [Count subarrays with exactly k distinct values](https://justinterviewed.com/companies/google/count-subarrays-with-exactly-k-distinct-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Earliest time everyone is connected, then unfriends](https://justinterviewed.com/companies/google/earliest-time-everyone-is-connected-then-unfriends?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Fewest hand moves to play a piece](https://justinterviewed.com/companies/google/fewest-hand-moves-to-play-a-piece?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Largest files under a directory](https://justinterviewed.com/companies/google/largest-files-under-a-directory?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
@@ -24,7 +24,7 @@
 | [Apply range updates with a difference array](https://justinterviewed.com/companies/google/apply-range-updates-with-a-difference-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Count adjacent substrings with the same letter set](https://justinterviewed.com/companies/google/count-adjacent-substrings-with-the-same-letter-set?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Design an agent that handles returns](https://justinterviewed.com/companies/google/design-an-agent-that-handles-returns?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
-| [Longest subarray whose max and min stay within a limit](https://justinterviewed.com/companies/google/longest-subarray-whose-max-and-min-stay-within-a-limit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
+| [Longest subarray whose max and min stay within a limit](https://justinterviewed.com/companies/google/longest-subarray-whose-max-and-min-stay-within-a-limit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [ML design: score images as positive, negative or neutral](https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 |  |
 | [Security questions: cloud migration and an attacker's view](https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-11 |  |
 | [Words a swipe across a keyboard could mean](https://justinterviewed.com/companies/google/words-a-swipe-across-a-keyboard-could-mean?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
@@ -32,10 +32,11 @@
 | [Analyst case: spam review with a classifier, an agent and people](https://justinterviewed.com/companies/google/analyst-case-spam-review-with-a-classifier-an-agent-and-people?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Analytics | Onsite, case | 1 | 2026-09 | Members |
 | [Analyst SQL with vague metric definitions](https://justinterviewed.com/companies/google/analyst-sql-with-vague-metric-definitions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | SQL |  | 1 | 2026-09 |  |
 | [Count graph paths that spell each prefix of a word](https://justinterviewed.com/companies/google/count-graph-paths-that-spell-each-prefix-of-a-word?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-08 | Members |
+| [Data scientist, research: stats, data and coding rounds](https://justinterviewed.com/companies/google/data-scientist-research-stats-data-and-coding-rounds?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Behavioral | 1 | 2026-08 |  |
 | [Fewest racks for servers under bandwidth and power](https://justinterviewed.com/companies/google/fewest-racks-for-servers-under-bandwidth-and-power?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Count numbers with distinct digits and no valley](https://justinterviewed.com/companies/google/count-numbers-with-distinct-digits-and-no-valley?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
 | [Longest downhill path where momentum allows a climb](https://justinterviewed.com/companies/google/longest-downhill-path-where-momentum-allows-a-climb?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
-| [Detect and remove words in a character stream](https://justinterviewed.com/companies/google/detect-and-remove-words-in-a-character-stream?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 |  |
+| [Detect and remove words in a character stream](https://justinterviewed.com/companies/google/detect-and-remove-words-in-a-character-stream?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 | Members |
 | [Reflect and rotate a matrix, then sparse and 3D](https://justinterviewed.com/companies/google/reflect-and-rotate-a-matrix-then-sparse-and-3d?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 |  |
 
 [All companies](../README.md)

@@ -1,9 +1,10 @@
 # Uber interview questions
 
-67 questions candidates reported at Uber, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/uber?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+68 questions candidates reported at Uber, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/uber?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
+| [Group duplicate restaurant listings](https://justinterviewed.com/companies/uber/group-duplicate-restaurant-listings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Design validation and retry for a multi-step LLM pipeline](https://justinterviewed.com/companies/uber/design-validation-and-retry-for-a-multi-step-llm-pipeline?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Multi-floor parking lot classes](https://justinterviewed.com/companies/uber/multi-floor-parking-lot-classes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 5 | 2026-10 | Members |
 | [Locate robots from distances to blockers](https://justinterviewed.com/companies/uber/locate-robots-from-distances-to-blockers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 4 | 2026-10 | Free |

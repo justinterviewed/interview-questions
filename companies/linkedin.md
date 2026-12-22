@@ -16,6 +16,6 @@
 | [ML fundamentals: logistic regression in depth](https://justinterviewed.com/companies/linkedin/ml-fundamentals-logistic-regression-in-depth?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-12 |  |
 | [Tallest stack of blocks that can bear the load](https://justinterviewed.com/companies/linkedin/tallest-stack-of-blocks-that-can-bear-the-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Weighted sum of a nested list, deepest counts least](https://justinterviewed.com/companies/linkedin/weighted-sum-of-a-nested-list-deepest-counts-least?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
-| [Unique permutations, and where two lists meet](https://justinterviewed.com/companies/linkedin/unique-permutations-and-where-two-lists-meet?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-09 |  |
+| [Unique permutations, and where two lists meet](https://justinterviewed.com/companies/linkedin/unique-permutations-and-where-two-lists-meet?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-09 | Members |
 
 [All companies](../README.md)

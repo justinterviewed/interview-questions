@@ -1,9 +1,10 @@
 # Snowflake interview questions
 
-49 questions candidates reported at Snowflake, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/snowflake?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+50 questions candidates reported at Snowflake, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/snowflake?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
+| [Shortest path, then design follow-ups](https://justinterviewed.com/companies/snowflake/shortest-path-then-design-follow-ups?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Nearest person and cake in a row](https://justinterviewed.com/companies/snowflake/nearest-person-and-cake-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 4 | 2026-11 | Members |
 | [Did the last move connect four?](https://justinterviewed.com/companies/snowflake/did-the-last-move-connect-four?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 3 | 2026-11 | Members |
 | [Design a client logging library](https://justinterviewed.com/companies/snowflake/design-a-client-logging-library?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-11 | Members |
