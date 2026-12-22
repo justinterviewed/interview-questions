@@ -41,7 +41,7 @@
 | [Design a job scheduler that runs each job exactly once](https://justinterviewed.com/companies/amazon/design-a-job-scheduler-that-runs-each-job-exactly-once?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-09 | Members |
 | [Iterator with next and hasNext](https://justinterviewed.com/companies/amazon/iterator-with-next-and-hasnext?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Object design for a shopping cart](https://justinterviewed.com/companies/amazon/object-design-for-a-shopping-cart?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
-| [Top k frequent values](https://justinterviewed.com/companies/amazon/top-k-frequent-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 |  |
+| [Top k frequent values](https://justinterviewed.com/companies/amazon/top-k-frequent-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Build a binary tree from parent-child descriptions](https://justinterviewed.com/companies/amazon/build-a-binary-tree-from-parent-child-descriptions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
 | [Search files by name and size](https://justinterviewed.com/companies/amazon/search-files-by-name-and-size?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
 

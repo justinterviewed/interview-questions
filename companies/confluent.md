@@ -11,8 +11,8 @@
 | [Assessment: which values 1 to k sit together in a permutation](https://justinterviewed.com/companies/confluent/assessment-which-values-1-to-k-sit-together-in-a-permutation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Free |
 | [Design a podcast publishing feed](https://justinterviewed.com/companies/confluent/design-a-podcast-publishing-feed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 |  |
 | [Find documents by word, phrase or query](https://justinterviewed.com/companies/confluent/find-documents-by-word-phrase-or-query?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
-| [Match calls to variadic function signatures](https://justinterviewed.com/companies/confluent/match-calls-to-variadic-function-signatures?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 |  |
-| [Validate and solve a sudoku](https://justinterviewed.com/companies/confluent/validate-and-solve-a-sudoku?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 |  |
+| [Match calls to variadic function signatures](https://justinterviewed.com/companies/confluent/match-calls-to-variadic-function-signatures?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
+| [Validate and solve a sudoku](https://justinterviewed.com/companies/confluent/validate-and-solve-a-sudoku?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
 | [Values round: why Confluent and one project](https://justinterviewed.com/companies/confluent/values-round-why-confluent-and-one-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-10 |  |
 
 [All companies](../README.md)

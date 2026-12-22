@@ -15,6 +15,6 @@
 | [Lock-free single-producer, single-consumer queue](https://justinterviewed.com/companies/jumptrading/lock-free-single-producer-single-consumer-queue?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-07 |  |
 | [Pool allocator freed on another thread](https://justinterviewed.com/companies/jumptrading/pool-allocator-freed-on-another-thread?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-07 |  |
 | [Assessment: debug a workflow system with nested inputs](https://justinterviewed.com/companies/jumptrading/assessment-debug-a-workflow-system-with-nested-inputs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-01 | Members |
-| [Assessment: what changed between two file listings](https://justinterviewed.com/companies/jumptrading/assessment-what-changed-between-two-file-listings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-01 |  |
+| [Assessment: what changed between two file listings](https://justinterviewed.com/companies/jumptrading/assessment-what-changed-between-two-file-listings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-01 | Members |
 
 [All companies](../README.md)

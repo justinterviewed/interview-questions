@@ -12,7 +12,7 @@
 | [Design an ad frequency cap](https://justinterviewed.com/companies/netflix/design-an-ad-frequency-cap?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Data model for publisher rules such as minimum bids](https://justinterviewed.com/companies/netflix/data-model-for-publisher-rules-such-as-minimum-bids?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 |  |
 | [Design a product page with live prices and checkout](https://justinterviewed.com/companies/netflix/design-a-product-page-with-live-prices-and-checkout?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 |  |
-| [Fewest terms to finish courses with prerequisites](https://justinterviewed.com/companies/netflix/fewest-terms-to-finish-courses-with-prerequisites?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 |  |
+| [Fewest terms to finish courses with prerequisites](https://justinterviewed.com/companies/netflix/fewest-terms-to-finish-courses-with-prerequisites?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
 | [Run commands with undo, then redo](https://justinterviewed.com/companies/netflix/run-commands-with-undo-then-redo?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 |  |
 
 [All companies](../README.md)
