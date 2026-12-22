@@ -22,7 +22,7 @@
 | [Score a five-card hand by suit, pairs and fifteens](https://justinterviewed.com/companies/square/score-a-five-card-hand-by-suit-pairs-and-fifteens?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2024-10 | Members |
 | [Score players by rank in each category, with ties](https://justinterviewed.com/companies/square/score-players-by-rank-in-each-category-with-ties?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2024-02 | Members |
 | [Split staff shifts into who-is-on-duty segments](https://justinterviewed.com/companies/square/split-staff-shifts-into-who-is-on-duty-segments?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2024-02 | Members |
-| [Grid game with a moving player and enemies](https://justinterviewed.com/companies/square/grid-game-with-a-moving-player-and-enemies?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2023-03 |  |
+| [Grid game with a moving player and enemies](https://justinterviewed.com/companies/square/grid-game-with-a-moving-player-and-enemies?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2023-03 | Members |
 | [Check colored and sized pieces against count rules](https://justinterviewed.com/companies/square/check-colored-and-sized-pieces-against-count-rules?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2022-04 | Members |
 
 [All companies](../README.md)
