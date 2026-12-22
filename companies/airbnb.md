@@ -18,7 +18,7 @@
 | [Print text inside a box](https://justinterviewed.com/companies/airbnb/print-text-inside-a-box?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-08 |  |
 | [Review three pull requests](https://justinterviewed.com/companies/airbnb/review-three-pull-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-08 |  |
 | [Core values round](https://justinterviewed.com/companies/airbnb/core-values-round?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-03 |  |
-| [Fill a layover exactly with the fewest bookings](https://justinterviewed.com/companies/airbnb/fill-a-layover-exactly-with-the-fewest-bookings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-03 |  |
+| [Fill a layover exactly with the fewest bookings](https://justinterviewed.com/companies/airbnb/fill-a-layover-exactly-with-the-fewest-bookings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-03 | Members |
 | [ML design: choose cover photos to lift bookings](https://justinterviewed.com/companies/airbnb/ml-design-choose-cover-photos-to-lift-bookings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-03 |  |
 | [ML design: find quality listings](https://justinterviewed.com/companies/airbnb/ml-design-find-quality-listings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-03 |  |
 
