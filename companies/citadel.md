@@ -5,7 +5,7 @@
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Price at each time from sorted change streams](https://justinterviewed.com/companies/citadel/price-at-each-time-from-sorted-change-streams?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
-| [Assessment: rewrite convoluted code to run fast](https://justinterviewed.com/companies/citadel/assessment-rewrite-convoluted-code-to-run-fast?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 2 | 2026-11 |  |
+| [Assessment: rewrite convoluted code to run fast](https://justinterviewed.com/companies/citadel/assessment-rewrite-convoluted-code-to-run-fast?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 2 | 2026-11 | Members |
 | [Add, remove and pick a random ticker in O(1)](https://justinterviewed.com/companies/citadel/add-remove-and-pick-a-random-ticker-in-o-1?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Battleship with your own requirements](https://justinterviewed.com/companies/citadel/battleship-with-your-own-requirements?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Connected processes under memory limits](https://justinterviewed.com/companies/citadel/connected-processes-under-memory-limits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |

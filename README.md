@@ -2,7 +2,7 @@
 
 Questions candidates were asked in interviews at 80 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,150 questions, 1,810 first-hand reports, 862 full write-ups (45 free to read). Newest report: 2026-12. Data as of 2026-12-22.**
+**1,150 questions, 1,810 first-hand reports, 875 full write-ups (50 free to read). Newest report: 2026-12. Data as of 2026-12-22.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -122,20 +122,20 @@ The 20 questions with the most first-hand reports.
 | [Lyft](companies/lyft.md) | 1 | 1 | 2026-12 |  |
 | [Mercor](companies/mercor.md) | 1 | 1 | 2026-12 |  |
 | [Nubank](companies/nubank.md) | 3 | 3 | 2026-12 |  |
-| [OnePay](companies/onepay.md) | 1 | 1 | 2026-12 |  |
+| [OnePay](companies/onepay.md) | 1 | 1 | 2026-12 | [Extend a chat room into a messaging app](https://justinterviewed.com/companies/onepay/extend-a-chat-room-into-a-messaging-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [OSTTRA](companies/osttra.md) | 1 | 1 | 2026-12 |  |
 | [OuterSignal](companies/outersignal.md) | 1 | 1 | 2026-12 | [ML engineer first round: background and stack](https://justinterviewed.com/companies/outersignal/ml-engineer-first-round-background-and-stack?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Palo Alto Networks](companies/paloaltonetworks.md) | 1 | 1 | 2026-12 |  |
 | [Plaid](companies/plaid.md) | 1 | 1 | 2026-12 |  |
 | [Ripple](companies/ripple.md) | 2 | 2 | 2026-12 | [Hiring manager screen: architecture and leading across teams](https://justinterviewed.com/companies/ripple/hiring-manager-screen-architecture-and-leading-across-teams?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Rippling](companies/rippling.md) | 4 | 7 | 2026-12 |  |
+| [Rippling](companies/rippling.md) | 4 | 7 | 2026-12 | [AI coding: schedule future-dated employee changes](https://justinterviewed.com/companies/rippling/ai-coding-schedule-future-dated-employee-changes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Robinhood](companies/robinhood.md) | 1 | 1 | 2026-12 | [Hiring manager: project deep dive](https://justinterviewed.com/companies/robinhood/hiring-manager-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Rokt](companies/rokt.md) | 1 | 1 | 2026-12 |  |
 | [Rubrik](companies/rubrik.md) | 2 | 2 | 2026-12 |  |
 | [Sierra](companies/sierra.md) | 1 | 1 | 2026-12 |  |
-| [Susquehanna](companies/susquehanna.md) | 1 | 1 | 2026-12 |  |
+| [Susquehanna](companies/susquehanna.md) | 1 | 1 | 2026-12 | [Trading game against a noisy hidden price](https://justinterviewed.com/companies/susquehanna/trading-game-against-a-noisy-hidden-price?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Sigma Computing](companies/sigmacomputing.md) | 1 | 1 | 2026-12 |  |
-| [Snorkel AI](companies/snorkelai.md) | 1 | 1 | 2026-12 |  |
+| [Snorkel AI](companies/snorkelai.md) | 1 | 1 | 2026-12 | [Design an agentic pipeline from papers to an eval dataset](https://justinterviewed.com/companies/snorkelai/design-an-agentic-pipeline-from-papers-to-an-eval-dataset?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Squarepoint](companies/squarepoint.md) | 2 | 2 | 2026-12 | [Correlation of two face counts in n die rolls](https://justinterviewed.com/companies/squarepoint/correlation-of-two-face-counts-in-n-die-rolls?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Superhuman](companies/superhuman.md) | 1 | 1 | 2026-12 |  |
 | [Tinder](companies/tinder.md) | 1 | 1 | 2026-12 |  |
@@ -146,7 +146,7 @@ The 20 questions with the most first-hand reports.
 | [Visa](companies/visa.md) | 1 | 1 | 2026-12 |  |
 | [Voleon](companies/voleon.md) | 1 | 1 | 2026-12 |  |
 | [Whova](companies/whova.md) | 1 | 1 | 2026-12 | [New grad screen: resume and CS fundamentals](https://justinterviewed.com/companies/whova/new-grad-screen-resume-and-cs-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Xneeti](companies/xneeti.md) | 4 | 4 | 2026-12 |  |
+| [Xneeti](companies/xneeti.md) | 4 | 4 | 2026-12 | [Configure an ingestion worker with retries and a circuit breaker](https://justinterviewed.com/companies/xneeti/configure-an-ingestion-worker-with-retries-and-a-circuit-breaker?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Fieldguide](companies/fieldguide.md) | 1 | 1 | 2026-12 |  |
 | [JPMorganChase](companies/jpmorgan.md) | 3 | 3 | 2026-12 |  |
 
