@@ -10,7 +10,7 @@
 | [ML design: safety moderation](https://justinterviewed.com/companies/roblox/ml-design-safety-moderation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-12 |  |
 | [Predict flight prices with pandas and scikit-learn](https://justinterviewed.com/companies/roblox/predict-flight-prices-with-pandas-and-scikit-learn?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-12 |  |
 | [Present a recent project](https://justinterviewed.com/companies/roblox/present-a-recent-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-12 |  |
-| [Most frequent call chain in a function trace](https://justinterviewed.com/companies/roblox/most-frequent-call-chain-in-a-function-trace?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Phone screen | 3 | 2026-11 |  |
+| [Most frequent call chain in a function trace](https://justinterviewed.com/companies/roblox/most-frequent-call-chain-in-a-function-trace?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Phone screen | 3 | 2026-11 | Members |
 | [Design likes and unlikes with counts](https://justinterviewed.com/companies/roblox/design-likes-and-unlikes-with-counts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-11 |  |
 | [Design an asset loader for a desktop client](https://justinterviewed.com/companies/roblox/design-an-asset-loader-for-a-desktop-client?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [ML design: recommend games to players](https://justinterviewed.com/companies/roblox/ml-design-recommend-games-to-players?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 |  |
@@ -20,6 +20,6 @@
 | [Ways for people to wear different hats](https://justinterviewed.com/companies/roblox/ways-for-people-to-wear-different-hats?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-06 |  |
 | [Design a payment hold that releases later](https://justinterviewed.com/companies/roblox/design-a-payment-hold-that-releases-later?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-02 |  |
 | [Design a shared to-do list](https://justinterviewed.com/companies/roblox/design-a-shared-to-do-list?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2025-05 |  |
-| [Design a wallet for transfers between accounts](https://justinterviewed.com/companies/roblox/design-a-wallet-for-transfers-between-accounts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2025-03 |  |
+| [Design a wallet for transfers between accounts](https://justinterviewed.com/companies/roblox/design-a-wallet-for-transfers-between-accounts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2025-03 | Members |
 
 [All companies](../README.md)

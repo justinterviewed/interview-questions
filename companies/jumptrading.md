@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Assessment: share storage capacity by lot and cost](https://justinterviewed.com/companies/jumptrading/assessment-share-storage-capacity-by-lot-and-cost?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Assessment: share storage capacity by lot and cost](https://justinterviewed.com/companies/jumptrading/assessment-share-storage-capacity-by-lot-and-cost?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Free |
 | [Assessment: the strongest hand from a set of cards](https://justinterviewed.com/companies/jumptrading/assessment-the-strongest-hand-from-a-set-of-cards?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
 | [Design a columnar file format with read and write](https://justinterviewed.com/companies/jumptrading/design-a-columnar-file-format-with-read-and-write?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-08 |  |
 | [Quant research: factor methods and a rolling mean](https://justinterviewed.com/companies/jumptrading/quant-research-factor-methods-and-a-rolling-mean?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Onsite coding | 1 | 2026-08 |  |

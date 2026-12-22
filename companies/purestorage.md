@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Register callbacks and fire an event across threads](https://justinterviewed.com/companies/purestorage/register-callbacks-and-fire-an-event-across-threads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Phone screen | 4 | 2026-12 |  |
+| [Register callbacks and fire an event across threads](https://justinterviewed.com/companies/purestorage/register-callbacks-and-fire-an-event-across-threads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Phone screen | 4 | 2026-12 | Free |
 | [Bit operations on a layered bitmap](https://justinterviewed.com/companies/purestorage/bit-operations-on-a-layered-bitmap?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-12 |  |
 | [Draw a circle on a pixel grid](https://justinterviewed.com/companies/purestorage/draw-a-circle-on-a-pixel-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-09 |  |
 | [A program that repairs corrupted data](https://justinterviewed.com/companies/purestorage/a-program-that-repairs-corrupted-data?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-06 |  |

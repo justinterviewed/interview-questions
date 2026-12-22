@@ -5,7 +5,7 @@
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Design aggregation of vehicle metrics](https://justinterviewed.com/companies/nuro/design-aggregation-of-vehicle-metrics?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |
-| [Design a job scheduler with GPU and CPU stages](https://justinterviewed.com/companies/nuro/design-a-job-scheduler-with-gpu-and-cpu-stages?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-10 |  |
+| [Design a job scheduler with GPU and CPU stages](https://justinterviewed.com/companies/nuro/design-a-job-scheduler-with-gpu-and-cpu-stages?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-10 | Members |
 | [Assign each robot a nearest item on a grid](https://justinterviewed.com/companies/nuro/assign-each-robot-a-nearest-item-on-a-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Free |
 | [Merge k sorted streams of timestamped records in C++](https://justinterviewed.com/companies/nuro/merge-k-sorted-streams-of-timestamped-records-in-c?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-10 | Members |
 | [Weighted random letters with add and remove](https://justinterviewed.com/companies/nuro/weighted-random-letters-with-add-and-remove?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-10 |  |
