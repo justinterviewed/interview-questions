@@ -2,7 +2,7 @@
 
 Questions candidates were asked in interviews at 80 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,150 questions, 1,810 first-hand reports, 900 full write-ups (50 free to read). Newest report: 2026-12. Data as of 2026-12-22.**
+**1,150 questions, 1,810 first-hand reports, 900 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-22.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -107,48 +107,48 @@ The 20 questions with the most first-hand reports.
 | [Bloomberg](companies/bloomberg.md) | 17 | 18 | 2026-12 | [Design a fair distributed job scheduler](https://justinterviewed.com/companies/bloomberg/design-a-fair-distributed-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Salesforce](companies/salesforce.md) | 20 | 23 | 2026-12 | [Design a payment processing platform](https://justinterviewed.com/companies/salesforce/design-a-payment-processing-platform?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Alibaba](companies/alibaba.md) | 2 | 2 | 2026-12 | [SRE technical rounds: project deep dive and troubleshooting](https://justinterviewed.com/companies/alibaba/sre-technical-rounds-project-deep-dive-and-troubleshooting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Applied Intuition](companies/appliedintuition.md) | 1 | 1 | 2026-12 |  |
+| [Applied Intuition](companies/appliedintuition.md) | 1 | 1 | 2026-12 | [Merge overlapping collinear segments](https://justinterviewed.com/companies/appliedintuition/merge-overlapping-collinear-segments?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Asana](companies/asana.md) | 1 | 1 | 2026-12 |  |
-| [Aurora](companies/aurora.md) | 1 | 1 | 2026-12 |  |
-| [BNSF](companies/bnsf.md) | 1 | 1 | 2026-12 |  |
+| [Aurora](companies/aurora.md) | 1 | 1 | 2026-12 | [Hiring manager screen: deep dive and a clock angle](https://justinterviewed.com/companies/aurora/hiring-manager-screen-deep-dive-and-a-clock-angle?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [BNSF](companies/bnsf.md) | 1 | 1 | 2026-12 | [Design a forwarding service for outbound requests](https://justinterviewed.com/companies/bnsf/design-a-forwarding-service-for-outbound-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Coinbase](companies/coinbase.md) | 1 | 1 | 2026-12 |  |
-| [Commure](companies/commure.md) | 1 | 1 | 2026-12 |  |
+| [Commure](companies/commure.md) | 1 | 1 | 2026-12 | [Evaluate experiment flag rules for a user](https://justinterviewed.com/companies/commure/evaluate-experiment-flag-rules-for-a-user?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [CoreWeave](companies/coreweave.md) | 1 | 1 | 2026-12 | [Debug a slowdown after a serving engine upgrade](https://justinterviewed.com/companies/coreweave/debug-a-slowdown-after-a-serving-engine-upgrade?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [DatologyAI](companies/datologyai.md) | 1 | 1 | 2026-12 |  |
-| [Fanatics](companies/fanatics.md) | 1 | 1 | 2026-12 |  |
-| [Figma](companies/figma.md) | 2 | 2 | 2026-12 |  |
-| [IBM](companies/ibm.md) | 3 | 3 | 2026-12 |  |
-| [KLA](companies/kla.md) | 2 | 2 | 2026-12 |  |
-| [Lyft](companies/lyft.md) | 1 | 1 | 2026-12 |  |
-| [Mercor](companies/mercor.md) | 1 | 1 | 2026-12 |  |
+| [DatologyAI](companies/datologyai.md) | 1 | 1 | 2026-12 | [Snake game in a terminal, in parts](https://justinterviewed.com/companies/datologyai/snake-game-in-a-terminal-in-parts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Fanatics](companies/fanatics.md) | 1 | 1 | 2026-12 | [Draw an ASCII price chart](https://justinterviewed.com/companies/fanatics/draw-an-ascii-price-chart?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Figma](companies/figma.md) | 2 | 2 | 2026-12 | [Hiring manager behavioral: feedback and goals](https://justinterviewed.com/companies/figma/hiring-manager-behavioral-feedback-and-goals?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [IBM](companies/ibm.md) | 3 | 3 | 2026-12 | [Text editor commands with a cursor](https://justinterviewed.com/companies/ibm/text-editor-commands-with-a-cursor?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [KLA](companies/kla.md) | 2 | 2 | 2026-12 | [Write bilinear interpolation in pseudocode](https://justinterviewed.com/companies/kla/write-bilinear-interpolation-in-pseudocode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Lyft](companies/lyft.md) | 1 | 1 | 2026-12 | [Assessment: timed quiz questions and a CSV line parser](https://justinterviewed.com/companies/lyft/assessment-timed-quiz-questions-and-a-csv-line-parser?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Mercor](companies/mercor.md) | 1 | 1 | 2026-12 | [Design ticket booking with a seat map](https://justinterviewed.com/companies/mercor/design-ticket-booking-with-a-seat-map?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Nubank](companies/nubank.md) | 3 | 3 | 2026-12 |  |
 | [OnePay](companies/onepay.md) | 1 | 1 | 2026-12 | [Extend a chat room into a messaging app](https://justinterviewed.com/companies/onepay/extend-a-chat-room-into-a-messaging-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [OSTTRA](companies/osttra.md) | 1 | 1 | 2026-12 |  |
+| [OSTTRA](companies/osttra.md) | 1 | 1 | 2026-12 | [Redesign a store's database that fails under load](https://justinterviewed.com/companies/osttra/redesign-a-store-s-database-that-fails-under-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [OuterSignal](companies/outersignal.md) | 1 | 1 | 2026-12 | [ML engineer first round: background and stack](https://justinterviewed.com/companies/outersignal/ml-engineer-first-round-background-and-stack?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Palo Alto Networks](companies/paloaltonetworks.md) | 1 | 1 | 2026-12 |  |
-| [Plaid](companies/plaid.md) | 1 | 1 | 2026-12 |  |
+| [Plaid](companies/plaid.md) | 1 | 1 | 2026-12 | [AI coding: transaction reporting back end](https://justinterviewed.com/companies/plaid/ai-coding-transaction-reporting-back-end?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Ripple](companies/ripple.md) | 2 | 2 | 2026-12 | [Hiring manager screen: architecture and leading across teams](https://justinterviewed.com/companies/ripple/hiring-manager-screen-architecture-and-leading-across-teams?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Rippling](companies/rippling.md) | 4 | 7 | 2026-12 | [AI coding: schedule future-dated employee changes](https://justinterviewed.com/companies/rippling/ai-coding-schedule-future-dated-employee-changes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Rippling](companies/rippling.md) | 4 | 7 | 2026-12 | [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Robinhood](companies/robinhood.md) | 1 | 1 | 2026-12 | [Hiring manager: project deep dive](https://justinterviewed.com/companies/robinhood/hiring-manager-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Rokt](companies/rokt.md) | 1 | 1 | 2026-12 |  |
-| [Rubrik](companies/rubrik.md) | 2 | 2 | 2026-12 |  |
+| [Rokt](companies/rokt.md) | 1 | 1 | 2026-12 | [AI debugging: root-cause three incidents](https://justinterviewed.com/companies/rokt/ai-debugging-root-cause-three-incidents?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Rubrik](companies/rubrik.md) | 2 | 2 | 2026-12 | [Threat score of a log with wildcard words](https://justinterviewed.com/companies/rubrik/threat-score-of-a-log-with-wildcard-words?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Sierra](companies/sierra.md) | 1 | 1 | 2026-12 |  |
 | [Susquehanna](companies/susquehanna.md) | 1 | 1 | 2026-12 | [Trading game against a noisy hidden price](https://justinterviewed.com/companies/susquehanna/trading-game-against-a-noisy-hidden-price?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Sigma Computing](companies/sigmacomputing.md) | 1 | 1 | 2026-12 |  |
+| [Sigma Computing](companies/sigmacomputing.md) | 1 | 1 | 2026-12 | [Build a pivot table with aggregations](https://justinterviewed.com/companies/sigmacomputing/build-a-pivot-table-with-aggregations?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Snorkel AI](companies/snorkelai.md) | 1 | 1 | 2026-12 | [Design an agentic pipeline from papers to an eval dataset](https://justinterviewed.com/companies/snorkelai/design-an-agentic-pipeline-from-papers-to-an-eval-dataset?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Squarepoint](companies/squarepoint.md) | 2 | 2 | 2026-12 | [Correlation of two face counts in n die rolls](https://justinterviewed.com/companies/squarepoint/correlation-of-two-face-counts-in-n-die-rolls?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Superhuman](companies/superhuman.md) | 1 | 1 | 2026-12 |  |
-| [Tinder](companies/tinder.md) | 1 | 1 | 2026-12 |  |
-| [Tubi](companies/tubi.md) | 3 | 3 | 2026-12 |  |
-| [Upstart](companies/upstart.md) | 2 | 2 | 2026-12 |  |
-| [Vanta](companies/vanta.md) | 4 | 4 | 2026-12 |  |
+| [Superhuman](companies/superhuman.md) | 1 | 1 | 2026-12 | [Rebuild a tree from a dash-marked preorder string](https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Tinder](companies/tinder.md) | 1 | 1 | 2026-12 | [Sliding window rate limiter, then per user](https://justinterviewed.com/companies/tinder/sliding-window-rate-limiter-then-per-user?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Tubi](companies/tubi.md) | 3 | 3 | 2026-12 | [Front end: movies by genre from a CSV](https://justinterviewed.com/companies/tubi/front-end-movies-by-genre-from-a-csv?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Upstart](companies/upstart.md) | 2 | 2 | 2026-12 | [Particle decay: probability, then simulation](https://justinterviewed.com/companies/upstart/particle-decay-probability-then-simulation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Vanta](companies/vanta.md) | 4 | 4 | 2026-12 | [Print the unique lines of a file](https://justinterviewed.com/companies/vanta/print-the-unique-lines-of-a-file?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Verkada](companies/verkada.md) | 4 | 4 | 2026-12 | [Design an ad server with impression budgets](https://justinterviewed.com/companies/verkada/design-an-ad-server-with-impression-budgets?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Visa](companies/visa.md) | 1 | 1 | 2026-12 |  |
-| [Voleon](companies/voleon.md) | 1 | 1 | 2026-12 |  |
+| [Visa](companies/visa.md) | 1 | 1 | 2026-12 | [Earliest shared free slot across schedules](https://justinterviewed.com/companies/visa/earliest-shared-free-slot-across-schedules?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Voleon](companies/voleon.md) | 1 | 1 | 2026-12 | [Layer ordering for a slide editor](https://justinterviewed.com/companies/voleon/layer-ordering-for-a-slide-editor?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Whova](companies/whova.md) | 1 | 1 | 2026-12 | [New grad screen: resume and CS fundamentals](https://justinterviewed.com/companies/whova/new-grad-screen-resume-and-cs-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Xneeti](companies/xneeti.md) | 4 | 4 | 2026-12 | [Configure an ingestion worker with retries and a circuit breaker](https://justinterviewed.com/companies/xneeti/configure-an-ingestion-worker-with-retries-and-a-circuit-breaker?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Fieldguide](companies/fieldguide.md) | 1 | 1 | 2026-12 |  |
-| [JPMorganChase](companies/jpmorgan.md) | 3 | 3 | 2026-12 |  |
+| [Xneeti](companies/xneeti.md) | 4 | 4 | 2026-12 | [Change a bus status API without breaking old clients](https://justinterviewed.com/companies/xneeti/change-a-bus-status-api-without-breaking-old-clients?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Fieldguide](companies/fieldguide.md) | 1 | 1 | 2026-12 | [Raise the eval score of a document extraction agent](https://justinterviewed.com/companies/fieldguide/raise-the-eval-score-of-a-document-extraction-agent?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [JPMorganChase](companies/jpmorgan.md) | 3 | 3 | 2026-12 | [Behavioral: challenges, a team argument, leadership](https://justinterviewed.com/companies/jpmorgan/behavioral-challenges-a-team-argument-leadership?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 
 ## How the list is made
 

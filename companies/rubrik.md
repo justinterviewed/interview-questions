@@ -5,6 +5,6 @@
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Move data with one reader and several writers](https://justinterviewed.com/companies/rubrik/move-data-with-one-reader-and-several-writers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
-| [Threat score of a log with wildcard words](https://justinterviewed.com/companies/rubrik/threat-score-of-a-log-with-wildcard-words?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
+| [Threat score of a log with wildcard words](https://justinterviewed.com/companies/rubrik/threat-score-of-a-log-with-wildcard-words?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Free |
 
 [All companies](../README.md)

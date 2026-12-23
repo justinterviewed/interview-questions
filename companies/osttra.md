@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Redesign a store's database that fails under load](https://justinterviewed.com/companies/osttra/redesign-a-store-s-database-that-fails-under-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
+| [Redesign a store's database that fails under load](https://justinterviewed.com/companies/osttra/redesign-a-store-s-database-that-fails-under-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Free |
 
 [All companies](../README.md)

@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Design a forwarding service for outbound requests](https://justinterviewed.com/companies/bnsf/design-a-forwarding-service-for-outbound-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
+| [Design a forwarding service for outbound requests](https://justinterviewed.com/companies/bnsf/design-a-forwarding-service-for-outbound-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Free |
 
 [All companies](../README.md)

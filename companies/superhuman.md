@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Rebuild a tree from a dash-marked preorder string](https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
+| [Rebuild a tree from a dash-marked preorder string](https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Free |
 
 [All companies](../README.md)

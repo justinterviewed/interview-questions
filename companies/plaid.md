@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [AI coding: transaction reporting back end](https://justinterviewed.com/companies/plaid/ai-coding-transaction-reporting-back-end?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 | Members |
+| [AI coding: transaction reporting back end](https://justinterviewed.com/companies/plaid/ai-coding-transaction-reporting-back-end?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 | Free |
 
 [All companies](../README.md)

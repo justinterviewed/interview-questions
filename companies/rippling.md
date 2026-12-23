@@ -4,8 +4,8 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [AI coding: schedule future-dated employee changes](https://justinterviewed.com/companies/rippling/ai-coding-schedule-future-dated-employee-changes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-12 | Free |
-| [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 | Members |
+| [AI coding: schedule future-dated employee changes](https://justinterviewed.com/companies/rippling/ai-coding-schedule-future-dated-employee-changes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-12 | Members |
+| [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 | Free |
 | [Project deep dive from a three-slide deck](https://justinterviewed.com/companies/rippling/project-deep-dive-from-a-three-slide-deck?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Onsite | 2 | 2026-12 | Members |
 | [Delivery billing with a cost that changes over time](https://justinterviewed.com/companies/rippling/delivery-billing-with-a-cost-that-changes-over-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 

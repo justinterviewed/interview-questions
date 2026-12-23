@@ -55,7 +55,7 @@ OpenAI,"Lock with modes, then a fair version",Coding,Phone screen,2,2026-09,none
 OpenAI,Design an IoT device log platform,System design,System design,1,2026-09,members,https://justinterviewed.com/companies/openai/design-an-iot-device-log-platform
 OpenAI,Key-value store (few details reported),Coding,Phone screen,1,2026-09,none,https://justinterviewed.com/companies/openai/key-value-store-few-details-reported
 OpenAI,Count machines in a tree by message passing,Coding,System design; Phone screen,6,2026-08,members,https://justinterviewed.com/companies/openai/count-machines-in-a-tree-by-message-passing
-OpenAI,Python dependency versions with staged tests,Coding,Onsite coding; Phone screen; Coding round,5,2026-08,members,https://justinterviewed.com/companies/openai/python-dependency-versions-with-staged-tests
+OpenAI,Find earliest supporting dependency version,Coding,Onsite coding; Phone screen; Coding round,5,2026-08,members,https://justinterviewed.com/companies/openai/find-earliest-supporting-dependency-version
 OpenAI,Monster battle game OOD,Coding,Phone screen; Onsite coding; Coding round,4,2026-08,members,https://justinterviewed.com/companies/openai/monster-battle-game-ood
 OpenAI,Design a crossword solver,System design,System design,3,2026-08,members,https://justinterviewed.com/companies/openai/design-a-crossword-solver
 OpenAI,Engineering management interview,Behavioral,Behavioral; Phone screen,2,2026-08,members,https://justinterviewed.com/companies/openai/engineering-management-interview
@@ -1081,71 +1081,71 @@ Salesforce,"Merge sort, bit operations and anagrams",Coding,,1,2026-09,members,h
 Salesforce,"Top k from a stream, then a sorted list to a balanced tree",Coding,,1,2026-09,members,https://justinterviewed.com/companies/salesforce/top-k-from-a-stream-then-a-sorted-list-to-a-balanced-tree
 Alibaba,SRE final round: executive and HR,Behavioral,,1,2026-12,members,https://justinterviewed.com/companies/alibaba/sre-final-round-executive-and-hr
 Alibaba,SRE technical rounds: project deep dive and troubleshooting,Behavioral,,1,2026-12,free,https://justinterviewed.com/companies/alibaba/sre-technical-rounds-project-deep-dive-and-troubleshooting
-Applied Intuition,Merge overlapping collinear segments,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/appliedintuition/merge-overlapping-collinear-segments
+Applied Intuition,Merge overlapping collinear segments,Coding,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/appliedintuition/merge-overlapping-collinear-segments
 Asana,Code reading: say what two functions do,Coding,,1,2026-12,none,https://justinterviewed.com/companies/asana/code-reading-say-what-two-functions-do
-Aurora,Hiring manager screen: deep dive and a clock angle,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/aurora/hiring-manager-screen-deep-dive-and-a-clock-angle
-BNSF,Design a forwarding service for outbound requests,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/bnsf/design-a-forwarding-service-for-outbound-requests
+Aurora,Hiring manager screen: deep dive and a clock angle,Coding,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/aurora/hiring-manager-screen-deep-dive-and-a-clock-angle
+BNSF,Design a forwarding service for outbound requests,System design,System design,1,2026-12,free,https://justinterviewed.com/companies/bnsf/design-a-forwarding-service-for-outbound-requests
 Coinbase,"Crypto purchases with buy, pause and resume",Coding,Coding round,1,2026-12,none,https://justinterviewed.com/companies/coinbase/crypto-purchases-with-buy-pause-and-resume
-Commure,Evaluate experiment flag rules for a user,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/commure/evaluate-experiment-flag-rules-for-a-user
+Commure,Evaluate experiment flag rules for a user,Coding,Coding round,1,2026-12,free,https://justinterviewed.com/companies/commure/evaluate-experiment-flag-rules-for-a-user
 CoreWeave,Debug a slowdown after a serving engine upgrade,ML,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/coreweave/debug-a-slowdown-after-a-serving-engine-upgrade
-DatologyAI,"Snake game in a terminal, in parts",Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/datologyai/snake-game-in-a-terminal-in-parts
-Fanatics,Draw an ASCII price chart,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/fanatics/draw-an-ascii-price-chart
-Figma,Hiring manager behavioral: feedback and goals,Behavioral,Behavioral,1,2026-12,members,https://justinterviewed.com/companies/figma/hiring-manager-behavioral-feedback-and-goals
+DatologyAI,"Snake game in a terminal, in parts",Coding,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/datologyai/snake-game-in-a-terminal-in-parts
+Fanatics,Draw an ASCII price chart,Coding,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/fanatics/draw-an-ascii-price-chart
+Figma,Hiring manager behavioral: feedback and goals,Behavioral,Behavioral,1,2026-12,free,https://justinterviewed.com/companies/figma/hiring-manager-behavioral-feedback-and-goals
 Figma,"Validate brackets, then parse a nested list",Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/figma/validate-brackets-then-parse-a-nested-list
 IBM,Fix three faults in a show ticketing system,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/ibm/fix-three-faults-in-a-show-ticketing-system
 IBM,Fix three faults in an event service,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/ibm/fix-three-faults-in-an-event-service
-IBM,Text editor commands with a cursor,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/ibm/text-editor-commands-with-a-cursor
+IBM,Text editor commands with a cursor,Coding,Online assessment,1,2026-12,free,https://justinterviewed.com/companies/ibm/text-editor-commands-with-a-cursor
 KLA,2D convolution: cost and how to speed it up,ML,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/kla/2d-convolution-cost-and-how-to-speed-it-up
-KLA,Write bilinear interpolation in pseudocode,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/kla/write-bilinear-interpolation-in-pseudocode
-Lyft,Assessment: timed quiz questions and a CSV line parser,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/lyft/assessment-timed-quiz-questions-and-a-csv-line-parser
-Mercor,Design ticket booking with a seat map,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/mercor/design-ticket-booking-with-a-seat-map
+KLA,Write bilinear interpolation in pseudocode,Coding,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/kla/write-bilinear-interpolation-in-pseudocode
+Lyft,Assessment: timed quiz questions and a CSV line parser,Coding,Online assessment,1,2026-12,free,https://justinterviewed.com/companies/lyft/assessment-timed-quiz-questions-and-a-csv-line-parser
+Mercor,Design ticket booking with a seat map,System design,System design,1,2026-12,free,https://justinterviewed.com/companies/mercor/design-ticket-booking-with-a-seat-map
 Nubank,AI coding in an existing codebase,Coding,AI-assisted coding,1,2026-12,none,https://justinterviewed.com/companies/nubank/ai-coding-in-an-existing-codebase
 Nubank,Engineering manager behavioral and a culture call,Behavioral,Behavioral,1,2026-12,none,https://justinterviewed.com/companies/nubank/engineering-manager-behavioral-and-a-culture-call
 Nubank,Experience round: projects and the team's domain,Behavioral,,1,2026-12,none,https://justinterviewed.com/companies/nubank/experience-round-projects-and-the-team-s-domain
 OnePay,Extend a chat room into a messaging app,System design,System design,1,2026-12,free,https://justinterviewed.com/companies/onepay/extend-a-chat-room-into-a-messaging-app
-OSTTRA,Redesign a store's database that fails under load,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/osttra/redesign-a-store-s-database-that-fails-under-load
+OSTTRA,Redesign a store's database that fails under load,System design,System design,1,2026-12,free,https://justinterviewed.com/companies/osttra/redesign-a-store-s-database-that-fails-under-load
 OuterSignal,ML engineer first round: background and stack,Behavioral,,1,2026-12,free,https://justinterviewed.com/companies/outersignal/ml-engineer-first-round-background-and-stack
 Palo Alto Networks,AI coding mixed with a top-K design,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/paloaltonetworks/ai-coding-mixed-with-a-top-k-design
-Plaid,AI coding: transaction reporting back end,Coding,AI-assisted coding,1,2026-12,members,https://justinterviewed.com/companies/plaid/ai-coding-transaction-reporting-back-end
+Plaid,AI coding: transaction reporting back end,Coding,AI-assisted coding,1,2026-12,free,https://justinterviewed.com/companies/plaid/ai-coding-transaction-reporting-back-end
 Ripple,Hiring manager screen: architecture and leading across teams,Behavioral,Behavioral,1,2026-12,free,https://justinterviewed.com/companies/ripple/hiring-manager-screen-architecture-and-leading-across-teams
 Ripple,Risk score for a transaction from changeable rules,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/ripple/risk-score-for-a-transaction-from-changeable-rules
-Rippling,AI coding: schedule future-dated employee changes,Coding,AI-assisted coding,2,2026-12,free,https://justinterviewed.com/companies/rippling/ai-coding-schedule-future-dated-employee-changes
-Rippling,Design a news aggregator,System design,System design,2,2026-12,members,https://justinterviewed.com/companies/rippling/design-a-news-aggregator
+Rippling,AI coding: schedule future-dated employee changes,Coding,AI-assisted coding,2,2026-12,members,https://justinterviewed.com/companies/rippling/ai-coding-schedule-future-dated-employee-changes
+Rippling,Design a news aggregator,System design,System design,2,2026-12,free,https://justinterviewed.com/companies/rippling/design-a-news-aggregator
 Rippling,Project deep dive from a three-slide deck,Behavioral,Onsite,2,2026-12,members,https://justinterviewed.com/companies/rippling/project-deep-dive-from-a-three-slide-deck
 Rippling,Delivery billing with a cost that changes over time,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/rippling/delivery-billing-with-a-cost-that-changes-over-time
 Robinhood,Hiring manager: project deep dive,Behavioral,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/robinhood/hiring-manager-project-deep-dive
-Rokt,AI debugging: root-cause three incidents,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/rokt/ai-debugging-root-cause-three-incidents
+Rokt,AI debugging: root-cause three incidents,Coding,Coding round,1,2026-12,free,https://justinterviewed.com/companies/rokt/ai-debugging-root-cause-three-incidents
 Rubrik,Move data with one reader and several writers,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/rubrik/move-data-with-one-reader-and-several-writers
-Rubrik,Threat score of a log with wildcard words,Coding,,1,2026-12,members,https://justinterviewed.com/companies/rubrik/threat-score-of-a-log-with-wildcard-words
+Rubrik,Threat score of a log with wildcard words,Coding,,1,2026-12,free,https://justinterviewed.com/companies/rubrik/threat-score-of-a-log-with-wildcard-words
 Sierra,Debug a ticketing system codebase,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/sierra/debug-a-ticketing-system-codebase
 Susquehanna,Trading game against a noisy hidden price,Data science,,1,2026-12,free,https://justinterviewed.com/companies/susquehanna/trading-game-against-a-noisy-hidden-price
-Sigma Computing,Build a pivot table with aggregations,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/sigmacomputing/build-a-pivot-table-with-aggregations
+Sigma Computing,Build a pivot table with aggregations,Coding,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/sigmacomputing/build-a-pivot-table-with-aggregations
 Snorkel AI,Design an agentic pipeline from papers to an eval dataset,System design,System design,1,2026-12,free,https://justinterviewed.com/companies/snorkelai/design-an-agentic-pipeline-from-papers-to-an-eval-dataset
 Squarepoint,Best selling order when price scales with categories sold,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/squarepoint/best-selling-order-when-price-scales-with-categories-sold
 Squarepoint,Correlation of two face counts in n die rolls,Data science,,1,2026-12,free,https://justinterviewed.com/companies/squarepoint/correlation-of-two-face-counts-in-n-die-rolls
-Superhuman,Rebuild a tree from a dash-marked preorder string,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string
-Tinder,"Sliding window rate limiter, then per user",Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/tinder/sliding-window-rate-limiter-then-per-user
+Superhuman,Rebuild a tree from a dash-marked preorder string,Coding,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string
+Tinder,"Sliding window rate limiter, then per user",Coding,Coding round,1,2026-12,free,https://justinterviewed.com/companies/tinder/sliding-window-rate-limiter-then-per-user
 Tubi,Front end: design a multi-account landing page,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/tubi/front-end-design-a-multi-account-landing-page
-Tubi,Front end: movies by genre from a CSV,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/tubi/front-end-movies-by-genre-from-a-csv
+Tubi,Front end: movies by genre from a CSV,Coding,Coding round,1,2026-12,free,https://justinterviewed.com/companies/tubi/front-end-movies-by-genre-from-a-csv
 Tubi,Front end: on-screen keyboard driven like a TV remote,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/tubi/front-end-on-screen-keyboard-driven-like-a-tv-remote
 Upstart,"Book genre ratings: simulate, then pick a strategy",Data science,Coding round,1,2026-12,members,https://justinterviewed.com/companies/upstart/book-genre-ratings-simulate-then-pick-a-strategy
-Upstart,"Particle decay: probability, then simulation",Data science,Coding round,1,2026-12,members,https://justinterviewed.com/companies/upstart/particle-decay-probability-then-simulation
+Upstart,"Particle decay: probability, then simulation",Data science,Coding round,1,2026-12,free,https://justinterviewed.com/companies/upstart/particle-decay-probability-then-simulation
 Vanta,AI coding: add access control to a document service,Coding,AI-assisted coding,1,2026-12,members,https://justinterviewed.com/companies/vanta/ai-coding-add-access-control-to-a-document-service
 Vanta,Design an analytics system for active users,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/vanta/design-an-analytics-system-for-active-users
 Vanta,"Principles round: AI use, review conflicts, no requirements",Behavioral,Onsite,1,2026-12,members,https://justinterviewed.com/companies/vanta/principles-round-ai-use-review-conflicts-no-requirements
-Vanta,Print the unique lines of a file,Coding,Onsite coding,1,2026-12,members,https://justinterviewed.com/companies/vanta/print-the-unique-lines-of-a-file
+Vanta,Print the unique lines of a file,Coding,Onsite coding,1,2026-12,free,https://justinterviewed.com/companies/vanta/print-the-unique-lines-of-a-file
 Verkada,Check a sudoku board is valid,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/verkada/check-a-sudoku-board-is-valid
 Verkada,Design a door access control system,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/verkada/design-a-door-access-control-system
 Verkada,Design an ad server with impression budgets,System design,System design,1,2026-12,free,https://justinterviewed.com/companies/verkada/design-an-ad-server-with-impression-budgets
 Verkada,Match a letter sequence through interference,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/verkada/match-a-letter-sequence-through-interference
-Visa,Earliest shared free slot across schedules,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/visa/earliest-shared-free-slot-across-schedules
-Voleon,Layer ordering for a slide editor,Coding,System design,1,2026-12,members,https://justinterviewed.com/companies/voleon/layer-ordering-for-a-slide-editor
+Visa,Earliest shared free slot across schedules,Coding,Online assessment,1,2026-12,free,https://justinterviewed.com/companies/visa/earliest-shared-free-slot-across-schedules
+Voleon,Layer ordering for a slide editor,Coding,System design,1,2026-12,free,https://justinterviewed.com/companies/voleon/layer-ordering-for-a-slide-editor
 Whova,New grad screen: resume and CS fundamentals,Behavioral,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/whova/new-grad-screen-resume-and-cs-fundamentals
-Xneeti,Change a bus status API without breaking old clients,System design,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/xneeti/change-a-bus-status-api-without-breaking-old-clients
-Xneeti,Configure an ingestion worker with retries and a circuit breaker,System design,Online assessment,1,2026-12,free,https://justinterviewed.com/companies/xneeti/configure-an-ingestion-worker-with-retries-and-a-circuit-breaker
+Xneeti,Change a bus status API without breaking old clients,System design,Online assessment,1,2026-12,free,https://justinterviewed.com/companies/xneeti/change-a-bus-status-api-without-breaking-old-clients
+Xneeti,Configure an ingestion worker with retries and a circuit breaker,System design,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/xneeti/configure-an-ingestion-worker-with-retries-and-a-circuit-breaker
 Xneeti,Index a watch history table,System design,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/xneeti/index-a-watch-history-table
 Xneeti,Split a traffic signal system into three services,System design,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/xneeti/split-a-traffic-signal-system-into-three-services
-Fieldguide,Raise the eval score of a document extraction agent,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/fieldguide/raise-the-eval-score-of-a-document-extraction-agent
-JPMorganChase,"Behavioral: challenges, a team argument, leadership",Behavioral,Behavioral,1,2026-12,members,https://justinterviewed.com/companies/jpmorgan/behavioral-challenges-a-team-argument-leadership
+Fieldguide,Raise the eval score of a document extraction agent,Coding,Coding round,1,2026-12,free,https://justinterviewed.com/companies/fieldguide/raise-the-eval-score-of-a-document-extraction-agent
+JPMorganChase,"Behavioral: challenges, a team argument, leadership",Behavioral,Behavioral,1,2026-12,free,https://justinterviewed.com/companies/jpmorgan/behavioral-challenges-a-team-argument-leadership
 JPMorganChase,Design a video streaming service,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/jpmorgan/design-a-video-streaming-service
 JPMorganChase,Group computers into servers,Coding,Coding round,1,2026-12,none,https://justinterviewed.com/companies/jpmorgan/group-computers-into-servers

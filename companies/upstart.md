@@ -5,6 +5,6 @@
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Book genre ratings: simulate, then pick a strategy](https://justinterviewed.com/companies/upstart/book-genre-ratings-simulate-then-pick-a-strategy?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Coding round | 1 | 2026-12 | Members |
-| [Particle decay: probability, then simulation](https://justinterviewed.com/companies/upstart/particle-decay-probability-then-simulation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Coding round | 1 | 2026-12 | Members |
+| [Particle decay: probability, then simulation](https://justinterviewed.com/companies/upstart/particle-decay-probability-then-simulation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Coding round | 1 | 2026-12 | Free |
 
 [All companies](../README.md)
