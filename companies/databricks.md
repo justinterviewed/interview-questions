@@ -4,10 +4,10 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
+| [Design an online bookstore](https://justinterviewed.com/companies/databricks/design-an-online-bookstore?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 7 | 2026-12 | Members |
 | [Key-value store that reports its own load](https://justinterviewed.com/companies/databricks/key-value-store-that-reports-its-own-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 7 | 2026-12 | Members |
 | [Fastest commute on a grid by transport mode](https://justinterviewed.com/companies/databricks/fastest-commute-on-a-grid-by-transport-mode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Coding round | 6 | 2026-12 | Members |
 | [Thread-safe durable log writer](https://justinterviewed.com/companies/databricks/thread-safe-durable-log-writer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, System design | 9 | 2026-10 | Free |
-| [Design an online bookstore](https://justinterviewed.com/companies/databricks/design-an-online-bookstore?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 6 | 2026-10 | Members |
 | [Tic-tac-toe on any board size](https://justinterviewed.com/companies/databricks/tic-tac-toe-on-any-board-size?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 5 | 2026-10 | Members |
 | [Design a team chat app](https://justinterviewed.com/companies/databricks/design-a-team-chat-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 4 | 2026-10 | Members |
 | [Path between two nodes of a Fibonacci-shaped tree](https://justinterviewed.com/companies/databricks/path-between-two-nodes-of-a-fibonacci-shaped-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Phone screen | 3 | 2026-10 | Members |
