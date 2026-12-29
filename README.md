@@ -1,8 +1,8 @@
 # Real interview questions by company
 
-Questions candidates were asked in interviews at 91 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+Questions candidates were asked in interviews at 94 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,208 questions, 1,882 first-hand reports, 940 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
+**1,214 questions, 1,882 first-hand reports, 941 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -82,7 +82,7 @@ The 20 questions with the most first-hand reports.
 | [Square](companies/square.md) | 20 | 24 | 2026-09 | [Predict the next word and generate sentences from a text](https://justinterviewed.com/companies/square/predict-the-next-word-and-generate-sentences-from-a-text?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Roblox](companies/roblox.md) | 18 | 23 | 2026-12 | [Allow or deny requests in a sliding time window](https://justinterviewed.com/companies/roblox/allow-or-deny-requests-in-a-sliding-time-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [ByteDance](companies/bytedance.md) | 41 | 43 | 2026-12 | [Most fish from ponds whose yield drops each hour](https://justinterviewed.com/companies/bytedance/most-fish-from-ponds-whose-yield-drops-each-hour?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Amazon](companies/amazon.md) | 54 | 64 | 2026-12 | [Route packets to servers that join and leave](https://justinterviewed.com/companies/amazon/route-packets-to-servers-that-join-and-leave?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Amazon](companies/amazon.md) | 56 | 64 | 2026-12 | [Route packets to servers that join and leave](https://justinterviewed.com/companies/amazon/route-packets-to-servers-that-join-and-leave?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Microsoft](companies/microsoft.md) | 49 | 50 | 2026-12 | [Give table columns stable unique names](https://justinterviewed.com/companies/microsoft/give-table-columns-stable-unique-names?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Google](companies/google.md) | 34 | 38 | 2026-12 | [Split shifts into segments of who is working](https://justinterviewed.com/companies/google/split-shifts-into-segments-of-who-is-working?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Oracle](companies/oracle.md) | 24 | 24 | 2026-11 | [Count requests dropped under three rate limits](https://justinterviewed.com/companies/oracle/count-requests-dropped-under-three-rate-limits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
@@ -126,7 +126,7 @@ The 20 questions with the most first-hand reports.
 | [OSTTRA](companies/osttra.md) | 1 | 1 | 2026-12 | [Redesign a store's database that fails under load](https://justinterviewed.com/companies/osttra/redesign-a-store-s-database-that-fails-under-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [OuterSignal](companies/outersignal.md) | 1 | 1 | 2026-12 | [ML engineer first round: background and stack](https://justinterviewed.com/companies/outersignal/ml-engineer-first-round-background-and-stack?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Palo Alto Networks](companies/paloaltonetworks.md) | 1 | 1 | 2026-12 |  |
-| [Plaid](companies/plaid.md) | 1 | 1 | 2026-12 | [AI coding: transaction reporting back end](https://justinterviewed.com/companies/plaid/ai-coding-transaction-reporting-back-end?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Plaid](companies/plaid.md) | 2 | 1 | 2026-12 | [AI coding: transaction reporting back end](https://justinterviewed.com/companies/plaid/ai-coding-transaction-reporting-back-end?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Ripple](companies/ripple.md) | 2 | 2 | 2026-12 | [Hiring manager screen: architecture and leading across teams](https://justinterviewed.com/companies/ripple/hiring-manager-screen-architecture-and-leading-across-teams?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Rippling](companies/rippling.md) | 4 | 7 | 2026-12 | [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Robinhood](companies/robinhood.md) | 1 | 1 | 2026-12 | [Hiring manager: project deep dive](https://justinterviewed.com/companies/robinhood/hiring-manager-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
@@ -160,6 +160,9 @@ The 20 questions with the most first-hand reports.
 | [Point72](companies/point72.md) | 1 | 1 | 2026-12 |  |
 | [Brinc Drones](companies/brinc.md) | 1 | 1 | 2026-12 |  |
 | [Perplexity](companies/perplexity.md) | 1 | 1 | 2026-12 |  |
+| [Notion](companies/notion.md) | 1 | 0 |  |  |
+| [Circle](companies/circle.md) | 1 | 0 |  |  |
+| [Revelio Labs](companies/reveliolabs.md) | 1 | 0 |  |  |
 
 ## How the list is made
 

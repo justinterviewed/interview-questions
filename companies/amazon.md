@@ -1,6 +1,6 @@
 # Amazon interview questions
 
-54 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+56 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -58,5 +58,7 @@
 | [Iterator with next and hasNext](https://justinterviewed.com/companies/amazon/iterator-with-next-and-hasnext?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Top k frequent values](https://justinterviewed.com/companies/amazon/top-k-frequent-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Build a binary tree from parent-child descriptions](https://justinterviewed.com/companies/amazon/build-a-binary-tree-from-parent-child-descriptions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
+| [Assessment: longest uptime after repairing one window of exactly k entries](https://justinterviewed.com/companies/amazon/assessment-longest-uptime-after-repairing-one-window-of-exactly-k-entries?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 0 |  | Members |
+| [Ticket reservation with hold, buy and available](https://justinterviewed.com/companies/amazon/ticket-reservation-with-hold-buy-and-available?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 0 |  |  |
 
 [All companies](../README.md)
