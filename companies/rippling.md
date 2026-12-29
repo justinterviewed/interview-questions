@@ -1,6 +1,6 @@
 # Rippling interview questions
 
-5 questions candidates reported at Rippling, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/rippling?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+6 questions candidates reported at Rippling, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/rippling?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -8,6 +8,7 @@
 | [Delivery billing with a cost that changes over time](https://justinterviewed.com/companies/rippling/delivery-billing-with-a-cost-that-changes-over-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-12 | Members |
 | [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 | Free |
 | [Project deep dive from a three-slide deck](https://justinterviewed.com/companies/rippling/project-deep-dive-from-a-three-slide-deck?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Onsite | 2 | 2026-12 | Members |
+| [AI coding: a logging system that sends each message to independent handlers](https://justinterviewed.com/companies/rippling/ai-coding-a-logging-system-that-sends-each-message-to-independent-handlers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 |  |
 | [AI-assisted: rank hands in a card game, then find the best and worst hand](https://justinterviewed.com/companies/rippling/ai-assisted-rank-hands-in-a-card-game-then-find-the-best-and-worst-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 |  |
 
 [All companies](../README.md)

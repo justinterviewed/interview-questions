@@ -5,9 +5,9 @@
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Fix three faults in a show ticketing system](https://justinterviewed.com/companies/ibm/fix-three-faults-in-a-show-ticketing-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 2 | 2026-12 | Members |
-| [Assessment: count tree nodes whose distances to three nodes form a Pythagorean triple](https://justinterviewed.com/companies/ibm/assessment-count-tree-nodes-whose-distances-to-three-nodes-form-a-pythagorean-triple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Assessment: count tree nodes whose distances to three nodes form a Pythagorean triple](https://justinterviewed.com/companies/ibm/assessment-count-tree-nodes-whose-distances-to-three-nodes-form-a-pythagorean-triple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Fix three faults in an event service](https://justinterviewed.com/companies/ibm/fix-three-faults-in-an-event-service?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
-| [Key-value store with a one-hour expiry window and an average](https://justinterviewed.com/companies/ibm/key-value-store-with-a-one-hour-expiry-window-and-an-average?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
+| [Key-value store with a one-hour expiry window and an average](https://justinterviewed.com/companies/ibm/key-value-store-with-a-one-hour-expiry-window-and-an-average?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Text editor commands with a cursor](https://justinterviewed.com/companies/ibm/text-editor-commands-with-a-cursor?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Free |
 
 [All companies](../README.md)

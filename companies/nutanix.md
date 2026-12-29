@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Networking round: longest consecutive sequence, then virtual networking questions](https://justinterviewed.com/companies/nutanix/networking-round-longest-consecutive-sequence-then-virtual-networking-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 |  |
+| [Networking round: longest consecutive sequence, then virtual networking questions](https://justinterviewed.com/companies/nutanix/networking-round-longest-consecutive-sequence-then-virtual-networking-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 
 [All companies](../README.md)
