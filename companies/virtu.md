@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Quant researcher assessment: settle debts, mountain heights, reach a pair, barbell plates](https://justinterviewed.com/companies/virtu/quant-researcher-assessment-settle-debts-mountain-heights-reach-a-pair-barbell-plates?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Quant researcher assessment: settle debts, mountain heights, reach a pair, barbell plates](https://justinterviewed.com/companies/virtu/quant-researcher-assessment-settle-debts-mountain-heights-reach-a-pair-barbell-plates?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Trader round: three dice probability questions](https://justinterviewed.com/companies/virtu/trader-round-three-dice-probability-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-12 | Members |
 
 [All companies](../README.md)

@@ -4,8 +4,8 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Assessment: apply Reversi moves and count the pieces](https://justinterviewed.com/companies/hudsonrivertrading/assessment-apply-reversi-moves-and-count-the-pieces?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
-| [Assessment: count integers below n whose base-4 form uses only 0 and 1](https://justinterviewed.com/companies/hudsonrivertrading/assessment-count-integers-below-n-whose-base-4-form-uses-only-0-and-1?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
-| [Assessment: merge two rooted trees by key](https://justinterviewed.com/companies/hudsonrivertrading/assessment-merge-two-rooted-trees-by-key?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Assessment: apply Reversi moves and count the pieces](https://justinterviewed.com/companies/hudsonrivertrading/assessment-apply-reversi-moves-and-count-the-pieces?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
+| [Assessment: count integers below n whose base-4 form uses only 0 and 1](https://justinterviewed.com/companies/hudsonrivertrading/assessment-count-integers-below-n-whose-base-4-form-uses-only-0-and-1?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
+| [Assessment: merge two rooted trees by key](https://justinterviewed.com/companies/hudsonrivertrading/assessment-merge-two-rooted-trees-by-key?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 
 [All companies](../README.md)
