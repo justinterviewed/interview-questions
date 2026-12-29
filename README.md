@@ -2,7 +2,7 @@
 
 Questions candidates were asked in interviews at 91 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,208 questions, 1,882 first-hand reports, 939 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
+**1,208 questions, 1,882 first-hand reports, 940 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
