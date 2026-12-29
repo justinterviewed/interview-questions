@@ -1,8 +1,8 @@
 # Real interview questions by company
 
-Questions candidates were asked in interviews at 112 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+Questions candidates were asked in interviews at 121 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,265 questions, 1,943 first-hand reports, 970 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
+**1,280 questions, 1,959 first-hand reports, 970 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -140,7 +140,7 @@ The 20 questions with the most first-hand reports.
 | [Superhuman](companies/superhuman.md) | 1 | 1 | 2026-12 | [Rebuild a tree from a dash-marked preorder string](https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Tinder](companies/tinder.md) | 1 | 1 | 2026-12 | [Sliding window rate limiter, then per user](https://justinterviewed.com/companies/tinder/sliding-window-rate-limiter-then-per-user?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Tubi](companies/tubi.md) | 3 | 3 | 2026-12 | [Front end: movies by genre from a CSV](https://justinterviewed.com/companies/tubi/front-end-movies-by-genre-from-a-csv?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Upstart](companies/upstart.md) | 3 | 3 | 2026-12 | [Particle decay: probability, then simulation](https://justinterviewed.com/companies/upstart/particle-decay-probability-then-simulation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Upstart](companies/upstart.md) | 4 | 4 | 2026-12 | [Particle decay: probability, then simulation](https://justinterviewed.com/companies/upstart/particle-decay-probability-then-simulation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Vanta](companies/vanta.md) | 5 | 8 | 2026-12 | [Print the unique lines of a file](https://justinterviewed.com/companies/vanta/print-the-unique-lines-of-a-file?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Verkada](companies/verkada.md) | 5 | 7 | 2026-12 | [Design an ad server with impression budgets](https://justinterviewed.com/companies/verkada/design-an-ad-server-with-impression-budgets?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Visa](companies/visa.md) | 1 | 1 | 2026-12 | [Earliest shared free slot across schedules](https://justinterviewed.com/companies/visa/earliest-shared-free-slot-across-schedules?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
@@ -156,7 +156,7 @@ The 20 questions with the most first-hand reports.
 | [Affirm](companies/affirm.md) | 2 | 3 | 2026-12 |  |
 | [StackAdapt](companies/stackadapt.md) | 6 | 6 | 2026-12 |  |
 | [BlackRock](companies/blackrock.md) | 1 | 1 | 2026-12 |  |
-| [Virtu Financial](companies/virtu.md) | 1 | 1 | 2026-12 |  |
+| [Virtu Financial](companies/virtu.md) | 2 | 2 | 2026-12 |  |
 | [Point72](companies/point72.md) | 1 | 1 | 2026-12 |  |
 | [Brinc Drones](companies/brinc.md) | 1 | 1 | 2026-12 |  |
 | [Perplexity](companies/perplexity.md) | 1 | 1 | 2026-12 |  |
@@ -180,7 +180,16 @@ The 20 questions with the most first-hand reports.
 | [LendingClub](companies/lendingclub.md) | 1 | 1 | 2026-12 |  |
 | [Yahoo](companies/yahoo.md) | 1 | 1 | 2026-12 |  |
 | [BrainCo](companies/brainco.md) | 1 | 1 | 2026-12 |  |
-| [Patreon](companies/patreon.md) | 1 | 0 |  |  |
+| [Patreon](companies/patreon.md) | 2 | 2 | 2026-12 |  |
+| [Walmart](companies/walmart.md) | 2 | 2 | 2026-12 |  |
+| [Hudson River Trading](companies/hudsonrivertrading.md) | 3 | 3 | 2026-12 |  |
+| [Akuna Capital](companies/akunacapital.md) | 1 | 1 | 2026-12 |  |
+| [Old Mission](companies/oldmission.md) | 1 | 1 | 2026-12 |  |
+| [Maven Securities](companies/mavensecurities.md) | 1 | 1 | 2026-12 |  |
+| [Optiver](companies/optiver.md) | 1 | 1 | 2026-12 |  |
+| [Starbucks](companies/starbucks.md) | 1 | 1 | 2026-12 |  |
+| [Cisco](companies/cisco.md) | 1 | 1 | 2026-12 |  |
+| [Pendo](companies/pendo.md) | 1 | 1 | 2026-12 |  |
 
 ## How the list is made
 
