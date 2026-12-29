@@ -1,8 +1,8 @@
 # Real interview questions by company
 
-Questions candidates were asked in interviews at 121 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+Questions candidates were asked in interviews at 129 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,280 questions, 1,959 first-hand reports, 970 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
+**1,298 questions, 1,979 first-hand reports, 970 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -90,7 +90,7 @@ The 20 questions with the most first-hand reports.
 | [LinkedIn](companies/linkedin.md) | 22 | 22 | 2026-12 | [Alert monitor with windows and per-minute spikes](https://justinterviewed.com/companies/linkedin/alert-monitor-with-windows-and-per-minute-spikes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Netflix](companies/netflix.md) | 10 | 10 | 2026-12 | [Cache that evicts the heaviest entries first](https://justinterviewed.com/companies/netflix/cache-that-evicts-the-heaviest-entries-first?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Nuro](companies/nuro.md) | 9 | 11 | 2026-12 | [Assign each robot a nearest item on a grid](https://justinterviewed.com/companies/nuro/assign-each-robot-a-nearest-item-on-a-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Goldman Sachs](companies/goldmansachs.md) | 8 | 8 | 2026-12 | [Split an array into three groups, minimize gaps](https://justinterviewed.com/companies/goldmansachs/split-an-array-into-three-groups-minimize-gaps?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Goldman Sachs](companies/goldmansachs.md) | 10 | 10 | 2026-12 | [Split an array into three groups, minimize gaps](https://justinterviewed.com/companies/goldmansachs/split-an-array-into-three-groups-minimize-gaps?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Pinterest](companies/pinterest.md) | 8 | 8 | 2026-12 | [Query policy violation records](https://justinterviewed.com/companies/pinterest/query-policy-violation-records?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Airbnb](companies/airbnb.md) | 18 | 20 | 2026-12 | [Data science coding: estimate a treatment effect](https://justinterviewed.com/companies/airbnb/data-science-coding-estimate-a-treatment-effect?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Citadel](companies/citadel.md) | 12 | 13 | 2026-12 | [Best bid and offer across exchanges](https://justinterviewed.com/companies/citadel/best-bid-and-offer-across-exchanges?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
@@ -140,7 +140,7 @@ The 20 questions with the most first-hand reports.
 | [Superhuman](companies/superhuman.md) | 1 | 1 | 2026-12 | [Rebuild a tree from a dash-marked preorder string](https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Tinder](companies/tinder.md) | 1 | 1 | 2026-12 | [Sliding window rate limiter, then per user](https://justinterviewed.com/companies/tinder/sliding-window-rate-limiter-then-per-user?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Tubi](companies/tubi.md) | 3 | 3 | 2026-12 | [Front end: movies by genre from a CSV](https://justinterviewed.com/companies/tubi/front-end-movies-by-genre-from-a-csv?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Upstart](companies/upstart.md) | 4 | 4 | 2026-12 | [Particle decay: probability, then simulation](https://justinterviewed.com/companies/upstart/particle-decay-probability-then-simulation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Upstart](companies/upstart.md) | 4 | 5 | 2026-12 | [Particle decay: probability, then simulation](https://justinterviewed.com/companies/upstart/particle-decay-probability-then-simulation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Vanta](companies/vanta.md) | 5 | 8 | 2026-12 | [Print the unique lines of a file](https://justinterviewed.com/companies/vanta/print-the-unique-lines-of-a-file?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Verkada](companies/verkada.md) | 5 | 7 | 2026-12 | [Design an ad server with impression budgets](https://justinterviewed.com/companies/verkada/design-an-ad-server-with-impression-budgets?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Visa](companies/visa.md) | 1 | 1 | 2026-12 | [Earliest shared free slot across schedules](https://justinterviewed.com/companies/visa/earliest-shared-free-slot-across-schedules?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
@@ -160,7 +160,7 @@ The 20 questions with the most first-hand reports.
 | [Point72](companies/point72.md) | 1 | 1 | 2026-12 |  |
 | [Brinc Drones](companies/brinc.md) | 1 | 1 | 2026-12 |  |
 | [Perplexity](companies/perplexity.md) | 1 | 1 | 2026-12 |  |
-| [Notion](companies/notion.md) | 1 | 0 |  |  |
+| [Notion](companies/notion.md) | 3 | 3 | 2026-12 |  |
 | [Circle](companies/circle.md) | 1 | 0 |  |  |
 | [Revelio Labs](companies/reveliolabs.md) | 1 | 0 |  |  |
 | [NexHealth](companies/nexhealth.md) | 1 | 1 | 2026-12 |  |
@@ -190,6 +190,14 @@ The 20 questions with the most first-hand reports.
 | [Starbucks](companies/starbucks.md) | 1 | 1 | 2026-12 |  |
 | [Cisco](companies/cisco.md) | 1 | 1 | 2026-12 |  |
 | [Pendo](companies/pendo.md) | 1 | 1 | 2026-12 |  |
+| [Gupshup](companies/gupshup.md) | 2 | 2 | 2026-12 |  |
+| [Zip](companies/zip.md) | 4 | 4 | 2026-12 |  |
+| [AT&T](companies/att.md) | 1 | 1 | 2026-12 |  |
+| [WisdomAI](companies/wisdomai.md) | 2 | 2 | 2026-12 |  |
+| [Harvey](companies/harvey.md) | 1 | 1 | 2026-12 |  |
+| [Latent Health](companies/latenthealth.md) | 1 | 1 | 2026-12 |  |
+| [Turo](companies/turo.md) | 2 | 2 | 2026-11 |  |
+| [American Express](companies/americanexpress.md) | 1 | 1 | 2026-12 |  |
 
 ## How the list is made
 
