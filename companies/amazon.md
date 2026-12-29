@@ -1,6 +1,6 @@
 # Amazon interview questions
 
-52 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+54 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -12,6 +12,8 @@
 | [A set whose entries expire after a time](https://justinterviewed.com/companies/amazon/a-set-whose-entries-expire-after-a-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [AI-assisted assessment: change search and filters on a movie site](https://justinterviewed.com/companies/amazon/ai-assisted-assessment-change-search-and-filters-on-a-movie-site?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
 | [An arithmetic expression grown step by step](https://justinterviewed.com/companies/amazon/an-arithmetic-expression-grown-step-by-step?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 |  |
+| [Assessment: find the bugs in a product category filter](https://justinterviewed.com/companies/amazon/assessment-find-the-bugs-in-a-product-category-filter?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Assessment: most coins from k consecutive bags](https://justinterviewed.com/companies/amazon/assessment-most-coins-from-k-consecutive-bags?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
 | [Attend the most meetings and return which ones](https://justinterviewed.com/companies/amazon/attend-the-most-meetings-and-return-which-ones?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Design a customers-also-bought feature](https://justinterviewed.com/companies/amazon/design-a-customers-also-bought-feature?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
 | [Design a trending products list for the home page](https://justinterviewed.com/companies/amazon/design-a-trending-products-list-for-the-home-page?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
@@ -52,8 +54,8 @@
 | [Find a book title typed with extra or missing spaces](https://justinterviewed.com/companies/amazon/find-a-book-title-typed-with-extra-or-missing-spaces?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
 | [Run streamed tasks on time, with cancel](https://justinterviewed.com/companies/amazon/run-streamed-tasks-on-time-with-cancel?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
 | [Design a job scheduler that runs each job exactly once](https://justinterviewed.com/companies/amazon/design-a-job-scheduler-that-runs-each-job-exactly-once?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-09 | Members |
+| [Object design for a shopping cart](https://justinterviewed.com/companies/amazon/object-design-for-a-shopping-cart?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 2 | 2026-08 | Members |
 | [Iterator with next and hasNext](https://justinterviewed.com/companies/amazon/iterator-with-next-and-hasnext?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
-| [Object design for a shopping cart](https://justinterviewed.com/companies/amazon/object-design-for-a-shopping-cart?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Top k frequent values](https://justinterviewed.com/companies/amazon/top-k-frequent-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Build a binary tree from parent-child descriptions](https://justinterviewed.com/companies/amazon/build-a-binary-tree-from-parent-child-descriptions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
 
