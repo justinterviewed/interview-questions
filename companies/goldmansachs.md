@@ -4,8 +4,8 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Assessment: implement ticket refund processing in a web service repository](https://justinterviewed.com/companies/goldmansachs/assessment-implement-ticket-refund-processing-in-a-web-service-repository?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
-| [Assessment: rotate a matrix clockwise while both diagonals stay fixed](https://justinterviewed.com/companies/goldmansachs/assessment-rotate-a-matrix-clockwise-while-both-diagonals-stay-fixed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Assessment: implement ticket refund processing in a web service repository](https://justinterviewed.com/companies/goldmansachs/assessment-implement-ticket-refund-processing-in-a-web-service-repository?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
+| [Assessment: rotate a matrix clockwise while both diagonals stay fixed](https://justinterviewed.com/companies/goldmansachs/assessment-rotate-a-matrix-clockwise-while-both-diagonals-stay-fixed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Fewest edits to give letters equal counts](https://justinterviewed.com/companies/goldmansachs/fewest-edits-to-give-letters-equal-counts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [Split an array into three groups, minimize gaps](https://justinterviewed.com/companies/goldmansachs/split-an-array-into-three-groups-minimize-gaps?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Free |
 | [Timed probability and linear algebra questions](https://justinterviewed.com/companies/goldmansachs/timed-probability-and-linear-algebra-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Finance |  | 1 | 2026-12 | Members |

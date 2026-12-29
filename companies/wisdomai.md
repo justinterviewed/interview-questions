@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Can a set of equality and ordering constraints all hold](https://justinterviewed.com/companies/wisdomai/can-a-set-of-equality-and-ordering-constraints-all-hold?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
-| [Onsite: affected outputs in dependency order, a rate limiter, a key-value store with snapshots](https://justinterviewed.com/companies/wisdomai/onsite-affected-outputs-in-dependency-order-a-rate-limiter-a-key-value-store-with-snapshots?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | Onsite | 1 | 2026-12 |  |
+| [Can a set of equality and ordering constraints all hold](https://justinterviewed.com/companies/wisdomai/can-a-set-of-equality-and-ordering-constraints-all-hold?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
+| [Onsite: affected outputs in dependency order, a rate limiter, a key-value store with snapshots](https://justinterviewed.com/companies/wisdomai/onsite-affected-outputs-in-dependency-order-a-rate-limiter-a-key-value-store-with-snapshots?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite | 1 | 2026-12 | Members |
 
 [All companies](../README.md)
