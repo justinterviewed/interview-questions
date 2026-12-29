@@ -1,6 +1,6 @@
 # ByteDance interview questions
 
-39 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+41 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -14,6 +14,7 @@
 | [Design identity resolution from third-party logs](https://justinterviewed.com/companies/bytedance/design-identity-resolution-from-third-party-logs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
 | [Distance between two nodes of a weighted tree](https://justinterviewed.com/companies/bytedance/distance-between-two-nodes-of-a-weighted-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [Distance from a point to a 3D segment, explained aloud](https://justinterviewed.com/companies/bytedance/distance-from-a-point-to-a-3d-segment-explained-aloud?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
+| [Distributed systems round: project deep dive, then swap list nodes in pairs](https://justinterviewed.com/companies/bytedance/distributed-systems-round-project-deep-dive-then-swap-list-nodes-in-pairs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Coding round | 1 | 2026-12 | Members |
 | [Evaluate an arithmetic expression string](https://justinterviewed.com/companies/bytedance/evaluate-an-arithmetic-expression-string?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Fewest intervals to remove so none overlap](https://justinterviewed.com/companies/bytedance/fewest-intervals-to-remove-so-none-overlap?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Find words in a letter grid, then many words with a trie](https://justinterviewed.com/companies/bytedance/find-words-in-a-letter-grid-then-many-words-with-a-trie?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
@@ -28,6 +29,7 @@
 | [Shortest grid path when you may clear k obstacles](https://justinterviewed.com/companies/bytedance/shortest-grid-path-when-you-may-clear-k-obstacles?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [Smallest substring containing every target character](https://justinterviewed.com/companies/bytedance/smallest-substring-containing-every-target-character?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Stack design and a high-CPU troubleshooting drill](https://justinterviewed.com/companies/bytedance/stack-design-and-a-high-cpu-troubleshooting-drill?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
+| [Write loss functions and attention by hand](https://justinterviewed.com/companies/bytedance/write-loss-functions-and-attention-by-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-12 | Members |
 | [Can every course be finished given prerequisites](https://justinterviewed.com/companies/bytedance/can-every-course-be-finished-given-prerequisites?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 | Members |
 | [Count ways to place n non-attacking queens](https://justinterviewed.com/companies/bytedance/count-ways-to-place-n-non-attacking-queens?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Fewest operations to make two arrays similar](https://justinterviewed.com/companies/bytedance/fewest-operations-to-make-two-arrays-similar?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |

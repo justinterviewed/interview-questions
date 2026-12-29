@@ -4,6 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
+| [Earliest time everyone is connected, then unfriends](https://justinterviewed.com/companies/google/earliest-time-everyone-is-connected-then-unfriends?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Phone screen | 2 | 2026-12 | Members |
 | [Primes that stay prime as digits are removed](https://justinterviewed.com/companies/google/primes-that-stay-prime-as-digits-are-removed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Coding round | 2 | 2026-12 | Members |
 | [Serve the highest-score ad without repeating it](https://justinterviewed.com/companies/google/serve-the-highest-score-ad-without-repeating-it?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-12 | Members |
 | [Split shifts into segments of who is working](https://justinterviewed.com/companies/google/split-shifts-into-segments-of-who-is-working?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-12 | Free |
@@ -13,7 +14,6 @@
 | [AI-assisted code reading: a circuit breaker](https://justinterviewed.com/companies/google/ai-assisted-code-reading-a-circuit-breaker?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 | Members |
 | [Behavioral round with follow-ups on each story](https://justinterviewed.com/companies/google/behavioral-round-with-follow-ups-on-each-story?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-12 |  |
 | [Count subarrays with exactly k distinct values](https://justinterviewed.com/companies/google/count-subarrays-with-exactly-k-distinct-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
-| [Earliest time everyone is connected, then unfriends](https://justinterviewed.com/companies/google/earliest-time-everyone-is-connected-then-unfriends?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Fewest hand moves to play a piece](https://justinterviewed.com/companies/google/fewest-hand-moves-to-play-a-piece?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Largest files under a directory](https://justinterviewed.com/companies/google/largest-files-under-a-directory?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Most profit from non-overlapping jobs](https://justinterviewed.com/companies/google/most-profit-from-non-overlapping-jobs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |

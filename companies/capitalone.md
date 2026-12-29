@@ -1,14 +1,17 @@
 # Capital One interview questions
 
-33 questions candidates reported at Capital One, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/capitalone?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+36 questions candidates reported at Capital One, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/capitalone?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Best profit after rewriting one window of a trading plan](https://justinterviewed.com/companies/capitalone/best-profit-after-rewriting-one-window-of-a-trading-plan?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
+| [Count arithmetic triplets after each add or remove](https://justinterviewed.com/companies/capitalone/count-arithmetic-triplets-after-each-add-or-remove?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Count codes divisible by 3 with at least two 7s](https://justinterviewed.com/companies/capitalone/count-codes-divisible-by-3-with-at-least-two-7s?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Count commands run when history replays are followed](https://justinterviewed.com/companies/capitalone/count-commands-run-when-history-replays-are-followed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Draw a two-person chat window as text](https://justinterviewed.com/companies/capitalone/draw-a-two-person-chat-window-as-text?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Merge housing data, then build and score a price model](https://justinterviewed.com/companies/capitalone/merge-housing-data-then-build-and-score-a-price-model?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Online assessment | 1 | 2026-12 | Members |
+| [Sort a matrix's left column by diagonal sums](https://justinterviewed.com/companies/capitalone/sort-a-matrix-s-left-column-by-diagonal-sums?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Sort words by the gap between consonant and vowel counts](https://justinterviewed.com/companies/capitalone/sort-words-by-the-gap-between-consonant-and-vowel-counts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Validate transactions on virtual card numbers](https://justinterviewed.com/companies/capitalone/validate-transactions-on-virtual-card-numbers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 6 | 2026-11 | Free |
 | [Behavioral: challenging the status quo and hard goals](https://justinterviewed.com/companies/capitalone/behavioral-challenging-the-status-quo-and-hard-goals?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 5 | 2026-11 | Members |
 | [Design a credit card account system](https://justinterviewed.com/companies/capitalone/design-a-credit-card-account-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 4 | 2026-11 | Members |

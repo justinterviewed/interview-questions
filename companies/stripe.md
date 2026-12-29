@@ -5,6 +5,7 @@
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Design a ledger](https://justinterviewed.com/companies/stripe/design-a-ledger?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 5 | 2026-12 | Members |
+| [Score merchants for fraud from their transactions](https://justinterviewed.com/companies/stripe/score-merchants-for-fraud-from-their-transactions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Online assessment | 3 | 2026-12 | Members |
 | [Accounts, users and roles](https://justinterviewed.com/companies/stripe/accounts-users-and-roles?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-12 | Members |
 | [Bug squash: Python SQL toolkit](https://justinterviewed.com/companies/stripe/bug-squash-python-sql-toolkit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-12 |  |
 | [Month calendar without date libraries](https://justinterviewed.com/companies/stripe/month-calendar-without-date-libraries?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Phone screen | 2 | 2026-12 | Members |
@@ -61,7 +62,6 @@
 | [Multi-step React form with validation](https://justinterviewed.com/companies/stripe/multi-step-react-form-with-validation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-08 |  |
 | [Passport number validation form](https://justinterviewed.com/companies/stripe/passport-number-validation-form?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-08 |  |
 | [SQL ETL case](https://justinterviewed.com/companies/stripe/sql-etl-case?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Onsite coding | 1 | 2026-08 |  |
-| [Score merchants for fraud from their transactions](https://justinterviewed.com/companies/stripe/score-merchants-for-fraud-from-their-transactions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Online assessment | 2 | 2026-07 | Members |
 | [Find users linked through shared devices and cards](https://justinterviewed.com/companies/stripe/find-users-linked-through-shared-devices-and-cards?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-05 |  |
 | [ML design: fraud detection](https://justinterviewed.com/companies/stripe/ml-design-fraud-detection?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-05 |  |
 | [Bitmap font question in an existing codebase](https://justinterviewed.com/companies/stripe/bitmap-font-question-in-an-existing-codebase?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-04 | Members |

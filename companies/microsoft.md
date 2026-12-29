@@ -1,6 +1,6 @@
 # Microsoft interview questions
 
-47 questions candidates reported at Microsoft, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/microsoft?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+49 questions candidates reported at Microsoft, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/microsoft?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -9,6 +9,7 @@
 | [Can a string be split into dictionary words](https://justinterviewed.com/companies/microsoft/can-a-string-be-split-into-dictionary-words?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Count 24-hour times made from four digits](https://justinterviewed.com/companies/microsoft/count-24-hour-times-made-from-four-digits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Design an ad allocation simulator with exclusions](https://justinterviewed.com/companies/microsoft/design-an-ad-allocation-simulator-with-exclusions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
+| [Design an internal AI assistant for employee questions](https://justinterviewed.com/companies/microsoft/design-an-internal-ai-assistant-for-employee-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |
 | [Design hotel booking in 20 minutes](https://justinterviewed.com/companies/microsoft/design-hotel-booking-in-20-minutes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
 | [Design replay of live traffic to test a new build](https://justinterviewed.com/companies/microsoft/design-replay-of-live-traffic-to-test-a-new-build?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
 | [Extend a North America service to Europe](https://justinterviewed.com/companies/microsoft/extend-a-north-america-service-to-europe?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |
@@ -21,6 +22,7 @@
 | [Per-client sliding window rate limiter](https://justinterviewed.com/companies/microsoft/per-client-sliding-window-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [Print each message at most once every 3 seconds](https://justinterviewed.com/companies/microsoft/print-each-message-at-most-once-every-3-seconds?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [The kth missing positive number](https://justinterviewed.com/companies/microsoft/the-kth-missing-positive-number?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
+| [Three in a row on a 3x3 board](https://justinterviewed.com/companies/microsoft/three-in-a-row-on-a-3x3-board?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [Translate a sentence word by word](https://justinterviewed.com/companies/microsoft/translate-a-sentence-word-by-word?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [All subsequences of a string in sorted order](https://justinterviewed.com/companies/microsoft/all-subsequences-of-a-string-in-sorted-order?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Check that brackets are balanced](https://justinterviewed.com/companies/microsoft/check-that-brackets-are-balanced?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
