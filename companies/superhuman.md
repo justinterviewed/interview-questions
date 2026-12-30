@@ -5,6 +5,6 @@
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Rebuild a tree from a dash-marked preorder string](https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-12 | Free |
-| [Console key-value store with nested transactions](https://justinterviewed.com/companies/superhuman/console-key-value-store-with-nested-transactions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
+| [Console key-value store with nested transactions](https://justinterviewed.com/companies/superhuman/console-key-value-store-with-nested-transactions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 
 [All companies](../README.md)
