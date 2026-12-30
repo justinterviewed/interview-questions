@@ -5,6 +5,6 @@
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Design a model gateway that honors product priority across providers](https://justinterviewed.com/companies/harvey/design-a-model-gateway-that-honors-product-priority-across-providers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |
-| [In-memory spreadsheet with addition formulas and constant-time reads](https://justinterviewed.com/companies/harvey/in-memory-spreadsheet-with-addition-formulas-and-constant-time-reads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
+| [In-memory spreadsheet with addition formulas and constant-time reads](https://justinterviewed.com/companies/harvey/in-memory-spreadsheet-with-addition-formulas-and-constant-time-reads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 
 [All companies](../README.md)
