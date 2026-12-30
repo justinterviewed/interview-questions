@@ -1,8 +1,8 @@
 # Real interview questions by company
 
-Questions candidates were asked in interviews at 129 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+Questions candidates were asked in interviews at 131 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,298 questions, 1,979 first-hand reports, 990 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
+**1,302 questions, 1,979 first-hand reports, 994 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-29.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -129,7 +129,7 @@ The 20 questions with the most first-hand reports.
 | [Plaid](companies/plaid.md) | 2 | 2 | 2026-12 | [AI coding: transaction reporting back end](https://justinterviewed.com/companies/plaid/ai-coding-transaction-reporting-back-end?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Ripple](companies/ripple.md) | 2 | 2 | 2026-12 | [Hiring manager screen: architecture and leading across teams](https://justinterviewed.com/companies/ripple/hiring-manager-screen-architecture-and-leading-across-teams?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Rippling](companies/rippling.md) | 7 | 10 | 2026-12 | [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Robinhood](companies/robinhood.md) | 1 | 1 | 2026-12 | [Hiring manager: project deep dive](https://justinterviewed.com/companies/robinhood/hiring-manager-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Robinhood](companies/robinhood.md) | 3 | 1 | 2026-12 | [Hiring manager: project deep dive](https://justinterviewed.com/companies/robinhood/hiring-manager-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Rokt](companies/rokt.md) | 1 | 1 | 2026-12 | [AI debugging: root-cause three incidents](https://justinterviewed.com/companies/rokt/ai-debugging-root-cause-three-incidents?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Rubrik](companies/rubrik.md) | 4 | 4 | 2026-12 | [Threat score of a log with wildcard words](https://justinterviewed.com/companies/rubrik/threat-score-of-a-log-with-wildcard-words?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Sierra](companies/sierra.md) | 1 | 1 | 2026-12 |  |
@@ -198,6 +198,8 @@ The 20 questions with the most first-hand reports.
 | [Latent Health](companies/latenthealth.md) | 1 | 1 | 2026-12 |  |
 | [Turo](companies/turo.md) | 2 | 2 | 2026-11 |  |
 | [American Express](companies/americanexpress.md) | 1 | 1 | 2026-12 |  |
+| [Shopify](companies/shopify.md) | 1 | 0 |  |  |
+| [Multiplier Holdings](companies/multiplierholdings.md) | 1 | 0 |  |  |
 
 ## How the list is made
 
