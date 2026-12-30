@@ -1,14 +1,16 @@
 # Apple interview questions
 
-68 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+69 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
+| [Least-recently-used cache, then fewer writes and concurrency](https://justinterviewed.com/companies/apple/least-recently-used-cache-then-fewer-writes-and-concurrency?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | System design, Phone screen | 3 | 2026-12 | Members |
 | [Build a tenant quota enforcer in a scaffold](https://justinterviewed.com/companies/apple/build-a-tenant-quota-enforcer-in-a-scaffold?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [Build an agent loop in a scaffold](https://justinterviewed.com/companies/apple/build-an-agent-loop-in-a-scaffold?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Complete binary tree: find a node, then count nodes](https://justinterviewed.com/companies/apple/complete-binary-tree-find-a-node-then-count-nodes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Computer vision onsite: plane fit, camera visibility, splatting](https://justinterviewed.com/companies/apple/computer-vision-onsite-plane-fit-camera-visibility-splatting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-12 | Members |
 | [Data collection with add and aggregate functions](https://justinterviewed.com/companies/apple/data-collection-with-add-and-aggregate-functions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
+| [Make a naive job API production-ready](https://justinterviewed.com/companies/apple/make-a-naive-job-api-production-ready?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 |  |
 | [Java and back-end fundamentals quiz](https://justinterviewed.com/companies/apple/java-and-back-end-fundamentals-quiz?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 | Members |
 | [Check a search tree whose values have unknown type](https://justinterviewed.com/companies/apple/check-a-search-tree-whose-values-have-unknown-type?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Count hits in the last five minutes](https://justinterviewed.com/companies/apple/count-hits-in-the-last-five-minutes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 3 | 2026-10 | Free |
@@ -16,7 +18,6 @@
 | [Design file and object storage with device sync](https://justinterviewed.com/companies/apple/design-file-and-object-storage-with-device-sync?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 3 | 2026-10 | Members |
 | [Count islands, or capture regions with union-find](https://justinterviewed.com/companies/apple/count-islands-or-capture-regions-with-union-find?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-10 | Members |
 | [Design a distributed log system that counts keywords](https://justinterviewed.com/companies/apple/design-a-distributed-log-system-that-counts-keywords?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-10 | Members |
-| [Least-recently-used cache, then fewer writes and concurrency](https://justinterviewed.com/companies/apple/least-recently-used-cache-then-fewer-writes-and-concurrency?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | System design, Phone screen | 2 | 2026-10 | Members |
 | [Operating system and concurrency questions](https://justinterviewed.com/companies/apple/operating-system-and-concurrency-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-10 |  |
 | [Build a blocking queue, a barrier and a lock](https://justinterviewed.com/companies/apple/build-a-blocking-queue-a-barrier-and-a-lock?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 |  |
 | [Consistent hashing ring and Kubernetes troubleshooting](https://justinterviewed.com/companies/apple/consistent-hashing-ring-and-kubernetes-troubleshooting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |

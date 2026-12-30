@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [AI-assisted: a robot vacuum on a grid with two buttons](https://justinterviewed.com/companies/shopify/ai-assisted-a-robot-vacuum-on-a-grid-with-two-buttons?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted pair programming | 0 |  | Members |
+| [AI-assisted: a robot vacuum on a grid with two buttons](https://justinterviewed.com/companies/shopify/ai-assisted-a-robot-vacuum-on-a-grid-with-two-buttons?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 
 [All companies](../README.md)

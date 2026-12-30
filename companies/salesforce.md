@@ -1,12 +1,13 @@
 # Salesforce interview questions
 
-20 questions candidates reported at Salesforce, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/salesforce?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+21 questions candidates reported at Salesforce, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/salesforce?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Design a metrics monitoring and alerting system](https://justinterviewed.com/companies/salesforce/design-a-metrics-monitoring-and-alerting-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 | Members |
 | [Fewest meeting rooms](https://justinterviewed.com/companies/salesforce/fewest-meeting-rooms?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round, Phone screen | 2 | 2026-12 | Members |
 | [Assessment: a prompt task, easy coding, SQL and a quiz](https://justinterviewed.com/companies/salesforce/assessment-a-prompt-task-easy-coding-sql-and-a-quiz?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Assessment: count non-overlapping intervals, then fix an API repository with failing tests](https://justinterviewed.com/companies/salesforce/assessment-count-non-overlapping-intervals-then-fix-an-api-repository-with-failing-tests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
 | [Fellowship deep dive: product judgment and trade-offs](https://justinterviewed.com/companies/salesforce/fellowship-deep-dive-product-judgment-and-trade-offs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-12 | Members |
 | [Find a way out of a building](https://justinterviewed.com/companies/salesforce/find-a-way-out-of-a-building?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Queue with a minimum](https://justinterviewed.com/companies/salesforce/queue-with-a-minimum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
