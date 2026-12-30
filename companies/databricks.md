@@ -1,12 +1,14 @@
 # Databricks interview questions
 
-26 questions candidates reported at Databricks, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/databricks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+27 questions candidates reported at Databricks, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/databricks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Design an online bookstore](https://justinterviewed.com/companies/databricks/design-an-online-bookstore?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 7 | 2026-12 | Members |
+| [Design an online bookstore](https://justinterviewed.com/companies/databricks/design-an-online-bookstore?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design, Onsite | 8 | 2026-12 | Members |
+| [Fastest commute on a grid by transport mode](https://justinterviewed.com/companies/databricks/fastest-commute-on-a-grid-by-transport-mode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Coding round | 7 | 2026-12 | Members |
 | [Key-value store that reports its own load](https://justinterviewed.com/companies/databricks/key-value-store-that-reports-its-own-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 7 | 2026-12 | Members |
-| [Fastest commute on a grid by transport mode](https://justinterviewed.com/companies/databricks/fastest-commute-on-a-grid-by-transport-mode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Coding round | 6 | 2026-12 | Members |
+| [Array with deferred element-wise operations](https://justinterviewed.com/companies/databricks/array-with-deferred-element-wise-operations?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 4 | 2026-12 | Members |
+| [Architecture screen: bookstore that asks 50 sellers for a price and orders under a budget](https://justinterviewed.com/companies/databricks/architecture-screen-bookstore-that-asks-50-sellers-for-a-price-and-orders-under-a-budget?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |
 | [Thread-safe durable log writer](https://justinterviewed.com/companies/databricks/thread-safe-durable-log-writer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, System design | 9 | 2026-10 | Free |
 | [Tic-tac-toe on any board size](https://justinterviewed.com/companies/databricks/tic-tac-toe-on-any-board-size?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 5 | 2026-10 | Members |
 | [Design a team chat app](https://justinterviewed.com/companies/databricks/design-a-team-chat-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 4 | 2026-10 | Members |
@@ -25,7 +27,6 @@
 | [Join node groups with uniformly random edges](https://justinterviewed.com/companies/databricks/join-node-groups-with-uniformly-random-edges?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-05 | Members |
 | [Design a distributed file system](https://justinterviewed.com/companies/databricks/design-a-distributed-file-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-05 |  |
 | [Write one string as ranges of another, then delete a character](https://justinterviewed.com/companies/databricks/write-one-string-as-ranges-of-another-then-delete-a-character?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-05 | Members |
-| [Array with deferred element-wise operations](https://justinterviewed.com/companies/databricks/array-with-deferred-element-wise-operations?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 3 | 2026-04 | Members |
 | [Linear regression by gradient descent from scratch](https://justinterviewed.com/companies/databricks/linear-regression-by-gradient-descent-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 2 | 2026-04 | Members |
 | [Design a stock trading service over a broker API](https://justinterviewed.com/companies/databricks/design-a-stock-trading-service-over-a-broker-api?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-04 | Members |
 | [Run jobs made of dependent tasks](https://justinterviewed.com/companies/databricks/run-jobs-made-of-dependent-tasks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-03 | Members |

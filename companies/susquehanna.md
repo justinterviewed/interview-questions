@@ -1,10 +1,11 @@
 # Susquehanna interview questions
 
-4 questions candidates reported at Susquehanna, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/susquehanna?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+5 questions candidates reported at Susquehanna, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/susquehanna?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Object design for a cash register](https://justinterviewed.com/companies/susquehanna/object-design-for-a-cash-register?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
+| [Quant research first round: three players bet into a shared pot on a third card landing between two](https://justinterviewed.com/companies/susquehanna/quant-research-first-round-three-players-bet-into-a-shared-pot-on-a-third-card-landing-between-two?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-12 |  |
 | [Quant research round: HTH before HHT, a dice payout game, two envelopes](https://justinterviewed.com/companies/susquehanna/quant-research-round-hth-before-hht-a-dice-payout-game-two-envelopes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-12 | Members |
 | [Quant research round: is a three-way election order fair, then a five-round market game](https://justinterviewed.com/companies/susquehanna/quant-research-round-is-a-three-way-election-order-fair-then-a-five-round-market-game?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-12 |  |
 | [Trading game against a noisy hidden price](https://justinterviewed.com/companies/susquehanna/trading-game-against-a-noisy-hidden-price?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-12 | Free |

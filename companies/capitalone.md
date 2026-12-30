@@ -4,6 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
+| [Assessment: count the rounds of a two-pile card game](https://justinterviewed.com/companies/capitalone/assessment-count-the-rounds-of-a-two-pile-card-game?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Best profit after rewriting one window of a trading plan](https://justinterviewed.com/companies/capitalone/best-profit-after-rewriting-one-window-of-a-trading-plan?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Count arithmetic triplets after each add or remove](https://justinterviewed.com/companies/capitalone/count-arithmetic-triplets-after-each-add-or-remove?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Count codes divisible by 3 with at least two 7s](https://justinterviewed.com/companies/capitalone/count-codes-divisible-by-3-with-at-least-two-7s?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
@@ -40,6 +41,5 @@
 | [Count unbroken segments as houses are removed](https://justinterviewed.com/companies/capitalone/count-unbroken-segments-as-houses-are-removed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-05 | Members |
 | [Longest run of one repeated character](https://justinterviewed.com/companies/capitalone/longest-run-of-one-repeated-character?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-05 | Members |
 | [Data science case: amusement park profitability](https://justinterviewed.com/companies/capitalone/data-science-case-amusement-park-profitability?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2025-12 |  |
-| [Assessment: count the rounds of a two-pile card game](https://justinterviewed.com/companies/capitalone/assessment-count-the-rounds-of-a-two-pile-card-game?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 0 |  | Members |
 
 [All companies](../README.md)

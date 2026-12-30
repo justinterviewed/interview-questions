@@ -1,11 +1,14 @@
 # Uber interview questions
 
-68 questions candidates reported at Uber, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/uber?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+70 questions candidates reported at Uber, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/uber?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Locate robots from distances to blockers](https://justinterviewed.com/companies/uber/locate-robots-from-distances-to-blockers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 5 | 2026-12 | Free |
+| [Generate a random bingo card](https://justinterviewed.com/companies/uber/generate-a-random-bingo-card?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-12 | Members |
+| [Count distinct travelers for each three-city sequence in a trip log](https://justinterviewed.com/companies/uber/count-distinct-travelers-for-each-three-city-sequence-in-a-trip-log?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [Group duplicate restaurant listings](https://justinterviewed.com/companies/uber/group-duplicate-restaurant-listings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
+| [ML system design: predict how long a ride will take](https://justinterviewed.com/companies/uber/ml-system-design-predict-how-long-a-ride-will-take?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite | 1 | 2026-12 |  |
 | [Design validation and retry for a multi-step LLM pipeline](https://justinterviewed.com/companies/uber/design-validation-and-retry-for-a-multi-step-llm-pipeline?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Multi-floor parking lot classes](https://justinterviewed.com/companies/uber/multi-floor-parking-lot-classes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 5 | 2026-10 | Members |
 | [Meeting rooms and bookings](https://justinterviewed.com/companies/uber/meeting-rooms-and-bookings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Coding round, Onsite coding | 3 | 2026-10 | Members |
@@ -35,7 +38,6 @@
 | [Design an app user-behavior data platform](https://justinterviewed.com/companies/uber/design-an-app-user-behavior-data-platform?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-06 | Members |
 | [First column containing a one in a sorted-row matrix](https://justinterviewed.com/companies/uber/first-column-containing-a-one-in-a-sorted-row-matrix?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-06 | Members |
 | [Follow graph where each snapshot returns a version id](https://justinterviewed.com/companies/uber/follow-graph-where-each-snapshot-returns-a-version-id?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-06 | Members |
-| [Generate a random bingo card](https://justinterviewed.com/companies/uber/generate-a-random-bingo-card?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-06 | Members |
 | [Maximum of each sliding window](https://justinterviewed.com/companies/uber/maximum-of-each-sliding-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-06 | Members |
 | [Median of two sorted arrays](https://justinterviewed.com/companies/uber/median-of-two-sorted-arrays?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-06 | Members |
 | [Quadtree for points with range queries](https://justinterviewed.com/companies/uber/quadtree-for-points-with-range-queries?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-06 | Members |
