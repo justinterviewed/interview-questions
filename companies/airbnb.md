@@ -1,6 +1,6 @@
 # Airbnb interview questions
 
-18 questions candidates reported at Airbnb, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/airbnb?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+20 questions candidates reported at Airbnb, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/airbnb?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -13,6 +13,8 @@
 | [Assessment: a banking system in four levels](https://justinterviewed.com/companies/airbnb/assessment-a-banking-system-in-four-levels?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 3 | 2026-11 | Members |
 | [Data science case: test locker storage by host](https://justinterviewed.com/companies/airbnb/data-science-case-test-locker-storage-by-host?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-11 | Members |
 | [Data science coding: estimate a treatment effect](https://justinterviewed.com/companies/airbnb/data-science-coding-estimate-a-treatment-effect?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Coding round | 1 | 2026-11 | Free |
+| [Merge several preference lists into one order](https://justinterviewed.com/companies/airbnb/merge-several-preference-lists-into-one-order?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
+| [Run-length encoding and decoding](https://justinterviewed.com/companies/airbnb/run-length-encoding-and-decoding?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [AI-assisted: implement a retry wrapper](https://justinterviewed.com/companies/airbnb/ai-assisted-implement-a-retry-wrapper?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-08 |  |
 | [Allocate an order from the oldest stock first](https://justinterviewed.com/companies/airbnb/allocate-an-order-from-the-oldest-stock-first?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-08 | Members |
 | [Design a job scheduler, then for payments](https://justinterviewed.com/companies/airbnb/design-a-job-scheduler-then-for-payments?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-08 | Members |
