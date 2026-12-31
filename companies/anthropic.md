@@ -1,6 +1,6 @@
 # Anthropic interview questions
 
-55 questions candidates reported at Anthropic, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/anthropic?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+56 questions candidates reported at Anthropic, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/anthropic?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -14,6 +14,7 @@
 | [Hiring manager round](https://justinterviewed.com/companies/anthropic/hiring-manager-round?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral, Onsite | 3 | 2026-12 | Members |
 | [Design a prompt playground](https://justinterviewed.com/companies/anthropic/design-a-prompt-playground?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 7 | 2026-11 | Members |
 | [API onboarding friction take-home](https://justinterviewed.com/companies/anthropic/api-onboarding-friction-take-home?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Product | Take-home | 1 | 2026-11 | Members |
+| [Contract role assessment: judge four small diffs, review one very large diff, then an AI interviewer](https://justinterviewed.com/companies/anthropic/contract-role-assessment-judge-four-small-diffs-review-one-very-large-diff-then-an-ai-interviewer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
 | [Design a distributed task scheduler](https://justinterviewed.com/companies/anthropic/design-a-distributed-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Reliable streaming message ingestion](https://justinterviewed.com/companies/anthropic/reliable-streaming-message-ingestion?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
 | [Tokenize and rebuild text with no word breaks](https://justinterviewed.com/companies/anthropic/tokenize-and-rebuild-text-with-no-word-breaks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |

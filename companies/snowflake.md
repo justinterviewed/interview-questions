@@ -1,6 +1,6 @@
 # Snowflake interview questions
 
-50 questions candidates reported at Snowflake, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/snowflake?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+51 questions candidates reported at Snowflake, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/snowflake?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -8,6 +8,7 @@
 | [Nearest person and cake in a row](https://justinterviewed.com/companies/snowflake/nearest-person-and-cake-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 4 | 2026-11 | Members |
 | [Did the last move connect four?](https://justinterviewed.com/companies/snowflake/did-the-last-move-connect-four?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 3 | 2026-11 | Members |
 | [Design a client logging library](https://justinterviewed.com/companies/snowflake/design-a-client-logging-library?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-11 | Members |
+| [Stack with constant-time minimum, then duplicates and thread safety](https://justinterviewed.com/companies/snowflake/stack-with-constant-time-minimum-then-duplicates-and-thread-safety?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Tree height after deleting nodes](https://justinterviewed.com/companies/snowflake/tree-height-after-deleting-nodes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 6 | 2026-10 | Free |
 | [Calculator driven by text commands](https://justinterviewed.com/companies/snowflake/calculator-driven-by-text-commands?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 5 | 2026-10 | Members |
 | [Rate limiter with client tiers](https://justinterviewed.com/companies/snowflake/rate-limiter-with-client-tiers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, AI-assisted coding | 3 | 2026-10 | Members |

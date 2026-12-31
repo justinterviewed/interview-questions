@@ -1,6 +1,6 @@
 # Amazon interview questions
 
-58 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+60 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -36,6 +36,8 @@
 | [Valid task order with cycle detection, then what to rerun](https://justinterviewed.com/companies/amazon/valid-task-order-with-cycle-detection-then-what-to-rerun?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Object design for a package locker system](https://justinterviewed.com/companies/amazon/object-design-for-a-package-locker-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-11 | Members |
 | [Object design for a pizza price calculator](https://justinterviewed.com/companies/amazon/object-design-for-a-pizza-price-calculator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-11 | Members |
+| [Assessment: fix recurring payments in a Django wallet project](https://justinterviewed.com/companies/amazon/assessment-fix-recurring-payments-in-a-django-wallet-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
+| [Assessment: merge two commit strings with the fewest priority conflicts](https://justinterviewed.com/companies/amazon/assessment-merge-two-commit-strings-with-the-fewest-priority-conflicts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
 | [Circular primes below one million](https://justinterviewed.com/companies/amazon/circular-primes-below-one-million?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Design a refund processing workflow](https://justinterviewed.com/companies/amazon/design-a-refund-processing-workflow?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design a video service with several quality levels](https://justinterviewed.com/companies/amazon/design-a-video-service-with-several-quality-levels?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |

@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Quant research assessment: 17 probability and expectation questions](https://justinterviewed.com/companies/optiver/quant-research-assessment-17-probability-and-expectation-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Online assessment | 1 | 2026-12 | Members |
+| [Quant research assessment: 17 probability and expectation questions](https://justinterviewed.com/companies/optiver/quant-research-assessment-17-probability-and-expectation-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Online assessment | 2 | 2026-12 | Members |
 
 [All companies](../README.md)

@@ -1,6 +1,6 @@
 # Apple interview questions
 
-78 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+81 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -15,6 +15,8 @@
 | [Find the race condition in a service, then debug a slow node](https://justinterviewed.com/companies/apple/find-the-race-condition-in-a-service-then-debug-a-slow-node?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [In-memory directory and metadata index](https://justinterviewed.com/companies/apple/in-memory-directory-and-metadata-index?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [Insert, delete and random pick, with duplicates](https://justinterviewed.com/companies/apple/insert-delete-and-random-pick-with-duplicates?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
+| [Java back-end round: a Kafka backlog after a consumer crash, then a rate limiter](https://justinterviewed.com/companies/apple/java-back-end-round-a-kafka-backlog-after-a-consumer-crash-then-a-rate-limiter?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-12 |  |
+| [Java back-end round: work through an existing project's test cases](https://justinterviewed.com/companies/apple/java-back-end-round-work-through-an-existing-project-s-test-cases?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 |  |
 | [Least-frequently-used cache for many threads](https://justinterviewed.com/companies/apple/least-frequently-used-cache-for-many-threads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Make a naive job API production-ready](https://justinterviewed.com/companies/apple/make-a-naive-job-api-production-ready?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 |  |
 | [Merge sorted inputs through a custom iterator](https://justinterviewed.com/companies/apple/merge-sorted-inputs-through-a-custom-iterator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
@@ -22,6 +24,7 @@
 | [Task scheduling with a cooldown, then priorities](https://justinterviewed.com/companies/apple/task-scheduling-with-a-cooldown-then-priorities?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [Java and back-end fundamentals quiz](https://justinterviewed.com/companies/apple/java-and-back-end-fundamentals-quiz?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 | Members |
 | [Check a search tree whose values have unknown type](https://justinterviewed.com/companies/apple/check-a-search-tree-whose-values-have-unknown-type?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
+| [Phone screen: a multithreaded C++ class that runs a callback](https://justinterviewed.com/companies/apple/phone-screen-a-multithreaded-c-class-that-runs-a-callback?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Count hits in the last five minutes](https://justinterviewed.com/companies/apple/count-hits-in-the-last-five-minutes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 3 | 2026-10 | Free |
 | [Count nodes in a chain using only neighbor messages](https://justinterviewed.com/companies/apple/count-nodes-in-a-chain-using-only-neighbor-messages?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 3 | 2026-10 | Members |
 | [Design file and object storage with device sync](https://justinterviewed.com/companies/apple/design-file-and-object-storage-with-device-sync?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 3 | 2026-10 | Members |
