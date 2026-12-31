@@ -1,6 +1,6 @@
 # Amazon interview questions
 
-57 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+58 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -26,6 +26,7 @@
 | [Insert a value into a maximum binary tree](https://justinterviewed.com/companies/amazon/insert-a-value-into-a-maximum-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Most activities running at the same time](https://justinterviewed.com/companies/amazon/most-activities-running-at-the-same-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Nodes visible from the right side of a binary tree](https://justinterviewed.com/companies/amazon/nodes-visible-from-the-right-side-of-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
+| [Object design for a cloud billing service](https://justinterviewed.com/companies/amazon/object-design-for-a-cloud-billing-service?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [Object design for a parking lot](https://justinterviewed.com/companies/amazon/object-design-for-a-parking-lot?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [Robotics design: push items aside to stow in a cluttered bin](https://justinterviewed.com/companies/amazon/robotics-design-push-items-aside-to-stow-in-a-cluttered-bin?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
 | [Search ads by keyword prefix](https://justinterviewed.com/companies/amazon/search-ads-by-keyword-prefix?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |

@@ -1,6 +1,6 @@
 # Apple interview questions
 
-69 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+78 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -10,7 +10,16 @@
 | [Complete binary tree: find a node, then count nodes](https://justinterviewed.com/companies/apple/complete-binary-tree-find-a-node-then-count-nodes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Computer vision onsite: plane fit, camera visibility, splatting](https://justinterviewed.com/companies/apple/computer-vision-onsite-plane-fit-camera-visibility-splatting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-12 | Members |
 | [Data collection with add and aggregate functions](https://justinterviewed.com/companies/apple/data-collection-with-add-and-aggregate-functions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
+| [Design asynchronous order accounting and settlement](https://justinterviewed.com/companies/apple/design-asynchronous-order-accounting-and-settlement?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |
+| [Design the metadata service of a multi-region object store](https://justinterviewed.com/companies/apple/design-the-metadata-service-of-a-multi-region-object-store?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |
+| [Find the race condition in a service, then debug a slow node](https://justinterviewed.com/companies/apple/find-the-race-condition-in-a-service-then-debug-a-slow-node?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
+| [In-memory directory and metadata index](https://justinterviewed.com/companies/apple/in-memory-directory-and-metadata-index?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
+| [Insert, delete and random pick, with duplicates](https://justinterviewed.com/companies/apple/insert-delete-and-random-pick-with-duplicates?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
+| [Least-frequently-used cache for many threads](https://justinterviewed.com/companies/apple/least-frequently-used-cache-for-many-threads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Make a naive job API production-ready](https://justinterviewed.com/companies/apple/make-a-naive-job-api-production-ready?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 |  |
+| [Merge sorted inputs through a custom iterator](https://justinterviewed.com/companies/apple/merge-sorted-inputs-through-a-custom-iterator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
+| [Project deep dive on a high-traffic back end](https://justinterviewed.com/companies/apple/project-deep-dive-on-a-high-traffic-back-end?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Project deep dive | 1 | 2026-12 |  |
+| [Task scheduling with a cooldown, then priorities](https://justinterviewed.com/companies/apple/task-scheduling-with-a-cooldown-then-priorities?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [Java and back-end fundamentals quiz](https://justinterviewed.com/companies/apple/java-and-back-end-fundamentals-quiz?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 | Members |
 | [Check a search tree whose values have unknown type](https://justinterviewed.com/companies/apple/check-a-search-tree-whose-values-have-unknown-type?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Count hits in the last five minutes](https://justinterviewed.com/companies/apple/count-hits-in-the-last-five-minutes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 3 | 2026-10 | Free |
