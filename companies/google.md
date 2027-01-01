@@ -1,6 +1,6 @@
 # Google interview questions
 
-56 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+57 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -60,5 +60,6 @@
 | [Detect and remove words in a character stream](https://justinterviewed.com/companies/google/detect-and-remove-words-in-a-character-stream?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 | Members |
 | [Reflect and rotate a matrix, then sparse and 3D](https://justinterviewed.com/companies/google/reflect-and-rotate-a-matrix-then-sparse-and-3d?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 | Members |
 | [Empty cell closest to all buildings](https://justinterviewed.com/companies/google/empty-cell-closest-to-all-buildings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 0 |  |  |
+| [Shortest path around servers that fail within a radius](https://justinterviewed.com/companies/google/shortest-path-around-servers-that-fail-within-a-radius?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 0 |  |  |
 
 [All companies](../README.md)

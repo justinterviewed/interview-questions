@@ -1,14 +1,15 @@
 # Amazon interview questions
 
-67 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+68 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
+| [Leadership principle questions](https://justinterviewed.com/companies/amazon/leadership-principle-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral, Onsite | 4 | 2026-12 | Members |
 | [AI-assisted assessment: change search and filters on a movie site](https://justinterviewed.com/companies/amazon/ai-assisted-assessment-change-search-and-filters-on-a-movie-site?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 3 | 2026-12 |  |
-| [Leadership principle questions](https://justinterviewed.com/companies/amazon/leadership-principle-questions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral, Onsite | 3 | 2026-12 | Members |
 | [Least recently used cache](https://justinterviewed.com/companies/amazon/least-recently-used-cache?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 3 | 2026-12 | Members |
 | [AI-assisted assessment: fix back-end bugs in a review site](https://justinterviewed.com/companies/amazon/ai-assisted-assessment-fix-back-end-bugs-in-a-review-site?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 2 | 2026-12 | Members |
 | [Design a URL shortener](https://justinterviewed.com/companies/amazon/design-a-url-shortener?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 | Members |
+| [Object design for a parking lot](https://justinterviewed.com/companies/amazon/object-design-for-a-parking-lot?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round, Onsite coding | 2 | 2026-12 | Members |
 | [Place a delivery center to minimize inconvenience](https://justinterviewed.com/companies/amazon/place-a-delivery-center-to-minimize-inconvenience?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 2 | 2026-12 | Members |
 | [Search files by name and size](https://justinterviewed.com/companies/amazon/search-files-by-name-and-size?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-12 | Members |
 | [Throttle each user's requests in a time window](https://justinterviewed.com/companies/amazon/throttle-each-user-s-requests-in-a-time-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-12 | Members |
@@ -27,7 +28,6 @@
 | [Most activities running at the same time](https://justinterviewed.com/companies/amazon/most-activities-running-at-the-same-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Nodes visible from the right side of a binary tree](https://justinterviewed.com/companies/amazon/nodes-visible-from-the-right-side-of-a-binary-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Object design for a cloud billing service](https://justinterviewed.com/companies/amazon/object-design-for-a-cloud-billing-service?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
-| [Object design for a parking lot](https://justinterviewed.com/companies/amazon/object-design-for-a-parking-lot?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-12 | Members |
 | [Robotics design: push items aside to stow in a cluttered bin](https://justinterviewed.com/companies/amazon/robotics-design-push-items-aside-to-stow-in-a-cluttered-bin?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
 | [Search ads by keyword prefix](https://justinterviewed.com/companies/amazon/search-ads-by-keyword-prefix?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Shortest total time for tasks with durations and dependencies](https://justinterviewed.com/companies/amazon/shortest-total-time-for-tasks-with-durations-and-dependencies?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
@@ -59,6 +59,8 @@
 | [Message buffer with priority eviction and size-limited drain](https://justinterviewed.com/companies/amazon/message-buffer-with-priority-eviction-and-size-limited-drain?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Route packets to servers that join and leave](https://justinterviewed.com/companies/amazon/route-packets-to-servers-that-join-and-leave?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Free |
 | [Second largest value in an array with duplicates](https://justinterviewed.com/companies/amazon/second-largest-value-in-an-array-with-duplicates?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
+| [Ticket reservation with hold, buy and available](https://justinterviewed.com/companies/amazon/ticket-reservation-with-hold-buy-and-available?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
+| [Word search in a grid, then many words at once](https://justinterviewed.com/companies/amazon/word-search-in-a-grid-then-many-words-at-once?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
 | [A course order variant](https://justinterviewed.com/companies/amazon/a-course-order-variant?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
 | [Decide whether two people in a family tree are related](https://justinterviewed.com/companies/amazon/decide-whether-two-people-in-a-family-tree-are-related?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
 | [Design a shopping cart that keeps inventory consistent](https://justinterviewed.com/companies/amazon/design-a-shopping-cart-that-keeps-inventory-consistent?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 | Members |
@@ -70,6 +72,5 @@
 | [Iterator with next and hasNext](https://justinterviewed.com/companies/amazon/iterator-with-next-and-hasnext?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Top k frequent values](https://justinterviewed.com/companies/amazon/top-k-frequent-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Build a binary tree from parent-child descriptions](https://justinterviewed.com/companies/amazon/build-a-binary-tree-from-parent-child-descriptions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
-| [Ticket reservation with hold, buy and available](https://justinterviewed.com/companies/amazon/ticket-reservation-with-hold-buy-and-available?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 0 |  |  |
 
 [All companies](../README.md)
