@@ -1337,6 +1337,8 @@ Bilt,Fix a project that turns a transactions CSV into points,Coding,Phone screen
 Bilt,Design daily processing of 100 million bank transactions into points,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/bilt/design-daily-processing-of-100-million-bank-transactions-into-points
 Temu,First larger number to the right of each element,Coding,,1,2026-12,members,https://justinterviewed.com/companies/temu/first-larger-number-to-the-right-of-each-element
 Temu,"Project deep dive: transactions, idempotency and retries",Behavioral,,1,2026-12,none,https://justinterviewed.com/companies/temu/project-deep-dive-transactions-idempotency-and-retries
+Temu,HR round: your view of the company and why you want to move,Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/temu/hr-round-your-view-of-the-company-and-why-you-want-to-move
+Temu,Longest run of one letter after a few replacements,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/temu/longest-run-of-one-letter-after-a-few-replacements
 Subimage,Design an HTTP API in front of a batched GPU text generator,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/subimage/design-an-http-api-in-front-of-a-batched-gpu-text-generator
 Affirm,Trusted users and a trust score from logs,Coding,Phone screen,2,2026-12,none,https://justinterviewed.com/companies/affirm/trusted-users-and-a-trust-score-from-logs
 Affirm,"Recruiter screen for a senior role: motivation, AI experience, cross-team work",Behavioral,Recruiter screen,1,2026-12,members,https://justinterviewed.com/companies/affirm/recruiter-screen-for-a-senior-role-motivation-ai-experience-cross-team-work
@@ -1543,3 +1545,4 @@ Cresta,"Highest chat load across agents, and when",Coding,Phone screen,1,2026-11
 Nextdoor,Design a home feed sorted by recency,System design,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/nextdoor/design-a-home-feed-sorted-by-recency
 Nextdoor,Merge date ranges given as text,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/nextdoor/merge-date-ranges-given-as-text
 EY,"AI engineer interviews: agents, a case study and cloud",ML,,1,2026-11,none,https://justinterviewed.com/companies/ey/ai-engineer-interviews-agents-a-case-study-and-cloud
+Scale AI,Task scheduler with deadlines and subtasks,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/scaleai/task-scheduler-with-deadlines-and-subtasks

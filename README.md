@@ -1,8 +1,8 @@
 # Real interview questions by company
 
-Questions candidates were asked in interviews at 174 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+Questions candidates were asked in interviews at 175 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,544 questions, 2,276 first-hand reports, 1,104 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2027-01-01.**
+**1,547 questions, 2,279 first-hand reports, 1,104 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2027-01-01.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -151,7 +151,7 @@ The 20 questions with the most first-hand reports.
 | [JPMorganChase](companies/jpmorgan.md) | 5 | 5 | 2026-12 | [Behavioral: challenges, a team argument, leadership](https://justinterviewed.com/companies/jpmorgan/behavioral-challenges-a-team-argument-leadership?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Charta Health](companies/chartahealth.md) | 4 | 4 | 2026-12 |  |
 | [Bilt](companies/bilt.md) | 2 | 3 | 2026-12 |  |
-| [Temu](companies/temu.md) | 2 | 2 | 2026-12 |  |
+| [Temu](companies/temu.md) | 4 | 4 | 2026-12 |  |
 | [Subimage](companies/subimage.md) | 1 | 1 | 2026-11 |  |
 | [Affirm](companies/affirm.md) | 5 | 6 | 2026-12 |  |
 | [StackAdapt](companies/stackadapt.md) | 10 | 10 | 2026-12 |  |
@@ -243,6 +243,7 @@ The 20 questions with the most first-hand reports.
 | [Cresta](companies/cresta.md) | 1 | 1 | 2026-11 |  |
 | [Nextdoor](companies/nextdoor.md) | 2 | 2 | 2026-11 |  |
 | [EY](companies/ey.md) | 1 | 1 | 2026-11 |  |
+| [Scale AI](companies/scaleai.md) | 1 | 1 | 2026-12 |  |
 
 ## How the list is made
 

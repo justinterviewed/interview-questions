@@ -1,10 +1,12 @@
 # Temu interview questions
 
-2 questions candidates reported at Temu, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/temu?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+4 questions candidates reported at Temu, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/temu?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [First larger number to the right of each element](https://justinterviewed.com/companies/temu/first-larger-number-to-the-right-of-each-element?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Project deep dive: transactions, idempotency and retries](https://justinterviewed.com/companies/temu/project-deep-dive-transactions-idempotency-and-retries?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-12 |  |
+| [HR round: your view of the company and why you want to move](https://justinterviewed.com/companies/temu/hr-round-your-view-of-the-company-and-why-you-want-to-move?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 |  |
+| [Longest run of one letter after a few replacements](https://justinterviewed.com/companies/temu/longest-run-of-one-letter-after-a-few-replacements?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 
 [All companies](../README.md)
