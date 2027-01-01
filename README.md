@@ -2,7 +2,7 @@
 
 Questions candidates were asked in interviews at 184 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,596 questions, 2,344 first-hand reports, 1,156 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2027-01-01.**
+**1,598 questions, 2,344 first-hand reports, 1,158 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2027-01-01.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -166,7 +166,7 @@ The 20 questions with the most first-hand reports.
 | [NexHealth](companies/nexhealth.md) | 1 | 1 | 2026-12 |  |
 | [Nvidia](companies/nvidia.md) | 6 | 6 | 2026-12 |  |
 | [Intuit](companies/intuit.md) | 4 | 4 | 2026-12 |  |
-| [Atlassian](companies/atlassian.md) | 7 | 7 | 2026-12 |  |
+| [Atlassian](companies/atlassian.md) | 8 | 7 | 2026-12 |  |
 | [Oscar Health](companies/oscarhealth.md) | 1 | 1 | 2026-12 |  |
 | [Zoox](companies/zoox.md) | 2 | 2 | 2026-12 |  |
 | [Nutanix](companies/nutanix.md) | 2 | 2 | 2026-12 |  |
@@ -228,7 +228,7 @@ The 20 questions with the most first-hand reports.
 | [Canonical](companies/canonical.md) | 2 | 2 | 2026-11 |  |
 | [TypeSafe AI](companies/typesafeai.md) | 1 | 1 | 2026-11 |  |
 | [Hims & Hers](companies/himshers.md) | 1 | 1 | 2025-12 |  |
-| [Ramp](companies/ramp.md) | 3 | 3 | 2026-11 |  |
+| [Ramp](companies/ramp.md) | 4 | 3 | 2026-11 |  |
 | [Workday](companies/workday.md) | 3 | 3 | 2026-11 |  |
 | [Cerebras](companies/cerebras.md) | 1 | 1 | 2026-11 |  |
 | [Inception Labs](companies/inceptionlabs.md) | 2 | 2 | 2026-11 |  |
