@@ -1,6 +1,6 @@
 # Google interview questions
 
-44 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+45 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -29,6 +29,7 @@
 | [Evaluate a string of nested function calls](https://justinterviewed.com/companies/google/evaluate-a-string-of-nested-function-calls?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Find a root that makes a graph a valid binary tree, then with colored layers](https://justinterviewed.com/companies/google/find-a-root-that-makes-a-graph-a-valid-binary-tree-then-with-colored-layers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Longest subarray whose max and min stay within a limit](https://justinterviewed.com/companies/google/longest-subarray-whose-max-and-min-stay-within-a-limit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
+| [Manager onsite: a read-only system over billions of ids](https://justinterviewed.com/companies/google/manager-onsite-a-read-only-system-over-billions-of-ids?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [ML design: score images as positive, negative or neutral](https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 | Members |
 | [Security questions: cloud migration and an attacker's view](https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-11 | Members |
 | [Words a swipe across a keyboard could mean](https://justinterviewed.com/companies/google/words-a-swipe-across-a-keyboard-could-mean?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |

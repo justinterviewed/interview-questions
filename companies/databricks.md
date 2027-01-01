@@ -1,6 +1,6 @@
 # Databricks interview questions
 
-27 questions candidates reported at Databricks, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/databricks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+29 questions candidates reported at Databricks, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/databricks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -8,7 +8,9 @@
 | [Fastest commute on a grid by transport mode](https://justinterviewed.com/companies/databricks/fastest-commute-on-a-grid-by-transport-mode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Coding round | 7 | 2026-12 | Members |
 | [Key-value store that reports its own load](https://justinterviewed.com/companies/databricks/key-value-store-that-reports-its-own-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 7 | 2026-12 | Members |
 | [Array with deferred element-wise operations](https://justinterviewed.com/companies/databricks/array-with-deferred-element-wise-operations?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 4 | 2026-12 | Members |
+| [AI development: add a feature to a very large Java repository](https://justinterviewed.com/companies/databricks/ai-development-add-a-feature-to-a-very-large-java-repository?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-12 |  |
 | [Architecture screen: bookstore that asks 50 sellers for a price and orders under a budget](https://justinterviewed.com/companies/databricks/architecture-screen-bookstore-that-asks-50-sellers-for-a-price-and-orders-under-a-budget?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 | Members |
+| [AI-assisted: a hit counter](https://justinterviewed.com/companies/databricks/ai-assisted-a-hit-counter?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 |  |
 | [Thread-safe durable log writer](https://justinterviewed.com/companies/databricks/thread-safe-durable-log-writer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, System design | 9 | 2026-10 | Free |
 | [Tic-tac-toe on any board size](https://justinterviewed.com/companies/databricks/tic-tac-toe-on-any-board-size?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 5 | 2026-10 | Members |
 | [Design a team chat app](https://justinterviewed.com/companies/databricks/design-a-team-chat-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 4 | 2026-10 | Members |

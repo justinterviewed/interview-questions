@@ -1,6 +1,6 @@
 # IBM interview questions
 
-5 questions candidates reported at IBM, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/ibm?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+7 questions candidates reported at IBM, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/ibm?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -9,5 +9,7 @@
 | [Fix three faults in an event service](https://justinterviewed.com/companies/ibm/fix-three-faults-in-an-event-service?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Key-value store with a one-hour expiry window and an average](https://justinterviewed.com/companies/ibm/key-value-store-with-a-one-hour-expiry-window-and-an-average?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Text editor commands with a cursor](https://justinterviewed.com/companies/ibm/text-editor-commands-with-a-cursor?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Free |
+| [Assessment: count the peaks and valleys of an array](https://justinterviewed.com/companies/ibm/assessment-count-the-peaks-and-valleys-of-an-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-10 |  |
+| [Assessment: when does the last ball leave the table?](https://justinterviewed.com/companies/ibm/assessment-when-does-the-last-ball-leave-the-table?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-10 |  |
 
 [All companies](../README.md)
