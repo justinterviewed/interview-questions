@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Weighted random pick in constant time](https://justinterviewed.com/companies/etched/weighted-random-pick-in-constant-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
+| [Weighted random pick in constant time](https://justinterviewed.com/companies/etched/weighted-random-pick-in-constant-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 
 [All companies](../README.md)

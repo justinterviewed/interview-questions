@@ -10,6 +10,6 @@
 | [Quant research round: HTH before HHT, a dice payout game, two envelopes](https://justinterviewed.com/companies/susquehanna/quant-research-round-hth-before-hht-a-dice-payout-game-two-envelopes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-12 | Members |
 | [Quant research round: is a three-way election order fair, then a five-round market game](https://justinterviewed.com/companies/susquehanna/quant-research-round-is-a-three-way-election-order-fair-then-a-five-round-market-game?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-12 |  |
 | [Trading game against a noisy hidden price](https://justinterviewed.com/companies/susquehanna/trading-game-against-a-noisy-hidden-price?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-12 | Free |
-| [Assessment: 17 probability, counting and logic questions in an hour](https://justinterviewed.com/companies/susquehanna/assessment-17-probability-counting-and-logic-questions-in-an-hour?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Online assessment | 1 | 2026-11 |  |
+| [Assessment: 17 probability, counting and logic questions in an hour](https://justinterviewed.com/companies/susquehanna/assessment-17-probability-counting-and-logic-questions-in-an-hour?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Online assessment | 1 | 2026-11 | Members |
 
 [All companies](../README.md)

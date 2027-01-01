@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Design the daily delivery of chargebacks to a card network](https://justinterviewed.com/companies/nubank/design-the-daily-delivery-of-chargebacks-to-a-card-network?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 |  |
+| [Design the daily delivery of chargebacks to a card network](https://justinterviewed.com/companies/nubank/design-the-daily-delivery-of-chargebacks-to-a-card-network?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-12 | Members |
 | [AI coding in an existing codebase](https://justinterviewed.com/companies/nubank/ai-coding-in-an-existing-codebase?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 |  |
 | [Assessment: recipe store with ratings, top k by average and best recipe for ingredients](https://justinterviewed.com/companies/nubank/assessment-recipe-store-with-ratings-top-k-by-average-and-best-recipe-for-ingredients?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
 | [Engineering manager behavioral and a culture call](https://justinterviewed.com/companies/nubank/engineering-manager-behavioral-and-a-culture-call?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-12 |  |
