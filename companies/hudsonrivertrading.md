@@ -9,6 +9,6 @@
 | [Assessment: merge two rooted trees by key](https://justinterviewed.com/companies/hudsonrivertrading/assessment-merge-two-rooted-trees-by-key?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Look up orders and batches in event files](https://justinterviewed.com/companies/hudsonrivertrading/look-up-orders-and-batches-in-event-files?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Resource limits talk, then format a number with commas](https://justinterviewed.com/companies/hudsonrivertrading/resource-limits-talk-then-format-a-number-with-commas?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
-| [Two regressions, a painted cube, and dice against coins](https://justinterviewed.com/companies/hudsonrivertrading/two-regressions-a-painted-cube-and-dice-against-coins?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Technical interview | 1 | 2026-11 |  |
+| [Two regressions, a painted cube, and dice against coins](https://justinterviewed.com/companies/hudsonrivertrading/two-regressions-a-painted-cube-and-dice-against-coins?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Technical interview | 1 | 2026-11 | Members |
 
 [All companies](../README.md)

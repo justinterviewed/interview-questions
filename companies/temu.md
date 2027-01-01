@@ -6,7 +6,7 @@
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [First larger number to the right of each element](https://justinterviewed.com/companies/temu/first-larger-number-to-the-right-of-each-element?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Project deep dive: transactions, idempotency and retries](https://justinterviewed.com/companies/temu/project-deep-dive-transactions-idempotency-and-retries?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-12 |  |
-| [Can any five cards form a straight flush?](https://justinterviewed.com/companies/temu/can-any-five-cards-form-a-straight-flush?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
+| [Can any five cards form a straight flush?](https://justinterviewed.com/companies/temu/can-any-five-cards-form-a-straight-flush?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [HR round: your view of the company and why you want to move](https://justinterviewed.com/companies/temu/hr-round-your-view-of-the-company-and-why-you-want-to-move?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 |  |
 | [Longest run of one letter after a few replacements](https://justinterviewed.com/companies/temu/longest-run-of-one-letter-after-a-few-replacements?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 

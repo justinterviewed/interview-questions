@@ -870,7 +870,7 @@ Google,"Technical design conversation: failures, metrics, tradeoffs",System desi
 Google,Total document lengths through an async lookup API,Coding,,1,2026-12,members,https://justinterviewed.com/companies/google/total-document-lengths-through-an-async-lookup-api
 Google,Which tiles complete a winning hand,Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/google/which-tiles-complete-a-winning-hand
 Google,Apply range updates with a difference array,Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/google/apply-range-updates-with-a-difference-array
-Google,Assign people to apartments by roommate preference,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/google/assign-people-to-apartments-by-roommate-preference
+Google,Assign people to apartments by roommate preference,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/google/assign-people-to-apartments-by-roommate-preference
 Google,Best days to buy and sell a stock,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/google/best-days-to-buy-and-sell-a-stock
 Google,"Can you fly there in time, then the least waiting",Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/google/can-you-fly-there-in-time-then-the-least-waiting
 Google,Count adjacent substrings with the same letter set,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/google/count-adjacent-substrings-with-the-same-letter-set
@@ -883,7 +883,7 @@ Google,Longest subarray whose max and min stay within a limit,Coding,Onsite codi
 Google,Manager onsite: a read-only system over billions of ids,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/google/manager-onsite-a-read-only-system-over-billions-of-ids
 Google,"Merge two sequences without repeats, keeping both orders",Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/google/merge-two-sequences-without-repeats-keeping-both-orders
 Google,"ML design: score images as positive, negative or neutral",ML,,1,2026-11,members,https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral
-Google,Price in effect at each query time,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/google/price-in-effect-at-each-query-time
+Google,Price in effect at each query time,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/google/price-in-effect-at-each-query-time
 Google,Security questions: cloud migration and an attacker's view,System design,,1,2026-11,members,https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view
 Google,Words a swipe across a keyboard could mean,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/google/words-a-swipe-across-a-keyboard-could-mean
 Google,Convert currencies with rates that expire,Coding,Onsite coding,1,2026-10,none,https://justinterviewed.com/companies/google/convert-currencies-with-rates-that-expire
@@ -1059,7 +1059,7 @@ Airbnb,Data science coding: estimate a treatment effect,Data science,Coding roun
 Airbnb,Merge several preference lists into one order,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/airbnb/merge-several-preference-lists-into-one-order
 Airbnb,Run-length encoding and decoding,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/airbnb/run-length-encoding-and-decoding
 Airbnb,Print text inside a box,Coding,Phone screen,2,2026-10,members,https://justinterviewed.com/companies/airbnb/print-text-inside-a-box
-Airbnb,Read across a list of sound tracks,Coding,Phone screen,1,2026-10,none,https://justinterviewed.com/companies/airbnb/read-across-a-list-of-sound-tracks
+Airbnb,Read across a list of sound tracks,Coding,Phone screen,1,2026-10,members,https://justinterviewed.com/companies/airbnb/read-across-a-list-of-sound-tracks
 Airbnb,AI-assisted: implement a retry wrapper,Coding,AI-assisted coding,1,2026-08,none,https://justinterviewed.com/companies/airbnb/ai-assisted-implement-a-retry-wrapper
 Airbnb,Allocate an order from the oldest stock first,Coding,Onsite coding,1,2026-08,members,https://justinterviewed.com/companies/airbnb/allocate-an-order-from-the-oldest-stock-first
 Airbnb,"Design a job scheduler, then for payments",System design,System design,1,2026-08,members,https://justinterviewed.com/companies/airbnb/design-a-job-scheduler-then-for-payments
@@ -1096,7 +1096,7 @@ DoorDash,Debug code that picks a dasher at random,Coding,Onsite coding,4,2026-11
 DoorDash,AI-assisted: a refund workflow,Coding,Onsite coding; AI-assisted coding,3,2026-11,members,https://justinterviewed.com/companies/doordash/ai-assisted-a-refund-workflow
 DoorDash,Design a system that takes donations,System design,System design,2,2026-11,none,https://justinterviewed.com/companies/doordash/design-a-system-that-takes-donations
 DoorDash,Design food reviews with weekly rewards,System design,System design,2,2026-11,none,https://justinterviewed.com/companies/doordash/design-food-reviews-with-weekly-rewards
-DoorDash,AI coding: onboard a restaurant through five calls,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/doordash/ai-coding-onboard-a-restaurant-through-five-calls
+DoorDash,AI coding: onboard a restaurant through five calls,Coding,AI-assisted coding,1,2026-11,members,https://justinterviewed.com/companies/doordash/ai-coding-onboard-a-restaurant-through-five-calls
 DoorDash,AI-assisted: build a training set from order data,ML,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/doordash/ai-assisted-build-a-training-set-from-order-data
 DoorDash,Assessment: least energy across a grid,Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/doordash/assessment-least-energy-across-a-grid
 DoorDash,Debug a restaurant order system,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/doordash/debug-a-restaurant-order-system
@@ -1354,7 +1354,7 @@ Verkada,Match a letter sequence through interference,Coding,Phone screen,1,2026-
 Verkada,Object design for a word guessing game,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/verkada/object-design-for-a-word-guessing-game
 Visa,"Assessment: equalize an array with prefix adds, smallest palindrome by replacements, services with cached requests",Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/visa/assessment-equalize-an-array-with-prefix-adds-smallest-palindrome-by-replacements-services-with-cached-requests
 Visa,Earliest shared free slot across schedules,Coding,Online assessment,1,2026-12,free,https://justinterviewed.com/companies/visa/earliest-shared-free-slot-across-schedules
-Visa,"Assessment: fill in a tree's values, and count primes in subtrees",Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/visa/assessment-fill-in-a-tree-s-values-and-count-primes-in-subtrees
+Visa,"Assessment: fill in a tree's values, and count primes in subtrees",Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/visa/assessment-fill-in-a-tree-s-values-and-count-primes-in-subtrees
 Voleon,Layer ordering for a slide editor,Coding,System design,1,2026-12,free,https://justinterviewed.com/companies/voleon/layer-ordering-for-a-slide-editor
 Whova,New grad screen: resume and CS fundamentals,Behavioral,Phone screen,1,2026-12,free,https://justinterviewed.com/companies/whova/new-grad-screen-resume-and-cs-fundamentals
 Xneeti,Change a bus status API without breaking old clients,System design,Online assessment,1,2026-12,free,https://justinterviewed.com/companies/xneeti/change-a-bus-status-api-without-breaking-old-clients
@@ -1375,7 +1375,7 @@ Bilt,Fix a project that turns a transactions CSV into points,Coding,Phone screen
 Bilt,Design daily processing of 100 million bank transactions into points,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/bilt/design-daily-processing-of-100-million-bank-transactions-into-points
 Temu,First larger number to the right of each element,Coding,,1,2026-12,members,https://justinterviewed.com/companies/temu/first-larger-number-to-the-right-of-each-element
 Temu,"Project deep dive: transactions, idempotency and retries",Behavioral,,1,2026-12,none,https://justinterviewed.com/companies/temu/project-deep-dive-transactions-idempotency-and-retries
-Temu,Can any five cards form a straight flush?,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/temu/can-any-five-cards-form-a-straight-flush
+Temu,Can any five cards form a straight flush?,Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/temu/can-any-five-cards-form-a-straight-flush
 Temu,HR round: your view of the company and why you want to move,Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/temu/hr-round-your-view-of-the-company-and-why-you-want-to-move
 Temu,Longest run of one letter after a few replacements,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/temu/longest-run-of-one-letter-after-a-few-replacements
 Subimage,Design an HTTP API in front of a batched GPU text generator,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/subimage/design-an-http-api-in-front-of-a-batched-gpu-text-generator
@@ -1473,7 +1473,7 @@ Hudson River Trading,Assessment: count integers below n whose base-4 form uses o
 Hudson River Trading,Assessment: merge two rooted trees by key,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/hudsonrivertrading/assessment-merge-two-rooted-trees-by-key
 Hudson River Trading,Look up orders and batches in event files,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/hudsonrivertrading/look-up-orders-and-batches-in-event-files
 Hudson River Trading,"Resource limits talk, then format a number with commas",Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/hudsonrivertrading/resource-limits-talk-then-format-a-number-with-commas
-Hudson River Trading,"Two regressions, a painted cube, and dice against coins",Data science,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/hudsonrivertrading/two-regressions-a-painted-cube-and-dice-against-coins
+Hudson River Trading,"Two regressions, a painted cube, and dice against coins",Data science,Technical interview,1,2026-11,members,https://justinterviewed.com/companies/hudsonrivertrading/two-regressions-a-painted-cube-and-dice-against-coins
 Akuna Capital,"Quant assessment: die probabilities, an expected stopping time, a moment-generating function, a limit",Data science,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/akunacapital/quant-assessment-die-probabilities-an-expected-stopping-time-a-moment-generating-function-a-limit
 Akuna Capital,"Second-round assessment: 100 light bulbs, 30 traders in two offices, a video question on testing a hypothesis",Data science,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/akunacapital/second-round-assessment-100-light-bulbs-30-traders-in-two-offices-a-video-question-on-testing-a-hypothesis
 Old Mission,Quant trader assessment: ten probability and expected value questions,Data science,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/oldmission/quant-trader-assessment-ten-probability-and-expected-value-questions
@@ -1516,7 +1516,7 @@ Shopify,"University assessment: card game score, polynomial coefficients, macaro
 Multiplier Holdings,"Hiring manager round: user complaints, AI in your work, designers who code",Behavioral,Behavioral,1,2026-11,members,https://justinterviewed.com/companies/multiplierholdings/hiring-manager-round-user-complaints-ai-in-your-work-designers-who-code
 Multiplier Holdings,Take-home: help a reviewer check rows extracted from a PDF,Coding,Take-home,1,2026-11,members,https://justinterviewed.com/companies/multiplierholdings/take-home-help-a-reviewer-check-rows-extracted-from-a-pdf
 Brex,Debugging round: a holiday calendar with four bugs,Coding,Onsite coding,1,2026-12,none,https://justinterviewed.com/companies/brex/debugging-round-a-holiday-calendar-with-four-bugs
-Brex,Calculate an expression written in words,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/brex/calculate-an-expression-written-in-words
+Brex,Calculate an expression written in words,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/brex/calculate-an-expression-written-in-words
 Brex,Task scheduler in three parts,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/brex/task-scheduler-in-three-parts
 Baseten,Research scientist screen: route queries between a small and a large model,ML,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/baseten/research-scientist-screen-route-queries-between-a-small-and-a-large-model
 Baseten,Compare two profiler traces of the same model,ML,Onsite,1,2026-11,none,https://justinterviewed.com/companies/baseten/compare-two-profiler-traces-of-the-same-model
@@ -1581,8 +1581,8 @@ Canonical,New grad: Linux and open source interview,Coding,,1,2026-11,members,ht
 Canonical,"New grad: projects, networking and the kernel",Coding,,1,2026-11,members,https://justinterviewed.com/companies/canonical/new-grad-projects-networking-and-the-kernel
 TypeSafe AI,"Assessment: a cache, a calculator and Tetris",Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/typesafeai/assessment-a-cache-a-calculator-and-tetris
 Hims & Hers,"Design a data warehouse in bronze, silver and gold layers",System design,Phone screen,1,2025-12,none,https://justinterviewed.com/companies/himshers/design-a-data-warehouse-in-bronze-silver-and-gold-layers
-Ramp,Assessment: count mentions in chat messages,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/ramp/assessment-count-mentions-in-chat-messages
-Ramp,Assessment: count pairs of overlapping squares,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/ramp/assessment-count-pairs-of-overlapping-squares
+Ramp,Assessment: count mentions in chat messages,Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/ramp/assessment-count-mentions-in-chat-messages
+Ramp,Assessment: count pairs of overlapping squares,Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/ramp/assessment-count-pairs-of-overlapping-squares
 Ramp,"Front end: a one-day calendar with create, edit and delete",Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/ramp/front-end-a-one-day-calendar-with-create-edit-and-delete
 Ramp,Crawl a maze served over HTTP to its exit,Coding,Technical screen,0,,members,https://justinterviewed.com/companies/ramp/crawl-a-maze-served-over-http-to-its-exit
 Workday,Design a very reliable ticket confirmation system,System design,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/workday/design-a-very-reliable-ticket-confirmation-system
@@ -1631,7 +1631,7 @@ Compass,Design an email inbox grouped by contact,System design,System design,1,2
 Compass,"Islands on a grid, then a second problem",Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/compass/islands-on-a-grid-then-a-second-problem
 Ode,Test-driven pairing: build a set,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/ode/test-driven-pairing-build-a-set
 BMO,Design a coding assistant made of several agents,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/bmo/design-a-coding-assistant-made-of-several-agents
-Crunchyroll,"Courses students share, then the course at the halfway point",Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/crunchyroll/courses-students-share-then-the-course-at-the-halfway-point
+Crunchyroll,"Courses students share, then the course at the halfway point",Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/crunchyroll/courses-students-share-then-the-course-at-the-halfway-point
 Xantium,"Streaming median, weighted price and average",Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/xantium/streaming-median-weighted-price-and-average
 Etched,Weighted random pick in constant time,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/etched/weighted-random-pick-in-constant-time
 SpaceX,Plan satellite beams to ground users,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/spacex/plan-satellite-beams-to-ground-users
