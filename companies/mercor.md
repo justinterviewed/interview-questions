@@ -10,6 +10,6 @@
 | [Quick questions on RAG, agents and reward hacking](https://justinterviewed.com/companies/mercor/quick-questions-on-rag-agents-and-reward-hacking?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-12 |  |
 | [Search round: improve a baseline search engine's recall and ranking](https://justinterviewed.com/companies/mercor/search-round-improve-a-baseline-search-engine-s-recall-and-ranking?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 |  |
 | [Design a job scheduler that runs tasks asynchronously](https://justinterviewed.com/companies/mercor/design-a-job-scheduler-that-runs-tasks-asynchronously?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
-| [Rapid fundamentals: networking, processes, gateways and queues](https://justinterviewed.com/companies/mercor/rapid-fundamentals-networking-processes-gateways-and-queues?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
+| [Rapid fundamentals: networking, processes, gateways and queues](https://justinterviewed.com/companies/mercor/rapid-fundamentals-networking-processes-gateways-and-queues?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 
 [All companies](../README.md)
