@@ -6,6 +6,6 @@
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Metrics aggregator with record and flush](https://justinterviewed.com/companies/nvidia/metrics-aggregator-with-record-and-flush?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Screen: write a machine metrics collector in Python in four parts](https://justinterviewed.com/companies/nvidia/screen-write-a-machine-metrics-collector-in-python-in-four-parts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
-| [ML design: predict the speedup from moving an application to a GPU](https://justinterviewed.com/companies/nvidia/ml-design-predict-the-speedup-from-moving-an-application-to-a-gpu?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-10 |  |
+| [ML design: predict the speedup from moving an application to a GPU](https://justinterviewed.com/companies/nvidia/ml-design-predict-the-speedup-from-moving-an-application-to-a-gpu?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-10 | Members |
 
 [All companies](../README.md)

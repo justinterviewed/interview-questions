@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Loan ledger with fees, payments and events that arrive out of order](https://justinterviewed.com/companies/valon/loan-ledger-with-fees-payments-and-events-that-arrive-out-of-order?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 |  |
+| [Loan ledger with fees, payments and events that arrive out of order](https://justinterviewed.com/companies/valon/loan-ledger-with-fees-payments-and-events-that-arrive-out-of-order?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 | Members |
 
 [All companies](../README.md)

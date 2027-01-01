@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [AI-assisted: a parking fee calculator, planned without AI first](https://justinterviewed.com/companies/breeze/ai-assisted-a-parking-fee-calculator-planned-without-ai-first?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 |  |
+| [AI-assisted: a parking fee calculator, planned without AI first](https://justinterviewed.com/companies/breeze/ai-assisted-a-parking-fee-calculator-planned-without-ai-first?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 | Members |
 
 [All companies](../README.md)
