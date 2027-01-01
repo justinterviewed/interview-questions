@@ -1,0 +1,13 @@
+# DRW interview questions
+
+5 questions candidates reported at DRW, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/drw?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+
+| Question | Type | Round | Reports | Last reported | Write-up |
+| :-- | :-- | :-- | --: | :-- | :-- |
+| [Count baskets priced at most X while product prices change](https://justinterviewed.com/companies/drw/count-baskets-priced-at-most-x-while-product-prices-change?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-08 |  |
+| [K-th largest subarray sum](https://justinterviewed.com/companies/drw/k-th-largest-subarray-sum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-08 |  |
+| [Merge sort by hand, then a decorator that changes the input](https://justinterviewed.com/companies/drw/merge-sort-by-hand-then-a-decorator-that-changes-the-input?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-08 |  |
+| [Rate limiter that waits and sends again](https://justinterviewed.com/companies/drw/rate-limiter-that-waits-and-sends-again?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-08 |  |
+| [Rolling volume-weighted average price](https://justinterviewed.com/companies/drw/rolling-volume-weighted-average-price?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-08 |  |
+
+[All companies](../README.md)

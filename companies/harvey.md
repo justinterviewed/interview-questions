@@ -1,10 +1,12 @@
 # Harvey interview questions
 
-2 questions candidates reported at Harvey, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/harvey?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+4 questions candidates reported at Harvey, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/harvey?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Design a model gateway that honors product priority across providers](https://justinterviewed.com/companies/harvey/design-a-model-gateway-that-honors-product-priority-across-providers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-12 |  |
 | [In-memory spreadsheet with addition formulas and constant-time reads](https://justinterviewed.com/companies/harvey/in-memory-spreadsheet-with-addition-formulas-and-constant-time-reads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
+| [Design a file vault](https://justinterviewed.com/companies/harvey/design-a-file-vault?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
+| [Operational review: a past production incident](https://justinterviewed.com/companies/harvey/operational-review-a-past-production-incident?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Onsite | 1 | 2026-11 |  |
 
 [All companies](../README.md)

@@ -1,6 +1,6 @@
 # Apple interview questions
 
-82 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+84 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -23,7 +23,9 @@
 | [Project deep dive on a high-traffic back end](https://justinterviewed.com/companies/apple/project-deep-dive-on-a-high-traffic-back-end?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Project deep dive | 1 | 2026-12 |  |
 | [Task scheduling with a cooldown, then priorities](https://justinterviewed.com/companies/apple/task-scheduling-with-a-cooldown-then-priorities?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 |  |
 | [Java and back-end fundamentals quiz](https://justinterviewed.com/companies/apple/java-and-back-end-fundamentals-quiz?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 | Members |
+| [Agent design questions, then design ChatGPT](https://justinterviewed.com/companies/apple/agent-design-questions-then-design-chatgpt?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 |  |
 | [Check a search tree whose values have unknown type](https://justinterviewed.com/companies/apple/check-a-search-tree-whose-values-have-unknown-type?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
+| [Least-recently-used cache, then least-frequently-used](https://justinterviewed.com/companies/apple/least-recently-used-cache-then-least-frequently-used?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
 | [Order tasks that depend on each other, after ML theory](https://justinterviewed.com/companies/apple/order-tasks-that-depend-on-each-other-after-ml-theory?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Phone screen: a multithreaded C++ class that runs a callback](https://justinterviewed.com/companies/apple/phone-screen-a-multithreaded-c-class-that-runs-a-callback?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Count hits in the last five minutes](https://justinterviewed.com/companies/apple/count-hits-in-the-last-five-minutes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 3 | 2026-10 | Free |
