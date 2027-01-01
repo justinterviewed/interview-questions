@@ -1,6 +1,6 @@
 # LinkedIn interview questions
 
-31 questions candidates reported at LinkedIn, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/linkedin?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+34 questions candidates reported at LinkedIn, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/linkedin?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -26,7 +26,10 @@
 | [Tallest stack of blocks that can bear the load](https://justinterviewed.com/companies/linkedin/tallest-stack-of-blocks-that-can-bear-the-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Weighted sum of a nested list, deepest counts least](https://justinterviewed.com/companies/linkedin/weighted-sum-of-a-nested-list-deepest-counts-least?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [A mouse finds its way through a maze, with jumps](https://justinterviewed.com/companies/linkedin/a-mouse-finds-its-way-through-a-maze-with-jumps?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
+| [AI coding: distance to the nearest fire station, then the cost](https://justinterviewed.com/companies/linkedin/ai-coding-distance-to-the-nearest-fire-station-then-the-cost?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 |  |
 | [AI coding: train a model on a given dataset](https://justinterviewed.com/companies/linkedin/ai-coding-train-a-model-on-a-given-dataset?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 |  |
+| [Design a scheduler for build and test jobs](https://justinterviewed.com/companies/linkedin/design-a-scheduler-for-build-and-test-jobs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
+| [Design who has to approve a pull request](https://justinterviewed.com/companies/linkedin/design-who-has-to-approve-a-pull-request?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [ML design: predict short-term and long-term churn](https://justinterviewed.com/companies/linkedin/ml-design-predict-short-term-and-long-term-churn?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 |  |
 | [ML design: recommend videos to members](https://justinterviewed.com/companies/linkedin/ml-design-recommend-videos-to-members?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 |  |
 | [ML fundamentals with probability and random processes](https://justinterviewed.com/companies/linkedin/ml-fundamentals-with-probability-and-random-processes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-11 |  |

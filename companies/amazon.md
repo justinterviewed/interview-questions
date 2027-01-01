@@ -1,6 +1,6 @@
 # Amazon interview questions
 
-66 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+67 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -40,6 +40,7 @@
 | [Assessment: build the largest identifier from a key](https://justinterviewed.com/companies/amazon/assessment-build-the-largest-identifier-from-a-key?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Assessment: first unique character and two sum](https://justinterviewed.com/companies/amazon/assessment-first-unique-character-and-two-sum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
 | [Assessment: fix recurring payments in a Django wallet project](https://justinterviewed.com/companies/amazon/assessment-fix-recurring-payments-in-a-django-wallet-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
+| [Assessment: longest uptime after repairing one window of exactly k entries](https://justinterviewed.com/companies/amazon/assessment-longest-uptime-after-repairing-one-window-of-exactly-k-entries?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Assessment: merge two commit strings with the fewest priority conflicts](https://justinterviewed.com/companies/amazon/assessment-merge-two-commit-strings-with-the-fewest-priority-conflicts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Assessment: work simulation on traffic camera messages](https://justinterviewed.com/companies/amazon/assessment-work-simulation-on-traffic-camera-messages?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | Online assessment | 1 | 2026-11 | Members |
 | [Circular primes below one million](https://justinterviewed.com/companies/amazon/circular-primes-below-one-million?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
@@ -49,6 +50,7 @@
 | [Design a video service with several quality levels](https://justinterviewed.com/companies/amazon/design-a-video-service-with-several-quality-levels?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design ad click aggregation, focused on the analytics store](https://justinterviewed.com/companies/amazon/design-ad-click-aggregation-focused-on-the-analytics-store?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Design an inventory system](https://justinterviewed.com/companies/amazon/design-an-inventory-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
+| [Firmware rounds: bits, a ring buffer and a boot loader](https://justinterviewed.com/companies/amazon/firmware-rounds-bits-a-ring-buffer-and-a-boot-loader?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Technical interview | 1 | 2026-11 |  |
 | [Fix issue and subtask creation in a full-stack tracker app](https://justinterviewed.com/companies/amazon/fix-issue-and-subtask-creation-in-a-full-stack-tracker-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Highest bitwise AND after a budget of increments](https://justinterviewed.com/companies/amazon/highest-bitwise-and-after-a-budget-of-increments?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Largest root-to-leaf, then leaf-to-leaf, path sum](https://justinterviewed.com/companies/amazon/largest-root-to-leaf-then-leaf-to-leaf-path-sum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
@@ -68,7 +70,6 @@
 | [Iterator with next and hasNext](https://justinterviewed.com/companies/amazon/iterator-with-next-and-hasnext?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Top k frequent values](https://justinterviewed.com/companies/amazon/top-k-frequent-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Build a binary tree from parent-child descriptions](https://justinterviewed.com/companies/amazon/build-a-binary-tree-from-parent-child-descriptions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
-| [Assessment: longest uptime after repairing one window of exactly k entries](https://justinterviewed.com/companies/amazon/assessment-longest-uptime-after-repairing-one-window-of-exactly-k-entries?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 0 |  | Members |
 | [Ticket reservation with hold, buy and available](https://justinterviewed.com/companies/amazon/ticket-reservation-with-hold-buy-and-available?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 0 |  |  |
 
 [All companies](../README.md)
