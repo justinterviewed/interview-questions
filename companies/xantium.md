@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Streaming median, weighted price and average](https://justinterviewed.com/companies/xantium/streaming-median-weighted-price-and-average?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
+| [Streaming median, weighted price and average](https://justinterviewed.com/companies/xantium/streaming-median-weighted-price-and-average?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 
 [All companies](../README.md)

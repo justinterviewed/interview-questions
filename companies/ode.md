@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Test-driven pairing: build a set](https://justinterviewed.com/companies/ode/test-driven-pairing-build-a-set?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
+| [Test-driven pairing: build a set](https://justinterviewed.com/companies/ode/test-driven-pairing-build-a-set?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 
 [All companies](../README.md)

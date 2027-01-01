@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Design a coding assistant made of several agents](https://justinterviewed.com/companies/bmo/design-a-coding-assistant-made-of-several-agents?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
+| [Design a coding assistant made of several agents](https://justinterviewed.com/companies/bmo/design-a-coding-assistant-made-of-several-agents?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 
 [All companies](../README.md)
