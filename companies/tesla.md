@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [PyTorch: preprocess images, classify them and run inference efficiently](https://justinterviewed.com/companies/tesla/pytorch-preprocess-images-classify-them-and-run-inference-efficiently?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Coding round | 1 | 2026-12 |  |
+| [PyTorch: preprocess images, classify them and run inference efficiently](https://justinterviewed.com/companies/tesla/pytorch-preprocess-images-classify-them-and-run-inference-efficiently?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Coding round | 1 | 2026-12 | Members |
 | [Design a content delivery network](https://justinterviewed.com/companies/tesla/design-a-content-delivery-network?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-11 |  |
 | [Infrastructure rapid-fire fundamentals](https://justinterviewed.com/companies/tesla/infrastructure-rapid-fire-fundamentals?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Systems coding: process files on Linux](https://justinterviewed.com/companies/tesla/systems-coding-process-files-on-linux?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 |  |

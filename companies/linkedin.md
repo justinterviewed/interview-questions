@@ -1,6 +1,6 @@
 # LinkedIn interview questions
 
-25 questions candidates reported at LinkedIn, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/linkedin?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+27 questions candidates reported at LinkedIn, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/linkedin?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -25,9 +25,11 @@
 | [Staff phone screen: behavioral, then a constant-time random set](https://justinterviewed.com/companies/linkedin/staff-phone-screen-behavioral-then-a-constant-time-random-set?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Tallest stack of blocks that can bear the load](https://justinterviewed.com/companies/linkedin/tallest-stack-of-blocks-that-can-bear-the-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Weighted sum of a nested list, deepest counts least](https://justinterviewed.com/companies/linkedin/weighted-sum-of-a-nested-list-deepest-counts-least?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
+| [ML design: predict short-term and long-term churn](https://justinterviewed.com/companies/linkedin/ml-design-predict-short-term-and-long-term-churn?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 |  |
+| [Total years of work from overlapping jobs](https://justinterviewed.com/companies/linkedin/total-years-of-work-from-overlapping-jobs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Merge two sorted lists, then ML concepts](https://justinterviewed.com/companies/linkedin/merge-two-sorted-lists-then-ml-concepts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-09 |  |
 | [ML design: a recommendation system](https://justinterviewed.com/companies/linkedin/ml-design-a-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-09 |  |
-| [Place k centers to minimize the mean squared distance](https://justinterviewed.com/companies/linkedin/place-k-centers-to-minimize-the-mean-squared-distance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-09 |  |
+| [Place k centers to minimize the mean squared distance](https://justinterviewed.com/companies/linkedin/place-k-centers-to-minimize-the-mean-squared-distance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-09 | Members |
 | [Unique permutations, and where two lists meet](https://justinterviewed.com/companies/linkedin/unique-permutations-and-where-two-lists-meet?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-09 | Members |
 
 [All companies](../README.md)

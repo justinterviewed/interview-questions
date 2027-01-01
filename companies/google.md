@@ -1,6 +1,6 @@
 # Google interview questions
 
-47 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+50 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -23,16 +23,18 @@
 | [Total document lengths through an async lookup API](https://justinterviewed.com/companies/google/total-document-lengths-through-an-async-lookup-api?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Which tiles complete a winning hand](https://justinterviewed.com/companies/google/which-tiles-complete-a-winning-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Apply range updates with a difference array](https://justinterviewed.com/companies/google/apply-range-updates-with-a-difference-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
+| [Assign people to apartments by roommate preference](https://justinterviewed.com/companies/google/assign-people-to-apartments-by-roommate-preference?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Best days to buy and sell a stock](https://justinterviewed.com/companies/google/best-days-to-buy-and-sell-a-stock?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Count adjacent substrings with the same letter set](https://justinterviewed.com/companies/google/count-adjacent-substrings-with-the-same-letter-set?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
-| [Cross a letter grid by jumping between matching letters](https://justinterviewed.com/companies/google/cross-a-letter-grid-by-jumping-between-matching-letters?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
+| [Cross a letter grid by jumping between matching letters](https://justinterviewed.com/companies/google/cross-a-letter-grid-by-jumping-between-matching-letters?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Design a chain restaurant site with seasonal menus](https://justinterviewed.com/companies/google/design-a-chain-restaurant-site-with-seasonal-menus?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Design an agent that handles returns](https://justinterviewed.com/companies/google/design-an-agent-that-handles-returns?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Evaluate a string of nested function calls](https://justinterviewed.com/companies/google/evaluate-a-string-of-nested-function-calls?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Find a root that makes a graph a valid binary tree, then with colored layers](https://justinterviewed.com/companies/google/find-a-root-that-makes-a-graph-a-valid-binary-tree-then-with-colored-layers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Longest subarray whose max and min stay within a limit](https://justinterviewed.com/companies/google/longest-subarray-whose-max-and-min-stay-within-a-limit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
-| [Manager onsite: a read-only system over billions of ids](https://justinterviewed.com/companies/google/manager-onsite-a-read-only-system-over-billions-of-ids?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
+| [Manager onsite: a read-only system over billions of ids](https://justinterviewed.com/companies/google/manager-onsite-a-read-only-system-over-billions-of-ids?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [ML design: score images as positive, negative or neutral](https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 | Members |
+| [Price in effect at each query time](https://justinterviewed.com/companies/google/price-in-effect-at-each-query-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Security questions: cloud migration and an attacker's view](https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-11 | Members |
 | [Words a swipe across a keyboard could mean](https://justinterviewed.com/companies/google/words-a-swipe-across-a-keyboard-could-mean?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Convert currencies with rates that expire](https://justinterviewed.com/companies/google/convert-currencies-with-rates-that-expire?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 |  |
@@ -51,5 +53,6 @@
 | [Longest downhill path where momentum allows a climb](https://justinterviewed.com/companies/google/longest-downhill-path-where-momentum-allows-a-climb?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
 | [Detect and remove words in a character stream](https://justinterviewed.com/companies/google/detect-and-remove-words-in-a-character-stream?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 | Members |
 | [Reflect and rotate a matrix, then sparse and 3D](https://justinterviewed.com/companies/google/reflect-and-rotate-a-matrix-then-sparse-and-3d?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 | Members |
+| [Empty cell closest to all buildings](https://justinterviewed.com/companies/google/empty-cell-closest-to-all-buildings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 0 |  |  |
 
 [All companies](../README.md)
