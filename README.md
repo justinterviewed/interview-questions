@@ -2,7 +2,7 @@
 
 Questions candidates were asked in interviews at 149 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,420 questions, 2,124 first-hand reports, 1,032 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-31.**
+**1,420 questions, 2,123 first-hand reports, 1,045 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2026-12-31.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -33,10 +33,10 @@ The 25 most recently reported questions, most reported first within a month.
 | 2026-12 | [Databricks](companies/databricks.md) | [Design an online bookstore](https://justinterviewed.com/companies/databricks/design-an-online-bookstore?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 8 | Members |
 | 2026-12 | [Databricks](companies/databricks.md) | [Fastest commute on a grid by transport mode](https://justinterviewed.com/companies/databricks/fastest-commute-on-a-grid-by-transport-mode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 7 | Members |
 | 2026-12 | [Databricks](companies/databricks.md) | [Key-value store that reports its own load](https://justinterviewed.com/companies/databricks/key-value-store-that-reports-its-own-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 7 | Members |
-| 2026-12 | [Anthropic](companies/anthropic.md) | [Review an AI-written pull request](https://justinterviewed.com/companies/anthropic/review-an-ai-written-pull-request?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 6 | Members |
 | 2026-12 | [OpenAI](companies/openai.md) | [Behavioral round](https://justinterviewed.com/companies/openai/behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 5 |  |
 | 2026-12 | [OpenAI](companies/openai.md) | [Design a PC game store and launcher backend](https://justinterviewed.com/companies/openai/design-a-pc-game-store-and-launcher-backend?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 5 | Members |
 | 2026-12 | [OpenAI](companies/openai.md) | [Simulate a building's elevators](https://justinterviewed.com/companies/openai/simulate-a-building-s-elevators?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 5 | Members |
+| 2026-12 | [OpenAI](companies/openai.md) | [Walk through a past project](https://justinterviewed.com/companies/openai/walk-through-a-past-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 5 | Members |
 
 ## Most reported
 
@@ -70,7 +70,7 @@ The 20 questions with the most first-hand reports.
 | Company | Questions | First-hand reports | Newest report | Free write-up |
 | :-- | --: | --: | :-- | :-- |
 | [OpenAI](companies/openai.md) | 118 | 313 | 2026-12 | [In-memory graph store](https://justinterviewed.com/companies/openai/in-memory-graph-store?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Anthropic](companies/anthropic.md) | 56 | 161 | 2026-12 | [Build a trace timeline from sampled call stacks](https://justinterviewed.com/companies/anthropic/build-a-trace-timeline-from-sampled-call-stacks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Anthropic](companies/anthropic.md) | 56 | 160 | 2026-12 | [Build a trace timeline from sampled call stacks](https://justinterviewed.com/companies/anthropic/build-a-trace-timeline-from-sampled-call-stacks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Stripe](companies/stripe.md) | 109 | 221 | 2026-12 | [When to send subscription emails](https://justinterviewed.com/companies/stripe/when-to-send-subscription-emails?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Databricks](companies/databricks.md) | 27 | 91 | 2026-12 | [Thread-safe durable log writer](https://justinterviewed.com/companies/databricks/thread-safe-durable-log-writer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [xAI](companies/xai.md) | 20 | 29 | 2026-10 | [Take-home: insights service for social posts](https://justinterviewed.com/companies/xai/take-home-insights-service-for-social-posts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
