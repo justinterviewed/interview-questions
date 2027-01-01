@@ -1,6 +1,6 @@
 # ByteDance interview questions
 
-49 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+50 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -42,6 +42,7 @@
 | [Resume in depth, then longest increasing subsequence](https://justinterviewed.com/companies/bytedance/resume-in-depth-then-longest-increasing-subsequence?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Retrieval questions for a search team](https://justinterviewed.com/companies/bytedance/retrieval-questions-for-a-search-team?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 | Members |
 | [Reverse a linked list](https://justinterviewed.com/companies/bytedance/reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 | Members |
+| [Schedule tasks for the earliest finish, and metrics that do not match](https://justinterviewed.com/companies/bytedance/schedule-tasks-for-the-earliest-finish-and-metrics-that-do-not-match?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data | Technical interview | 1 | 2026-11 |  |
 | [Service with the most requests in any time window](https://justinterviewed.com/companies/bytedance/service-with-the-most-requests-in-any-time-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 | Members |
 | [SQL and executive metrics for one-to-one messaging](https://justinterviewed.com/companies/bytedance/sql-and-executive-metrics-for-one-to-one-messaging?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Phone screen | 1 | 2026-11 | Members |
 | [SRE: opening a website, encryption and valid parentheses](https://justinterviewed.com/companies/bytedance/sre-opening-a-website-encryption-and-valid-parentheses?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 | Members |

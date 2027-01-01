@@ -1,6 +1,6 @@
 # Google interview questions
 
-57 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+61 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -23,6 +23,8 @@
 | [Total document lengths through an async lookup API](https://justinterviewed.com/companies/google/total-document-lengths-through-an-async-lookup-api?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Which tiles complete a winning hand](https://justinterviewed.com/companies/google/which-tiles-complete-a-winning-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Apply range updates with a difference array](https://justinterviewed.com/companies/google/apply-range-updates-with-a-difference-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
+| [Assessment: count exam results by grade](https://justinterviewed.com/companies/google/assessment-count-exam-results-by-grade?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
+| [Assessment: evenings needed to read a book](https://justinterviewed.com/companies/google/assessment-evenings-needed-to-read-a-book?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
 | [Assign people to apartments by roommate preference](https://justinterviewed.com/companies/google/assign-people-to-apartments-by-roommate-preference?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Best days to buy and sell a stock](https://justinterviewed.com/companies/google/best-days-to-buy-and-sell-a-stock?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Can you fly there in time, then the least waiting](https://justinterviewed.com/companies/google/can-you-fly-there-in-time-then-the-least-waiting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
@@ -43,6 +45,8 @@
 | [Security questions: cloud migration and an attacker's view](https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-11 | Members |
 | [Solution design: one of your own designs in depth](https://justinterviewed.com/companies/google/solution-design-one-of-your-own-designs-in-depth?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Project deep dive | 1 | 2026-11 |  |
 | [Words a swipe across a keyboard could mean](https://justinterviewed.com/companies/google/words-a-swipe-across-a-keyboard-could-mean?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
+| [X hiring manager: a data system you are proud of](https://justinterviewed.com/companies/google/x-hiring-manager-a-data-system-you-are-proud-of?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 |  |
+| [X: plot unknown 2D arrays, then clean the data](https://justinterviewed.com/companies/google/x-plot-unknown-2d-arrays-then-clean-the-data?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Convert currencies with rates that expire](https://justinterviewed.com/companies/google/convert-currencies-with-rates-that-expire?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 |  |
 | [Data science cases on experiment design](https://justinterviewed.com/companies/google/data-science-cases-on-experiment-design?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-10 | Members |
 | [Design a distributed scheduler that fires on the second](https://justinterviewed.com/companies/google/design-a-distributed-scheduler-that-fires-on-the-second?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 | Members |

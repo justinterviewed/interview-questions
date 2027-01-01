@@ -1,8 +1,8 @@
 # Real interview questions by company
 
-Questions candidates were asked in interviews at 206 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+Questions candidates were asked in interviews at 211 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,714 questions, 2,481 first-hand reports, 1,221 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2027-01-01.**
+**1,744 questions, 2,516 first-hand reports, 1,221 full write-ups (75 free to read). Newest report: 2026-12. Data as of 2027-01-01.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -31,12 +31,12 @@ The 25 most recently reported questions, most reported first within a month.
 | 2026-12 | [OpenAI](companies/openai.md) | [Design a browser-based development environment](https://justinterviewed.com/companies/openai/design-a-browser-based-development-environment?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 8 | Members |
 | 2026-12 | [OpenAI](companies/openai.md) | [Save a key-value store to size-limited files](https://justinterviewed.com/companies/openai/save-a-key-value-store-to-size-limited-files?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 8 | Members |
 | 2026-12 | [Databricks](companies/databricks.md) | [Design an online bookstore](https://justinterviewed.com/companies/databricks/design-an-online-bookstore?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 8 | Members |
+| 2026-12 | [Rippling](companies/rippling.md) | [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 8 | Free |
 | 2026-12 | [Databricks](companies/databricks.md) | [Fastest commute on a grid by transport mode](https://justinterviewed.com/companies/databricks/fastest-commute-on-a-grid-by-transport-mode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 7 | Members |
 | 2026-12 | [Databricks](companies/databricks.md) | [Key-value store that reports its own load](https://justinterviewed.com/companies/databricks/key-value-store-that-reports-its-own-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 7 | Members |
 | 2026-12 | [DoorDash](companies/doordash.md) | [Aggregate a bootstrap API from several services](https://justinterviewed.com/companies/doordash/aggregate-a-bootstrap-api-from-several-services?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 7 | Members |
-| 2026-12 | [Rippling](companies/rippling.md) | [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 7 | Free |
+| 2026-12 | [Rippling](companies/rippling.md) | [AI coding: schedule future-dated employee changes](https://justinterviewed.com/companies/rippling/ai-coding-schedule-future-dated-employee-changes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 6 | Members |
 | 2026-12 | [OpenAI](companies/openai.md) | [Behavioral round](https://justinterviewed.com/companies/openai/behavioral-round?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | 5 |  |
-| 2026-12 | [OpenAI](companies/openai.md) | [Design a PC game store and launcher backend](https://justinterviewed.com/companies/openai/design-a-pc-game-store-and-launcher-backend?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 5 | Members |
 
 ## Most reported
 
@@ -74,17 +74,17 @@ The 20 questions with the most first-hand reports.
 | [Stripe](companies/stripe.md) | 109 | 222 | 2026-12 | [When to send subscription emails](https://justinterviewed.com/companies/stripe/when-to-send-subscription-emails?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Databricks](companies/databricks.md) | 30 | 95 | 2026-12 | [Thread-safe durable log writer](https://justinterviewed.com/companies/databricks/thread-safe-durable-log-writer?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [xAI](companies/xai.md) | 20 | 29 | 2026-10 | [Take-home: insights service for social posts](https://justinterviewed.com/companies/xai/take-home-insights-service-for-social-posts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Uber](companies/uber.md) | 70 | 119 | 2026-12 | [Locate robots from distances to blockers](https://justinterviewed.com/companies/uber/locate-robots-from-distances-to-blockers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Uber](companies/uber.md) | 72 | 121 | 2026-12 | [Locate robots from distances to blockers](https://justinterviewed.com/companies/uber/locate-robots-from-distances-to-blockers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Snowflake](companies/snowflake.md) | 52 | 91 | 2026-12 | [Tree height after deleting nodes](https://justinterviewed.com/companies/snowflake/tree-height-after-deleting-nodes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Apple](companies/apple.md) | 87 | 112 | 2026-12 | [Count hits in the last five minutes](https://justinterviewed.com/companies/apple/count-hits-in-the-last-five-minutes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Waymo](companies/waymo.md) | 65 | 72 | 2026-12 | [Turn a raw CSV string into data other teams can use](https://justinterviewed.com/companies/waymo/turn-a-raw-csv-string-into-data-other-teams-can-use?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Capital One](companies/capitalone.md) | 37 | 58 | 2026-12 | [Validate transactions on virtual card numbers](https://justinterviewed.com/companies/capitalone/validate-transactions-on-virtual-card-numbers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Square](companies/square.md) | 20 | 24 | 2026-09 | [Predict the next word and generate sentences from a text](https://justinterviewed.com/companies/square/predict-the-next-word-and-generate-sentences-from-a-text?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Roblox](companies/roblox.md) | 18 | 23 | 2026-12 | [Allow or deny requests in a sliding time window](https://justinterviewed.com/companies/roblox/allow-or-deny-requests-in-a-sliding-time-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [ByteDance](companies/bytedance.md) | 49 | 52 | 2026-12 | [Most fish from ponds whose yield drops each hour](https://justinterviewed.com/companies/bytedance/most-fish-from-ponds-whose-yield-drops-each-hour?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [ByteDance](companies/bytedance.md) | 50 | 53 | 2026-12 | [Most fish from ponds whose yield drops each hour](https://justinterviewed.com/companies/bytedance/most-fish-from-ponds-whose-yield-drops-each-hour?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Amazon](companies/amazon.md) | 68 | 84 | 2026-12 | [Route packets to servers that join and leave](https://justinterviewed.com/companies/amazon/route-packets-to-servers-that-join-and-leave?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Microsoft](companies/microsoft.md) | 57 | 58 | 2026-12 | [Give table columns stable unique names](https://justinterviewed.com/companies/microsoft/give-table-columns-stable-unique-names?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Google](companies/google.md) | 57 | 60 | 2026-12 | [Split shifts into segments of who is working](https://justinterviewed.com/companies/google/split-shifts-into-segments-of-who-is-working?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Google](companies/google.md) | 61 | 64 | 2026-12 | [Split shifts into segments of who is working](https://justinterviewed.com/companies/google/split-shifts-into-segments-of-who-is-working?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Oracle](companies/oracle.md) | 24 | 24 | 2026-11 | [Count requests dropped under three rate limits](https://justinterviewed.com/companies/oracle/count-requests-dropped-under-three-rate-limits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Meta](companies/meta.md) | 52 | 60 | 2026-12 | [Multiply sparse matrices given in dense form](https://justinterviewed.com/companies/meta/multiply-sparse-matrices-given-in-dense-form?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [LinkedIn](companies/linkedin.md) | 34 | 34 | 2026-12 | [Alert monitor with windows and per-minute spikes](https://justinterviewed.com/companies/linkedin/alert-monitor-with-windows-and-per-minute-spikes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
@@ -95,7 +95,7 @@ The 20 questions with the most first-hand reports.
 | [Airbnb](companies/airbnb.md) | 21 | 25 | 2026-12 | [Data science coding: estimate a treatment effect](https://justinterviewed.com/companies/airbnb/data-science-coding-estimate-a-treatment-effect?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Citadel](companies/citadel.md) | 12 | 13 | 2026-12 | [Best bid and offer across exchanges](https://justinterviewed.com/companies/citadel/best-bid-and-offer-across-exchanges?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Disney](companies/disney.md) | 9 | 9 | 2026-09 | [Design a flash sale with a virtual queue](https://justinterviewed.com/companies/disney/design-a-flash-sale-with-a-virtual-queue?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [DoorDash](companies/doordash.md) | 17 | 36 | 2026-12 | [A dasher's daily pay from order times](https://justinterviewed.com/companies/doordash/a-dasher-s-daily-pay-from-order-times?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [DoorDash](companies/doordash.md) | 17 | 37 | 2026-12 | [A dasher's daily pay from order times](https://justinterviewed.com/companies/doordash/a-dasher-s-daily-pay-from-order-times?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Jump Trading](companies/jumptrading.md) | 12 | 12 | 2026-12 | [Assessment: share storage capacity by lot and cost](https://justinterviewed.com/companies/jumptrading/assessment-share-storage-capacity-by-lot-and-cost?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Anduril](companies/anduril.md) | 8 | 8 | 2026-12 | [Cut rods into one sale length for the most profit](https://justinterviewed.com/companies/anduril/cut-rods-into-one-sale-length-for-the-most-profit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Snapchat](companies/snapchat.md) | 13 | 15 | 2026-12 | [ML design: short video recommendation and ranking](https://justinterviewed.com/companies/snapchat/ml-design-short-video-recommendation-and-ranking?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
@@ -107,10 +107,10 @@ The 20 questions with the most first-hand reports.
 | [Bloomberg](companies/bloomberg.md) | 17 | 18 | 2026-12 | [Design a fair distributed job scheduler](https://justinterviewed.com/companies/bloomberg/design-a-fair-distributed-job-scheduler?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Salesforce](companies/salesforce.md) | 26 | 29 | 2026-12 | [Design a payment processing platform](https://justinterviewed.com/companies/salesforce/design-a-payment-processing-platform?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Alibaba](companies/alibaba.md) | 2 | 4 | 2026-12 | [SRE technical rounds: project deep dive and troubleshooting](https://justinterviewed.com/companies/alibaba/sre-technical-rounds-project-deep-dive-and-troubleshooting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Applied Intuition](companies/appliedintuition.md) | 1 | 1 | 2026-12 | [Merge overlapping collinear segments](https://justinterviewed.com/companies/appliedintuition/merge-overlapping-collinear-segments?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Applied Intuition](companies/appliedintuition.md) | 5 | 5 | 2026-12 | [Merge overlapping collinear segments](https://justinterviewed.com/companies/appliedintuition/merge-overlapping-collinear-segments?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Asana](companies/asana.md) | 1 | 1 | 2026-12 |  |
 | [Aurora](companies/aurora.md) | 1 | 1 | 2026-12 | [Hiring manager screen: deep dive and a clock angle](https://justinterviewed.com/companies/aurora/hiring-manager-screen-deep-dive-and-a-clock-angle?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [BNSF](companies/bnsf.md) | 8 | 8 | 2026-12 | [Design a forwarding service for outbound requests](https://justinterviewed.com/companies/bnsf/design-a-forwarding-service-for-outbound-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [BNSF](companies/bnsf.md) | 11 | 12 | 2026-12 | [Design a forwarding service for outbound requests](https://justinterviewed.com/companies/bnsf/design-a-forwarding-service-for-outbound-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Coinbase](companies/coinbase.md) | 2 | 2 | 2026-12 |  |
 | [Commure](companies/commure.md) | 1 | 1 | 2026-12 | [Evaluate experiment flag rules for a user](https://justinterviewed.com/companies/commure/evaluate-experiment-flag-rules-for-a-user?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [CoreWeave](companies/coreweave.md) | 2 | 2 | 2026-12 | [Debug a slowdown after a serving engine upgrade](https://justinterviewed.com/companies/coreweave/debug-a-slowdown-after-a-serving-engine-upgrade?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
@@ -128,7 +128,7 @@ The 20 questions with the most first-hand reports.
 | [Palo Alto Networks](companies/paloaltonetworks.md) | 2 | 2 | 2026-12 |  |
 | [Plaid](companies/plaid.md) | 3 | 3 | 2026-12 | [AI coding: transaction reporting back end](https://justinterviewed.com/companies/plaid/ai-coding-transaction-reporting-back-end?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Ripple](companies/ripple.md) | 2 | 2 | 2026-12 | [Hiring manager screen: architecture and leading across teams](https://justinterviewed.com/companies/ripple/hiring-manager-screen-architecture-and-leading-across-teams?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
-| [Rippling](companies/rippling.md) | 9 | 30 | 2026-12 | [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
+| [Rippling](companies/rippling.md) | 9 | 32 | 2026-12 | [Design a news aggregator](https://justinterviewed.com/companies/rippling/design-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Robinhood](companies/robinhood.md) | 5 | 3 | 2026-12 | [Hiring manager: project deep dive](https://justinterviewed.com/companies/robinhood/hiring-manager-project-deep-dive?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Rokt](companies/rokt.md) | 1 | 1 | 2026-12 | [AI debugging: root-cause three incidents](https://justinterviewed.com/companies/rokt/ai-debugging-root-cause-three-incidents?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Rubrik](companies/rubrik.md) | 5 | 5 | 2026-12 | [Threat score of a log with wildcard words](https://justinterviewed.com/companies/rubrik/threat-score-of-a-log-with-wildcard-words?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
@@ -151,27 +151,27 @@ The 20 questions with the most first-hand reports.
 | [JPMorganChase](companies/jpmorgan.md) | 5 | 5 | 2026-12 | [Behavioral: challenges, a team argument, leadership](https://justinterviewed.com/companies/jpmorgan/behavioral-challenges-a-team-argument-leadership?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) |
 | [Charta Health](companies/chartahealth.md) | 4 | 4 | 2026-12 |  |
 | [Bilt](companies/bilt.md) | 2 | 3 | 2026-12 |  |
-| [Temu](companies/temu.md) | 5 | 5 | 2026-12 |  |
+| [Temu](companies/temu.md) | 5 | 6 | 2026-12 |  |
 | [Subimage](companies/subimage.md) | 1 | 1 | 2026-11 |  |
-| [Affirm](companies/affirm.md) | 7 | 9 | 2026-12 |  |
+| [Affirm](companies/affirm.md) | 9 | 11 | 2026-12 |  |
 | [StackAdapt](companies/stackadapt.md) | 10 | 10 | 2026-12 |  |
 | [BlackRock](companies/blackrock.md) | 1 | 1 | 2026-12 |  |
 | [Virtu Financial](companies/virtu.md) | 3 | 3 | 2026-12 |  |
 | [Point72](companies/point72.md) | 1 | 1 | 2026-12 |  |
 | [Brinc Drones](companies/brinc.md) | 1 | 1 | 2026-12 |  |
-| [Perplexity](companies/perplexity.md) | 5 | 8 | 2026-12 |  |
+| [Perplexity](companies/perplexity.md) | 6 | 9 | 2026-12 |  |
 | [Notion](companies/notion.md) | 4 | 4 | 2026-12 |  |
 | [Circle](companies/circle.md) | 5 | 4 | 2026-11 |  |
 | [Revelio Labs](companies/reveliolabs.md) | 1 | 0 |  |  |
 | [NexHealth](companies/nexhealth.md) | 1 | 1 | 2026-12 |  |
 | [Nvidia](companies/nvidia.md) | 6 | 6 | 2026-12 |  |
-| [Intuit](companies/intuit.md) | 4 | 4 | 2026-12 |  |
+| [Intuit](companies/intuit.md) | 6 | 6 | 2026-12 |  |
 | [Atlassian](companies/atlassian.md) | 9 | 8 | 2026-12 |  |
 | [Oscar Health](companies/oscarhealth.md) | 1 | 1 | 2026-12 |  |
 | [Zoox](companies/zoox.md) | 2 | 2 | 2026-12 |  |
 | [Nutanix](companies/nutanix.md) | 2 | 2 | 2026-12 |  |
 | [Hive AI](companies/hiveai.md) | 1 | 1 | 2026-12 |  |
-| [Glean](companies/glean.md) | 1 | 1 | 2026-12 |  |
+| [Glean](companies/glean.md) | 2 | 2 | 2026-12 |  |
 | [Decagon](companies/decagon.md) | 7 | 7 | 2026-12 |  |
 | [eBay](companies/ebay.md) | 2 | 2 | 2026-12 |  |
 | [MathWorks](companies/mathworks.md) | 3 | 3 | 2026-12 |  |
@@ -220,7 +220,7 @@ The 20 questions with the most first-hand reports.
 | [Duolingo](companies/duolingo.md) | 5 | 5 | 2026-11 |  |
 | [Okta](companies/okta.md) | 1 | 1 | 2026-12 |  |
 | [Autodesk](companies/autodesk.md) | 1 | 1 | 2026-11 |  |
-| [Flexport](companies/flexport.md) | 1 | 1 | 2026-11 |  |
+| [Flexport](companies/flexport.md) | 2 | 2 | 2026-11 |  |
 | [Datadog](companies/datadog.md) | 3 | 3 | 2026-11 |  |
 | [DRW](companies/drw.md) | 7 | 7 | 2026-11 |  |
 | [Millennium](companies/millennium.md) | 4 | 4 | 2026-11 |  |
@@ -249,7 +249,7 @@ The 20 questions with the most first-hand reports.
 | [Plaud](companies/plaud.md) | 2 | 2 | 2026-11 |  |
 | [Handshake](companies/handshake.md) | 2 | 2 | 2026-11 |  |
 | [Compass](companies/compass.md) | 3 | 3 | 2026-11 |  |
-| [Ode](companies/ode.md) | 1 | 1 | 2026-11 |  |
+| [Ode](companies/ode.md) | 2 | 2 | 2026-11 |  |
 | [BMO](companies/bmo.md) | 1 | 1 | 2026-11 |  |
 | [Crunchyroll](companies/crunchyroll.md) | 1 | 1 | 2026-11 |  |
 | [Xantium](companies/xantium.md) | 1 | 1 | 2026-11 |  |
@@ -275,6 +275,11 @@ The 20 questions with the most first-hand reports.
 | [Clay](companies/clay.md) | 1 | 1 | 2026-11 |  |
 | [Tencent](companies/tencent.md) | 1 | 1 | 2026-11 |  |
 | [GitHub](companies/github.md) | 4 | 4 | 2026-11 |  |
+| [MongoDB](companies/mongodb.md) | 4 | 4 | 2026-11 |  |
+| [Basis AI](companies/basisai.md) | 1 | 1 | 2026-11 |  |
+| [IMC](companies/imc.md) | 1 | 1 | 2026-11 |  |
+| [Jane Street](companies/janestreet.md) | 1 | 1 | 2026-11 |  |
+| [Tower Research Capital](companies/towerresearch.md) | 1 | 1 | 2026-11 |  |
 
 ## How the list is made
 
