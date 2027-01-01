@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Build anything from a folder of chat logs](https://justinterviewed.com/companies/hotplate/build-anything-from-a-folder-of-chat-logs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 |  |
+| [Build anything from a folder of chat logs](https://justinterviewed.com/companies/hotplate/build-anything-from-a-folder-of-chat-logs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 | Members |
 
 [All companies](../README.md)

@@ -289,7 +289,7 @@ Databricks,Array with deferred element-wise operations,Coding,Onsite coding,4,20
 Databricks,AI development: add a feature to a very large Java repository,Coding,AI-assisted coding,2,2026-12,members,https://justinterviewed.com/companies/databricks/ai-development-add-a-feature-to-a-very-large-java-repository
 Databricks,Architecture screen: bookstore that asks 50 sellers for a price and orders under a budget,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/databricks/architecture-screen-bookstore-that-asks-50-sellers-for-a-price-and-orders-under-a-budget
 Databricks,AI-assisted: a hit counter,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/databricks/ai-assisted-a-hit-counter
-Databricks,Design an ad marketplace,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/databricks/design-an-ad-marketplace
+Databricks,Design an ad marketplace,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/databricks/design-an-ad-marketplace
 Databricks,Thread-safe durable log writer,Coding,Onsite coding; System design,9,2026-10,free,https://justinterviewed.com/companies/databricks/thread-safe-durable-log-writer
 Databricks,Tic-tac-toe on any board size,Coding,Onsite coding,5,2026-10,members,https://justinterviewed.com/companies/databricks/tic-tac-toe-on-any-board-size
 Databricks,Design a team chat app,System design,System design,4,2026-10,members,https://justinterviewed.com/companies/databricks/design-a-team-chat-app
@@ -884,7 +884,7 @@ Google,Evaluate a string of nested function calls,Coding,Coding round,1,2026-11,
 Google,"Find a root that makes a graph a valid binary tree, then with colored layers",Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/google/find-a-root-that-makes-a-graph-a-valid-binary-tree-then-with-colored-layers
 Google,Longest subarray whose max and min stay within a limit,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/google/longest-subarray-whose-max-and-min-stay-within-a-limit
 Google,Manager onsite: a read-only system over billions of ids,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/google/manager-onsite-a-read-only-system-over-billions-of-ids
-Google,"Merge two sequences without repeats, keeping both orders",Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/google/merge-two-sequences-without-repeats-keeping-both-orders
+Google,"Merge two sequences without repeats, keeping both orders",Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/google/merge-two-sequences-without-repeats-keeping-both-orders
 Google,"ML design: score images as positive, negative or neutral",ML,,1,2026-11,members,https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral
 Google,Price in effect at each query time,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/google/price-in-effect-at-each-query-time
 Google,Security questions: cloud migration and an attacker's view,System design,,1,2026-11,members,https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view
@@ -1006,7 +1006,7 @@ LinkedIn,"AI coding: distance to the nearest fire station, then the cost",Coding
 LinkedIn,AI coding: train a model on a given dataset,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/linkedin/ai-coding-train-a-model-on-a-given-dataset
 LinkedIn,Design a scheduler for build and test jobs,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/linkedin/design-a-scheduler-for-build-and-test-jobs
 LinkedIn,Design who has to approve a pull request,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/linkedin/design-who-has-to-approve-a-pull-request
-LinkedIn,ML design: predict short-term and long-term churn,ML,ML design,1,2026-11,none,https://justinterviewed.com/companies/linkedin/ml-design-predict-short-term-and-long-term-churn
+LinkedIn,ML design: predict short-term and long-term churn,ML,ML design,1,2026-11,members,https://justinterviewed.com/companies/linkedin/ml-design-predict-short-term-and-long-term-churn
 LinkedIn,ML design: recommend videos to members,ML,ML design,1,2026-11,none,https://justinterviewed.com/companies/linkedin/ml-design-recommend-videos-to-members
 LinkedIn,ML fundamentals with probability and random processes,ML,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/linkedin/ml-fundamentals-with-probability-and-random-processes
 LinkedIn,Total years of work from overlapping jobs,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/linkedin/total-years-of-work-from-overlapping-jobs
@@ -1107,7 +1107,7 @@ DoorDash,AI coding: onboard a restaurant through five calls,Coding,AI-assisted c
 DoorDash,AI-assisted: build a training set from order data,ML,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/doordash/ai-assisted-build-a-training-set-from-order-data
 DoorDash,Assessment: least energy across a grid,Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/doordash/assessment-least-energy-across-a-grid
 DoorDash,Debug a restaurant order system,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/doordash/debug-a-restaurant-order-system
-DoorDash,"Project talk, then design a photo sharing site",System design,System design,1,2026-11,none,https://justinterviewed.com/companies/doordash/project-talk-then-design-a-photo-sharing-site
+DoorDash,"Project talk, then design a photo sharing site",System design,System design,1,2026-11,members,https://justinterviewed.com/companies/doordash/project-talk-then-design-a-photo-sharing-site
 DoorDash,Top orders to pack by earliest dasher arrival,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/doordash/top-orders-to-pack-by-earliest-dasher-arrival
 DoorDash,Data science screen: a schema case and reading AI-written code,Data science,AI-assisted coding,1,2026-10,members,https://justinterviewed.com/companies/doordash/data-science-screen-a-schema-case-and-reading-ai-written-code
 Jump Trading,Assessment: share storage capacity by lot and cost,Coding,Online assessment,1,2026-12,free,https://justinterviewed.com/companies/jumptrading/assessment-share-storage-capacity-by-lot-and-cost
@@ -1248,7 +1248,7 @@ BNSF,Design the source of truth for track status across terminals,System design,
 BNSF,"Onsite behavioral: the worst code you shipped, and lowering your standard",Behavioral,Behavioral,1,2026-12,members,https://justinterviewed.com/companies/bnsf/onsite-behavioral-the-worst-code-you-shipped-and-lowering-your-standard
 BNSF,"Virtual onsite: merge intervals, locomotive and car combinations, a train location service",Coding,Onsite,1,2026-12,none,https://justinterviewed.com/companies/bnsf/virtual-onsite-merge-intervals-locomotive-and-car-combinations-a-train-location-service
 BNSF,Where a new train goes in a sorted timetable,Coding,Onsite coding,1,2026-12,members,https://justinterviewed.com/companies/bnsf/where-a-new-train-goes-in-a-sorted-timetable
-BNSF,Design a real-time messaging app in fifteen minutes,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/bnsf/design-a-real-time-messaging-app-in-fifteen-minutes
+BNSF,Design a real-time messaging app in fifteen minutes,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/bnsf/design-a-real-time-messaging-app-in-fifteen-minutes
 BNSF,Review a code snippet out loud,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/bnsf/review-a-code-snippet-out-loud
 Coinbase,"Crypto purchases with buy, pause and resume",Coding,Coding round,1,2026-12,none,https://justinterviewed.com/companies/coinbase/crypto-purchases-with-buy-pause-and-resume
 Coinbase,Design the Explore page for crypto assets,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/coinbase/design-the-explore-page-for-crypto-assets
@@ -1341,7 +1341,7 @@ Squarepoint,Python generators and a custom filter,Coding,Coding round,1,2026-11,
 Squarepoint,Every currency pair rate from US dollar values,Coding,Phone screen,1,2026-10,members,https://justinterviewed.com/companies/squarepoint/every-currency-pair-rate-from-us-dollar-values
 Superhuman,Rebuild a tree from a dash-marked preorder string,Coding,Phone screen,2,2026-12,free,https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string
 Superhuman,Console key-value store with nested transactions,Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/superhuman/console-key-value-store-with-nested-transactions
-Superhuman,SQL: emails opened in a day and replied to in a week,SQL,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/superhuman/sql-emails-opened-in-a-day-and-replied-to-in-a-week
+Superhuman,SQL: emails opened in a day and replied to in a week,SQL,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/superhuman/sql-emails-opened-in-a-day-and-replied-to-in-a-week
 Tinder,"Sliding window rate limiter, then per user",Coding,Coding round,1,2026-12,free,https://justinterviewed.com/companies/tinder/sliding-window-rate-limiter-then-per-user
 Tubi,Front end: design a multi-account landing page,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/tubi/front-end-design-a-multi-account-landing-page
 Tubi,Front end: movies by genre from a CSV,Coding,Coding round,1,2026-12,free,https://justinterviewed.com/companies/tubi/front-end-movies-by-genre-from-a-csv
@@ -1458,7 +1458,7 @@ Decagon,Design a post-training system for both supervised fine-tuning and reinfo
 Decagon,Design a rule management system for AI agents,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/decagon/design-a-rule-management-system-for-ai-agents
 Decagon,Design retrieval that finds the relevant skills for a context,ML,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/decagon/design-retrieval-that-finds-the-relevant-skills-for-a-context
 Decagon,"Take-home: fine-tune a model on a supplied dataset, then present",ML,Take-home,1,2026-12,none,https://justinterviewed.com/companies/decagon/take-home-fine-tune-a-model-on-a-supplied-dataset-then-present
-Decagon,Count the outcomes of tic-tac-toe,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/decagon/count-the-outcomes-of-tic-tac-toe
+Decagon,Count the outcomes of tic-tac-toe,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/decagon/count-the-outcomes-of-tic-tac-toe
 Decagon,Design a web crawler for a second round,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/decagon/design-a-web-crawler-for-a-second-round
 eBay,"Onsite rounds: tree diameter, pair sums, hashtags, a URL shortener",Coding,Onsite,1,2026-12,none,https://justinterviewed.com/companies/ebay/onsite-rounds-tree-diameter-pair-sums-hashtags-a-url-shortener
 eBay,Validate an Ada integer literal,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/ebay/validate-an-ada-integer-literal
@@ -1484,8 +1484,8 @@ Walmart,"Splice one linked list into another, merge intervals, check a palindrom
 Hudson River Trading,Assessment: apply Reversi moves and count the pieces,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/hudsonrivertrading/assessment-apply-reversi-moves-and-count-the-pieces
 Hudson River Trading,Assessment: count integers below n whose base-4 form uses only 0 and 1,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/hudsonrivertrading/assessment-count-integers-below-n-whose-base-4-form-uses-only-0-and-1
 Hudson River Trading,Assessment: merge two rooted trees by key,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/hudsonrivertrading/assessment-merge-two-rooted-trees-by-key
-Hudson River Trading,Look up orders and batches in event files,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/hudsonrivertrading/look-up-orders-and-batches-in-event-files
-Hudson River Trading,"Resource limits talk, then format a number with commas",Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/hudsonrivertrading/resource-limits-talk-then-format-a-number-with-commas
+Hudson River Trading,Look up orders and batches in event files,Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/hudsonrivertrading/look-up-orders-and-batches-in-event-files
+Hudson River Trading,"Resource limits talk, then format a number with commas",Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/hudsonrivertrading/resource-limits-talk-then-format-a-number-with-commas
 Hudson River Trading,"Two regressions, a painted cube, and dice against coins",Data science,Technical interview,1,2026-11,members,https://justinterviewed.com/companies/hudsonrivertrading/two-regressions-a-painted-cube-and-dice-against-coins
 Akuna Capital,"Quant assessment: die probabilities, an expected stopping time, a moment-generating function, a limit",Data science,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/akunacapital/quant-assessment-die-probabilities-an-expected-stopping-time-a-moment-generating-function-a-limit
 Akuna Capital,"Second-round assessment: 100 light bulbs, 30 traders in two offices, a video question on testing a hypothesis",Data science,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/akunacapital/second-round-assessment-100-light-bulbs-30-traders-in-two-offices-a-video-question-on-testing-a-hypothesis
@@ -1631,7 +1631,7 @@ EY,"AI engineer interviews: agents, a case study and cloud",ML,,1,2026-11,none,h
 Scale AI,Task scheduler with deadlines and subtasks,Coding,Phone screen,1,2026-12,none,https://justinterviewed.com/companies/scaleai/task-scheduler-with-deadlines-and-subtasks
 Crusoe,Design a system that deploys virtual machines,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/crusoe/design-a-system-that-deploys-virtual-machines
 Crusoe,Design an inference system that scales itself,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/crusoe/design-an-inference-system-that-scales-itself
-Crusoe,"Inference fundamentals, then debug a latency spike",ML,,1,2026-11,none,https://justinterviewed.com/companies/crusoe/inference-fundamentals-then-debug-a-latency-spike
+Crusoe,"Inference fundamentals, then debug a latency spike",ML,,1,2026-11,members,https://justinterviewed.com/companies/crusoe/inference-fundamentals-then-debug-a-latency-spike
 Crusoe,Review Linux kernel code,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/crusoe/review-linux-kernel-code
 Crusoe,Write copy-from and copy-to buffer code,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/crusoe/write-copy-from-and-copy-to-buffer-code
 Docker,Hiring manager: your experience and a disagreement,Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/docker/hiring-manager-your-experience-and-a-disagreement
@@ -1648,12 +1648,12 @@ BMO,Design a coding assistant made of several agents,System design,System design
 Crunchyroll,"Courses students share, then the course at the halfway point",Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/crunchyroll/courses-students-share-then-the-course-at-the-halfway-point
 Xantium,"Streaming median, weighted price and average",Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/xantium/streaming-median-weighted-price-and-average
 Etched,Weighted random pick in constant time,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/etched/weighted-random-pick-in-constant-time
-SpaceX,Plan satellite beams to ground users,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/spacex/plan-satellite-beams-to-ground-users
-Chronosphere,"Alert engine, then a limit on repeated notifications",Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/chronosphere/alert-engine-then-a-limit-on-repeated-notifications
+SpaceX,Plan satellite beams to ground users,Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/spacex/plan-satellite-beams-to-ground-users
+Chronosphere,"Alert engine, then a limit on repeated notifications",Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/chronosphere/alert-engine-then-a-limit-on-repeated-notifications
 Gimlet Labs,Design a system that serves model inference,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/gimletlabs/design-a-system-that-serves-model-inference
 Gimlet Labs,Performance modeling: count the operations and the bytes,ML,Onsite,1,2026-11,none,https://justinterviewed.com/companies/gimletlabs/performance-modeling-count-the-operations-and-the-bytes
 Gimlet Labs,Show utilization over time from two misaligned series,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/gimletlabs/show-utilization-over-time-from-two-misaligned-series
-Hotplate,Build anything from a folder of chat logs,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/hotplate/build-anything-from-a-folder-of-chat-logs
+Hotplate,Build anything from a folder of chat logs,Coding,AI-assisted coding,1,2026-11,members,https://justinterviewed.com/companies/hotplate/build-anything-from-a-folder-of-chat-logs
 Verition,"Covariance, PCA and trading signal questions",Data science,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/verition/covariance-pca-and-trading-signal-questions
 InterSystems,"Technical talk: your resume, one technical question, and a problem to break down",Behavioral,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/intersystems/technical-talk-your-resume-one-technical-question-and-a-problem-to-break-down
 StubHub,Assessment: steer a jumping character through pipes,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/stubhub/assessment-steer-a-jumping-character-through-pipes
