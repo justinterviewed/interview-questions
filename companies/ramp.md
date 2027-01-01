@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Front end: a one-day calendar with create, edit and delete](https://justinterviewed.com/companies/ramp/front-end-a-one-day-calendar-with-create-edit-and-delete?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
+| [Front end: a one-day calendar with create, edit and delete](https://justinterviewed.com/companies/ramp/front-end-a-one-day-calendar-with-create-edit-and-delete?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 
 [All companies](../README.md)
