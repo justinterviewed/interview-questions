@@ -5,7 +5,7 @@
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Recover letter order from sorted words](https://justinterviewed.com/companies/bytedance/recover-letter-order-from-sorted-words?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 3 | 2026-12 | Members |
-| [Assessment: equal latency to every leaf of a server tree](https://justinterviewed.com/companies/bytedance/assessment-equal-latency-to-every-leaf-of-a-server-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 |  |
+| [Assessment: equal latency to every leaf of a server tree](https://justinterviewed.com/companies/bytedance/assessment-equal-latency-to-every-leaf-of-a-server-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-12 | Members |
 | [Binary search in a rotated sorted array](https://justinterviewed.com/companies/bytedance/binary-search-in-a-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Build a hash map from scratch](https://justinterviewed.com/companies/bytedance/build-a-hash-map-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Contrastive image-text loss in pseudocode](https://justinterviewed.com/companies/bytedance/contrastive-image-text-loss-in-pseudocode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Coding round | 1 | 2026-12 | Members |

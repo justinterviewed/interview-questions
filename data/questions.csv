@@ -682,7 +682,7 @@ Roblox,Design a payment hold that releases later,System design,System design,1,2
 Roblox,Design a shared to-do list,System design,System design,1,2025-05,none,https://justinterviewed.com/companies/roblox/design-a-shared-to-do-list
 Roblox,Design a wallet for transfers between accounts,System design,System design,1,2025-03,members,https://justinterviewed.com/companies/roblox/design-a-wallet-for-transfers-between-accounts
 ByteDance,Recover letter order from sorted words,Coding,Coding round,3,2026-12,members,https://justinterviewed.com/companies/bytedance/recover-letter-order-from-sorted-words
-ByteDance,Assessment: equal latency to every leaf of a server tree,Coding,Online assessment,1,2026-12,none,https://justinterviewed.com/companies/bytedance/assessment-equal-latency-to-every-leaf-of-a-server-tree
+ByteDance,Assessment: equal latency to every leaf of a server tree,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/bytedance/assessment-equal-latency-to-every-leaf-of-a-server-tree
 ByteDance,Binary search in a rotated sorted array,Coding,Onsite coding,1,2026-12,members,https://justinterviewed.com/companies/bytedance/binary-search-in-a-rotated-sorted-array
 ByteDance,Build a hash map from scratch,Coding,,1,2026-12,members,https://justinterviewed.com/companies/bytedance/build-a-hash-map-from-scratch
 ByteDance,Contrastive image-text loss in pseudocode,ML,Coding round,1,2026-12,members,https://justinterviewed.com/companies/bytedance/contrastive-image-text-loss-in-pseudocode
@@ -1005,10 +1005,10 @@ LinkedIn,"Staff phone screen: behavioral, then a constant-time random set",Codin
 LinkedIn,Tallest stack of blocks that can bear the load,Coding,Onsite coding,1,2026-12,members,https://justinterviewed.com/companies/linkedin/tallest-stack-of-blocks-that-can-bear-the-load
 LinkedIn,"Weighted sum of a nested list, deepest counts least",Coding,Phone screen,1,2026-12,members,https://justinterviewed.com/companies/linkedin/weighted-sum-of-a-nested-list-deepest-counts-least
 LinkedIn,"A mouse finds its way through a maze, with jumps",Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/linkedin/a-mouse-finds-its-way-through-a-maze-with-jumps
-LinkedIn,"AI coding: distance to the nearest fire station, then the cost",Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/linkedin/ai-coding-distance-to-the-nearest-fire-station-then-the-cost
+LinkedIn,"AI coding: distance to the nearest fire station, then the cost",Coding,AI-assisted coding,1,2026-11,members,https://justinterviewed.com/companies/linkedin/ai-coding-distance-to-the-nearest-fire-station-then-the-cost
 LinkedIn,AI coding: train a model on a given dataset,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/linkedin/ai-coding-train-a-model-on-a-given-dataset
-LinkedIn,Design a scheduler for build and test jobs,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/linkedin/design-a-scheduler-for-build-and-test-jobs
-LinkedIn,Design who has to approve a pull request,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/linkedin/design-who-has-to-approve-a-pull-request
+LinkedIn,Design a scheduler for build and test jobs,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/linkedin/design-a-scheduler-for-build-and-test-jobs
+LinkedIn,Design who has to approve a pull request,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/linkedin/design-who-has-to-approve-a-pull-request
 LinkedIn,ML design: predict short-term and long-term churn,ML,ML design,1,2026-11,members,https://justinterviewed.com/companies/linkedin/ml-design-predict-short-term-and-long-term-churn
 LinkedIn,ML design: recommend videos to members,ML,ML design,1,2026-11,none,https://justinterviewed.com/companies/linkedin/ml-design-recommend-videos-to-members
 LinkedIn,ML fundamentals with probability and random processes,ML,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/linkedin/ml-fundamentals-with-probability-and-random-processes
@@ -1267,7 +1267,7 @@ Figma,"Validate brackets, then parse a nested list",Coding,Phone screen,3,2026-1
 Figma,Hiring manager behavioral: feedback and goals,Behavioral,Behavioral,2,2026-12,free,https://justinterviewed.com/companies/figma/hiring-manager-behavioral-feedback-and-goals
 Figma,"AI coding: explain a snapshot retrieval site, fix a bug, fix a bottleneck",Coding,AI-assisted coding,1,2026-12,none,https://justinterviewed.com/companies/figma/ai-coding-explain-a-snapshot-retrieval-site-fix-a-bug-fix-a-bottleneck
 Figma,Sort documents on a 2D plane,Coding,Onsite coding; Phone screen,2,2026-11,none,https://justinterviewed.com/companies/figma/sort-documents-on-a-2d-plane
-Figma,"Graph: can you get there, and is there another way?",Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/figma/graph-can-you-get-there-and-is-there-another-way
+Figma,"Graph: can you get there, and is there another way?",Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/figma/graph-can-you-get-there-and-is-there-another-way
 Figma,Design an evaluation platform for AI agents,System design,System design,1,2026-10,members,https://justinterviewed.com/companies/figma/design-an-evaluation-platform-for-ai-agents
 IBM,Fix three faults in a show ticketing system,Coding,Online assessment,2,2026-12,members,https://justinterviewed.com/companies/ibm/fix-three-faults-in-a-show-ticketing-system
 IBM,Assessment: count tree nodes whose distances to three nodes form a Pythagorean triple,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/ibm/assessment-count-tree-nodes-whose-distances-to-three-nodes-form-a-pythagorean-triple
@@ -1593,7 +1593,7 @@ Datadog,AI coding: extend a trace pipeline repository,Coding,AI-assisted coding,
 Datadog,AI coding: read and write through a data warehouse API,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/datadog/ai-coding-read-and-write-through-a-data-warehouse-api
 Datadog,Log query processor,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/datadog/log-query-processor
 DRW,Assessment: six probability questions in 45 minutes,Data science,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/drw/assessment-six-probability-questions-in-45-minutes
-DRW,C++ and Linux for low latency,Coding,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/drw/c-and-linux-for-low-latency
+DRW,C++ and Linux for low latency,Coding,Technical interview,1,2026-11,members,https://justinterviewed.com/companies/drw/c-and-linux-for-low-latency
 DRW,Count baskets priced at most X while product prices change,Coding,,1,2026-08,members,https://justinterviewed.com/companies/drw/count-baskets-priced-at-most-x-while-product-prices-change
 DRW,K-th largest subarray sum,Coding,,1,2026-08,members,https://justinterviewed.com/companies/drw/k-th-largest-subarray-sum
 DRW,"Merge sort by hand, then a decorator that changes the input",Coding,,1,2026-08,members,https://justinterviewed.com/companies/drw/merge-sort-by-hand-then-a-decorator-that-changes-the-input
@@ -1671,15 +1671,15 @@ Gimlet Labs,Show utilization over time from two misaligned series,Coding,Onsite 
 Hotplate,Build anything from a folder of chat logs,Coding,AI-assisted coding,1,2026-11,members,https://justinterviewed.com/companies/hotplate/build-anything-from-a-folder-of-chat-logs
 Verition,"Covariance, PCA and trading signal questions",Data science,Technical interview,1,2026-11,members,https://justinterviewed.com/companies/verition/covariance-pca-and-trading-signal-questions
 InterSystems,"Technical talk: your resume, one technical question, and a problem to break down",Behavioral,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/intersystems/technical-talk-your-resume-one-technical-question-and-a-problem-to-break-down
-StubHub,Assessment: steer a jumping character through pipes,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/stubhub/assessment-steer-a-jumping-character-through-pipes
-Quora,Assessment: bouncing diagonals and the brightest coordinate,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/quora/assessment-bouncing-diagonals-and-the-brightest-coordinate
-Quora,Count meetings running at a given time,Coding,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/quora/count-meetings-running-at-a-given-time
-Quora,"The nth binary string, shortest first",Coding,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/quora/the-nth-binary-string-shortest-first
-Palantir,Find where the query's words appear at most k apart,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/palantir/find-where-the-query-s-words-appear-at-most-k-apart
+StubHub,Assessment: steer a jumping character through pipes,Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/stubhub/assessment-steer-a-jumping-character-through-pipes
+Quora,Assessment: bouncing diagonals and the brightest coordinate,Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/quora/assessment-bouncing-diagonals-and-the-brightest-coordinate
+Quora,Count meetings running at a given time,Coding,Technical interview,1,2026-11,members,https://justinterviewed.com/companies/quora/count-meetings-running-at-a-given-time
+Quora,"The nth binary string, shortest first",Coding,Technical interview,1,2026-11,members,https://justinterviewed.com/companies/quora/the-nth-binary-string-shortest-first
+Palantir,Find where the query's words appear at most k apart,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/palantir/find-where-the-query-s-words-appear-at-most-k-apart
 Optum,"Applied scientist: post-training, debugging PyTorch code and deep learning basics",ML,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/optum/applied-scientist-post-training-debugging-pytorch-code-and-deep-learning-basics
 Powertown,First talk: why a young startup,Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/powertown/first-talk-why-a-young-startup
-Powertown,"Project deep dive: decisions, 100 times the load, AI tools and failures",Behavioral,Project deep dive,1,2026-11,none,https://justinterviewed.com/companies/powertown/project-deep-dive-decisions-100-times-the-load-ai-tools-and-failures
-ElevenLabs,How much of the planned text has the agent spoken?,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/elevenlabs/how-much-of-the-planned-text-has-the-agent-spoken
+Powertown,"Project deep dive: decisions, 100 times the load, AI tools and failures",Behavioral,Project deep dive,1,2026-11,members,https://justinterviewed.com/companies/powertown/project-deep-dive-decisions-100-times-the-load-ai-tools-and-failures
+ElevenLabs,How much of the planned text has the agent spoken?,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/elevenlabs/how-much-of-the-planned-text-has-the-agent-spoken
 ElevenLabs,Product breakdown: a voice chat for a shoe shop's website,Product,Onsite,1,2026-11,none,https://justinterviewed.com/companies/elevenlabs/product-breakdown-a-voice-chat-for-a-shoe-shop-s-website
 Hinge,Design a pipeline for two real-time data sources,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/hinge/design-a-pipeline-for-two-real-time-data-sources
 Hinge,"Hiring manager: influence without authority, and feedback",Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/hinge/hiring-manager-influence-without-authority-and-feedback
