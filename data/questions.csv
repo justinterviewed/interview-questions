@@ -886,7 +886,7 @@ Google,Count adjacent substrings with the same letter set,Coding,Onsite coding,1
 Google,Count tree nodes matched by a pair from both subtrees,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/google/count-tree-nodes-matched-by-a-pair-from-both-subtrees
 Google,Cross a letter grid by jumping between matching letters,Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/google/cross-a-letter-grid-by-jumping-between-matching-letters
 Google,Design a chain restaurant site with seasonal menus,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/google/design-a-chain-restaurant-site-with-seasonal-menus
-Google,Design a daily report of the slowest queries,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/google/design-a-daily-report-of-the-slowest-queries
+Google,Design a daily report of the slowest queries,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/google/design-a-daily-report-of-the-slowest-queries
 Google,Design an agent that handles returns,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/google/design-an-agent-that-handles-returns
 Google,Evaluate a string of nested function calls,Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/google/evaluate-a-string-of-nested-function-calls
 Google,"Find a root that makes a graph a valid binary tree, then with colored layers",Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/google/find-a-root-that-makes-a-graph-a-valid-binary-tree-then-with-colored-layers
@@ -895,9 +895,9 @@ Google,Manager onsite: a read-only system over billions of ids,System design,Sys
 Google,"Merge two sequences without repeats, keeping both orders",Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/google/merge-two-sequences-without-repeats-keeping-both-orders
 Google,"ML design: score images as positive, negative or neutral",ML,,1,2026-11,members,https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral
 Google,Price in effect at each query time,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/google/price-in-effect-at-each-query-time
-Google,Replace marked keys in a text with their values,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/google/replace-marked-keys-in-a-text-with-their-values
+Google,Replace marked keys in a text with their values,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/google/replace-marked-keys-in-a-text-with-their-values
 Google,Security questions: cloud migration and an attacker's view,System design,,1,2026-11,members,https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view
-Google,Solution design: one of your own designs in depth,Behavioral,Project deep dive,1,2026-11,none,https://justinterviewed.com/companies/google/solution-design-one-of-your-own-designs-in-depth
+Google,Solution design: one of your own designs in depth,Behavioral,Project deep dive,1,2026-11,members,https://justinterviewed.com/companies/google/solution-design-one-of-your-own-designs-in-depth
 Google,Words a swipe across a keyboard could mean,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/google/words-a-swipe-across-a-keyboard-could-mean
 Google,X hiring manager: a data system you are proud of,Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/google/x-hiring-manager-a-data-system-you-are-proud-of
 Google,"X: plot unknown 2D arrays, then clean the data",Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/google/x-plot-unknown-2d-arrays-then-clean-the-data
@@ -1320,7 +1320,7 @@ Nubank,AI coding in an existing codebase,Coding,AI-assisted coding,1,2026-12,non
 Nubank,"Assessment: recipe store with ratings, top k by average and best recipe for ingredients",Coding,Online assessment,1,2026-12,none,https://justinterviewed.com/companies/nubank/assessment-recipe-store-with-ratings-top-k-by-average-and-best-recipe-for-ingredients
 Nubank,Engineering manager behavioral and a culture call,Behavioral,Behavioral,1,2026-12,none,https://justinterviewed.com/companies/nubank/engineering-manager-behavioral-and-a-culture-call
 Nubank,Experience round: projects and the team's domain,Behavioral,,1,2026-12,none,https://justinterviewed.com/companies/nubank/experience-round-projects-and-the-team-s-domain
-Nubank,Design a live ranking of the top customers by purchases,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/nubank/design-a-live-ranking-of-the-top-customers-by-purchases
+Nubank,Design a live ranking of the top customers by purchases,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/nubank/design-a-live-ranking-of-the-top-customers-by-purchases
 OnePay,Extend a chat room into a messaging app,System design,System design,1,2026-12,free,https://justinterviewed.com/companies/onepay/extend-a-chat-room-into-a-messaging-app
 OSTTRA,Redesign a store's database that fails under load,System design,System design,1,2026-12,free,https://justinterviewed.com/companies/osttra/redesign-a-store-s-database-that-fails-under-load
 OuterSignal,ML engineer first round: background and stack,Behavioral,,1,2026-12,free,https://justinterviewed.com/companies/outersignal/ml-engineer-first-round-background-and-stack
@@ -1378,7 +1378,7 @@ Tinder,"Sliding window rate limiter, then per user",Coding,Coding round,1,2026-1
 Tubi,Front end: design a multi-account landing page,System design,System design,1,2026-12,members,https://justinterviewed.com/companies/tubi/front-end-design-a-multi-account-landing-page
 Tubi,Front end: movies by genre from a CSV,Coding,Coding round,1,2026-12,free,https://justinterviewed.com/companies/tubi/front-end-movies-by-genre-from-a-csv
 Tubi,Front end: on-screen keyboard driven like a TV remote,Coding,Coding round,1,2026-12,members,https://justinterviewed.com/companies/tubi/front-end-on-screen-keyboard-driven-like-a-tv-remote
-Tubi,Cache hit rate per video from a log file,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/tubi/cache-hit-rate-per-video-from-a-log-file
+Tubi,Cache hit rate per video from a log file,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/tubi/cache-hit-rate-per-video-from-a-log-file
 Tubi,Design the back end of a streaming home page,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/tubi/design-the-back-end-of-a-streaming-home-page
 Tubi,Top movies by views from a CSV behind a URL,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/tubi/top-movies-by-views-from-a-csv-behind-a-url
 Upstart,"Applied scientist first round: mean and variance of 2X + 7, and the distribution of heads",Data science,Phone screen,2,2026-12,none,https://justinterviewed.com/companies/upstart/applied-scientist-first-round-mean-and-variance-of-2x-7-and-the-distribution-of-heads
@@ -1519,8 +1519,8 @@ Patreon,"Intern hiring manager round: resume, proudest project, a recent technic
 Patreon,Staff screen: the browser history problem recast as a document,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/patreon/staff-screen-the-browser-history-problem-recast-as-a-document
 Walmart,"Assessment: delete and earn, then fix a Spring Boot project's configuration with AI",Coding,Online assessment,1,2026-12,none,https://justinterviewed.com/companies/walmart/assessment-delete-and-earn-then-fix-a-spring-boot-project-s-configuration-with-ai
 Walmart,"Virtual onsite and onsite: letter subsets, merge k sorted lists in 5 MB, edits to a ranking",Coding,Onsite,1,2026-12,none,https://justinterviewed.com/companies/walmart/virtual-onsite-and-onsite-letter-subsets-merge-k-sorted-lists-in-5-mb-edits-to-a-ranking
-Walmart,"Assessment: fix Spring Boot profiles, then a React watchlist",Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/walmart/assessment-fix-spring-boot-profiles-then-a-react-watchlist
-Walmart,Assessment: shortest stretch with enough different subjects,Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/walmart/assessment-shortest-stretch-with-enough-different-subjects
+Walmart,"Assessment: fix Spring Boot profiles, then a React watchlist",Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/walmart/assessment-fix-spring-boot-profiles-then-a-react-watchlist
+Walmart,Assessment: shortest stretch with enough different subjects,Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/walmart/assessment-shortest-stretch-with-enough-different-subjects
 Walmart,"Manager: a messaging system in depth, problems solved and conflicts",Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/walmart/manager-a-messaging-system-in-depth-problems-solved-and-conflicts
 Walmart,"Splice one linked list into another, merge intervals, check a palindrome",Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/walmart/splice-one-linked-list-into-another-merge-intervals-check-a-palindrome
 Hudson River Trading,Assessment: apply Reversi moves and count the pieces,Coding,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/hudsonrivertrading/assessment-apply-reversi-moves-and-count-the-pieces
@@ -1532,7 +1532,7 @@ Hudson River Trading,"Two regressions, a painted cube, and dice against coins",D
 Akuna Capital,"Quant assessment: die probabilities, an expected stopping time, a moment-generating function, a limit",Data science,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/akunacapital/quant-assessment-die-probabilities-an-expected-stopping-time-a-moment-generating-function-a-limit
 Akuna Capital,"Second-round assessment: 100 light bulbs, 30 traders in two offices, a video question on testing a hypothesis",Data science,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/akunacapital/second-round-assessment-100-light-bulbs-30-traders-in-two-offices-a-video-question-on-testing-a-hypothesis
 Akuna Capital,"Assessment: failing servers, a city network and a low-power path",Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/akunacapital/assessment-failing-servers-a-city-network-and-a-low-power-path
-Akuna Capital,Take-home: match buy and sell orders,Coding,Take-home,1,2026-11,none,https://justinterviewed.com/companies/akunacapital/take-home-match-buy-and-sell-orders
+Akuna Capital,Take-home: match buy and sell orders,Coding,Take-home,1,2026-11,members,https://justinterviewed.com/companies/akunacapital/take-home-match-buy-and-sell-orders
 Old Mission,Quant trader assessment: ten probability and expected value questions,Data science,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/oldmission/quant-trader-assessment-ten-probability-and-expected-value-questions
 Maven Securities,"Graduate trader assessment: 17 counting, probability and logic questions in 30 minutes",Data science,Online assessment,1,2026-12,members,https://justinterviewed.com/companies/mavensecurities/graduate-trader-assessment-17-counting-probability-and-logic-questions-in-30-minutes
 Optiver,Quant research assessment: 17 probability and expectation questions,Data science,Online assessment,2,2026-12,members,https://justinterviewed.com/companies/optiver/quant-research-assessment-17-probability-and-expectation-questions
@@ -1651,7 +1651,7 @@ Ramp,Crawl a maze served over HTTP to its exit,Coding,Technical screen,0,,member
 Workday,Design a very reliable ticket confirmation system,System design,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/workday/design-a-very-reliable-ticket-confirmation-system
 Workday,"Design ChatGPT, mainly the streaming of replies",System design,System design,1,2026-11,members,https://justinterviewed.com/companies/workday/design-chatgpt-mainly-the-streaming-of-replies
 Workday,Fix eight failing tests in a large codebase,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/workday/fix-eight-failing-tests-in-a-large-codebase
-Workday,"Hiring manager: projects, a failure, what happens behind a URL, and grouping anagrams",Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/workday/hiring-manager-projects-a-failure-what-happens-behind-a-url-and-grouping-anagrams
+Workday,"Hiring manager: projects, a failure, what happens behind a URL, and grouping anagrams",Behavioral,Behavioral,1,2026-11,members,https://justinterviewed.com/companies/workday/hiring-manager-projects-a-failure-what-happens-behind-a-url-and-grouping-anagrams
 Workday,Product manager round: from requirement to release,Behavioral,Onsite,1,2026-11,members,https://justinterviewed.com/companies/workday/product-manager-round-from-requirement-to-release
 Cerebras,"Croaking frogs, then a hit counter for a cache",Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/cerebras/croaking-frogs-then-a-hit-counter-for-a-cache
 Inception Labs,Expected calibration error on sharded data,ML,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/inceptionlabs/expected-calibration-error-on-sharded-data
@@ -1720,9 +1720,9 @@ Powertown,First talk: why a young startup,Behavioral,Behavioral,1,2026-11,none,h
 Powertown,"Project deep dive: decisions, 100 times the load, AI tools and failures",Behavioral,Project deep dive,1,2026-11,members,https://justinterviewed.com/companies/powertown/project-deep-dive-decisions-100-times-the-load-ai-tools-and-failures
 ElevenLabs,How much of the planned text has the agent spoken?,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/elevenlabs/how-much-of-the-planned-text-has-the-agent-spoken
 ElevenLabs,Product breakdown: a voice chat for a shoe shop's website,Product,Onsite,1,2026-11,none,https://justinterviewed.com/companies/elevenlabs/product-breakdown-a-voice-chat-for-a-shoe-shop-s-website
-Hinge,Design a pipeline for two real-time data sources,System design,System design,1,2026-11,none,https://justinterviewed.com/companies/hinge/design-a-pipeline-for-two-real-time-data-sources
-Hinge,"Hiring manager: influence without authority, and feedback",Behavioral,Behavioral,1,2026-11,none,https://justinterviewed.com/companies/hinge/hiring-manager-influence-without-authority-and-feedback
-Hinge,"Model course sales for a chain of sports venues, then write the SQL",SQL,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/hinge/model-course-sales-for-a-chain-of-sports-venues-then-write-the-sql
+Hinge,Design a pipeline for two real-time data sources,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/hinge/design-a-pipeline-for-two-real-time-data-sources
+Hinge,"Hiring manager: influence without authority, and feedback",Behavioral,Behavioral,1,2026-11,members,https://justinterviewed.com/companies/hinge/hiring-manager-influence-without-authority-and-feedback
+Hinge,"Model course sales for a chain of sports venues, then write the SQL",SQL,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/hinge/model-course-sales-for-a-chain-of-sports-venues-then-write-the-sql
 Ant Financial,Resume talk: stream processing and reading financial statements with AI,Behavioral,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/antfinancial/resume-talk-stream-processing-and-reading-financial-statements-with-ai
 HSBC,"AI project talk: sub-agent prompts, streaming and Kubernetes settings",Behavioral,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/hsbc/ai-project-talk-sub-agent-prompts-streaming-and-kubernetes-settings
 TabaPay,"Assessment: words you can build from given letters, and transactions",Coding,Online assessment,1,2026-11,none,https://justinterviewed.com/companies/tabapay/assessment-words-you-can-build-from-given-letters-and-transactions
