@@ -1,6 +1,6 @@
 # Affirm interview questions
 
-6 questions candidates reported at Affirm, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/affirm?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+7 questions candidates reported at Affirm, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/affirm?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -10,5 +10,6 @@
 | [AI coding: fix badges and add course progress](https://justinterviewed.com/companies/affirm/ai-coding-fix-badges-and-add-course-progress?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 | Members |
 | [Design a typeahead server](https://justinterviewed.com/companies/affirm/design-a-typeahead-server?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Hiring manager round: complex project, best and worst feedback, databases](https://justinterviewed.com/companies/affirm/hiring-manager-round-complex-project-best-and-worst-feedback-databases?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 | Members |
+| [Underwriting states, then fraud that spreads](https://justinterviewed.com/companies/affirm/underwriting-states-then-fraud-that-spreads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 
 [All companies](../README.md)

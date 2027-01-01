@@ -1,6 +1,6 @@
 # LinkedIn interview questions
 
-27 questions candidates reported at LinkedIn, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/linkedin?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+31 questions candidates reported at LinkedIn, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/linkedin?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -25,7 +25,11 @@
 | [Staff phone screen: behavioral, then a constant-time random set](https://justinterviewed.com/companies/linkedin/staff-phone-screen-behavioral-then-a-constant-time-random-set?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Tallest stack of blocks that can bear the load](https://justinterviewed.com/companies/linkedin/tallest-stack-of-blocks-that-can-bear-the-load?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Weighted sum of a nested list, deepest counts least](https://justinterviewed.com/companies/linkedin/weighted-sum-of-a-nested-list-deepest-counts-least?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
+| [A mouse finds its way through a maze, with jumps](https://justinterviewed.com/companies/linkedin/a-mouse-finds-its-way-through-a-maze-with-jumps?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
+| [AI coding: train a model on a given dataset](https://justinterviewed.com/companies/linkedin/ai-coding-train-a-model-on-a-given-dataset?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 |  |
 | [ML design: predict short-term and long-term churn](https://justinterviewed.com/companies/linkedin/ml-design-predict-short-term-and-long-term-churn?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 |  |
+| [ML design: recommend videos to members](https://justinterviewed.com/companies/linkedin/ml-design-recommend-videos-to-members?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 |  |
+| [ML fundamentals with probability and random processes](https://justinterviewed.com/companies/linkedin/ml-fundamentals-with-probability-and-random-processes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite coding | 1 | 2026-11 |  |
 | [Total years of work from overlapping jobs](https://justinterviewed.com/companies/linkedin/total-years-of-work-from-overlapping-jobs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Merge two sorted lists, then ML concepts](https://justinterviewed.com/companies/linkedin/merge-two-sorted-lists-then-ml-concepts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-09 |  |
 | [ML design: a recommendation system](https://justinterviewed.com/companies/linkedin/ml-design-a-recommendation-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-09 |  |

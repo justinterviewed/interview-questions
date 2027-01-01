@@ -1,6 +1,6 @@
 # Amazon interview questions
 
-63 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+66 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -38,10 +38,13 @@
 | [Object design for a pizza price calculator](https://justinterviewed.com/companies/amazon/object-design-for-a-pizza-price-calculator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-11 | Members |
 | [AI-assisted assessment: fix notifications in a movie app](https://justinterviewed.com/companies/amazon/ai-assisted-assessment-fix-notifications-in-a-movie-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Assessment: build the largest identifier from a key](https://justinterviewed.com/companies/amazon/assessment-build-the-largest-identifier-from-a-key?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
+| [Assessment: first unique character and two sum](https://justinterviewed.com/companies/amazon/assessment-first-unique-character-and-two-sum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
 | [Assessment: fix recurring payments in a Django wallet project](https://justinterviewed.com/companies/amazon/assessment-fix-recurring-payments-in-a-django-wallet-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Assessment: merge two commit strings with the fewest priority conflicts](https://justinterviewed.com/companies/amazon/assessment-merge-two-commit-strings-with-the-fewest-priority-conflicts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Assessment: work simulation on traffic camera messages](https://justinterviewed.com/companies/amazon/assessment-work-simulation-on-traffic-camera-messages?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | Online assessment | 1 | 2026-11 | Members |
 | [Circular primes below one million](https://justinterviewed.com/companies/amazon/circular-primes-below-one-million?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
+| [Compare ways to train a language model after pretraining](https://justinterviewed.com/companies/amazon/compare-ways-to-train-a-language-model-after-pretraining?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 |  |
+| [Count neighboring symbol pairs across a vocabulary](https://justinterviewed.com/companies/amazon/count-neighboring-symbol-pairs-across-a-vocabulary?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Design a refund processing workflow](https://justinterviewed.com/companies/amazon/design-a-refund-processing-workflow?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design a video service with several quality levels](https://justinterviewed.com/companies/amazon/design-a-video-service-with-several-quality-levels?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design ad click aggregation, focused on the analytics store](https://justinterviewed.com/companies/amazon/design-ad-click-aggregation-focused-on-the-analytics-store?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |

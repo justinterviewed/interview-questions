@@ -1,10 +1,10 @@
 # ByteDance interview questions
 
-46 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+48 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Recover letter order from sorted words](https://justinterviewed.com/companies/bytedance/recover-letter-order-from-sorted-words?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 2 | 2026-12 | Members |
+| [Recover letter order from sorted words](https://justinterviewed.com/companies/bytedance/recover-letter-order-from-sorted-words?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 3 | 2026-12 | Members |
 | [Binary search in a rotated sorted array](https://justinterviewed.com/companies/bytedance/binary-search-in-a-rotated-sorted-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Build a hash map from scratch](https://justinterviewed.com/companies/bytedance/build-a-hash-map-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Contrastive image-text loss in pseudocode](https://justinterviewed.com/companies/bytedance/contrastive-image-text-loss-in-pseudocode?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Coding round | 1 | 2026-12 | Members |
@@ -32,10 +32,12 @@
 | [Write loss functions and attention by hand](https://justinterviewed.com/companies/bytedance/write-loss-functions-and-attention-by-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-12 | Members |
 | [Can every course be finished given prerequisites](https://justinterviewed.com/companies/bytedance/can-every-course-be-finished-given-prerequisites?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 | Members |
 | [Count ways to place n non-attacking queens](https://justinterviewed.com/companies/bytedance/count-ways-to-place-n-non-attacking-queens?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
+| [Course order, then metrics for very uneven classes](https://justinterviewed.com/companies/bytedance/course-order-then-metrics-for-very-uneven-classes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Design the reward for a given training pipeline](https://justinterviewed.com/companies/bytedance/design-the-reward-for-a-given-training-pipeline?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Technical interview | 1 | 2026-11 |  |
 | [Fewest operations to make two arrays similar](https://justinterviewed.com/companies/bytedance/fewest-operations-to-make-two-arrays-similar?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Largest rectangle problem named by number](https://justinterviewed.com/companies/bytedance/largest-rectangle-problem-named-by-number?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 | Members |
 | [Polymorphism in C, constant-time storage and tree path sums](https://justinterviewed.com/companies/bytedance/polymorphism-in-c-constant-time-storage-and-tree-path-sums?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
+| [Research talk: two papers and an area of your choice](https://justinterviewed.com/companies/bytedance/research-talk-two-papers-and-an-area-of-your-choice?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Technical interview | 1 | 2026-11 |  |
 | [Resume in depth, then longest increasing subsequence](https://justinterviewed.com/companies/bytedance/resume-in-depth-then-longest-increasing-subsequence?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Retrieval questions for a search team](https://justinterviewed.com/companies/bytedance/retrieval-questions-for-a-search-team?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 | Members |
 | [Reverse a linked list](https://justinterviewed.com/companies/bytedance/reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 | Members |

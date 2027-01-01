@@ -1,6 +1,6 @@
 # Google interview questions
 
-50 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+52 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -25,6 +25,7 @@
 | [Apply range updates with a difference array](https://justinterviewed.com/companies/google/apply-range-updates-with-a-difference-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Assign people to apartments by roommate preference](https://justinterviewed.com/companies/google/assign-people-to-apartments-by-roommate-preference?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Best days to buy and sell a stock](https://justinterviewed.com/companies/google/best-days-to-buy-and-sell-a-stock?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
+| [Can you fly there in time, then the least waiting](https://justinterviewed.com/companies/google/can-you-fly-there-in-time-then-the-least-waiting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Count adjacent substrings with the same letter set](https://justinterviewed.com/companies/google/count-adjacent-substrings-with-the-same-letter-set?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Cross a letter grid by jumping between matching letters](https://justinterviewed.com/companies/google/cross-a-letter-grid-by-jumping-between-matching-letters?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Design a chain restaurant site with seasonal menus](https://justinterviewed.com/companies/google/design-a-chain-restaurant-site-with-seasonal-menus?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
@@ -33,6 +34,7 @@
 | [Find a root that makes a graph a valid binary tree, then with colored layers](https://justinterviewed.com/companies/google/find-a-root-that-makes-a-graph-a-valid-binary-tree-then-with-colored-layers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Longest subarray whose max and min stay within a limit](https://justinterviewed.com/companies/google/longest-subarray-whose-max-and-min-stay-within-a-limit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Manager onsite: a read-only system over billions of ids](https://justinterviewed.com/companies/google/manager-onsite-a-read-only-system-over-billions-of-ids?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
+| [Merge two sequences without repeats, keeping both orders](https://justinterviewed.com/companies/google/merge-two-sequences-without-repeats-keeping-both-orders?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [ML design: score images as positive, negative or neutral](https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 | Members |
 | [Price in effect at each query time](https://justinterviewed.com/companies/google/price-in-effect-at-each-query-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Security questions: cloud migration and an attacker's view](https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-11 | Members |
