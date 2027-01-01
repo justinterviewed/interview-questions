@@ -1,6 +1,6 @@
 # Meta interview questions
 
-50 questions candidates reported at Meta, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/meta?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+49 questions candidates reported at Meta, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/meta?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -53,6 +53,5 @@
 | [AI coding: paranoid echo](https://justinterviewed.com/companies/meta/ai-coding-paranoid-echo?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-05 |  |
 | [ML design: event recommendation](https://justinterviewed.com/companies/meta/ml-design-event-recommendation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-05 |  |
 | [ML design: short video ranking](https://justinterviewed.com/companies/meta/ml-design-short-video-ranking?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-05 |  |
-| [Print prioritized tasks, then with parent and child tasks](https://justinterviewed.com/companies/meta/print-prioritized-tasks-then-with-parent-and-child-tasks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 0 |  |  |
 
 [All companies](../README.md)

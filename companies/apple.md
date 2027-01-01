@@ -1,6 +1,6 @@
 # Apple interview questions
 
-86 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+87 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -26,6 +26,7 @@
 | [Agent design questions, then design ChatGPT](https://justinterviewed.com/companies/apple/agent-design-questions-then-design-chatgpt?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 | Members |
 | [Check a search tree whose values have unknown type](https://justinterviewed.com/companies/apple/check-a-search-tree-whose-values-have-unknown-type?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Design notifications for one maker's devices](https://justinterviewed.com/companies/apple/design-notifications-for-one-maker-s-devices?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
+| [Food rating system, with your own classes and tests](https://justinterviewed.com/companies/apple/food-rating-system-with-your-own-classes-and-tests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Least-recently-used cache, then least-frequently-used](https://justinterviewed.com/companies/apple/least-recently-used-cache-then-least-frequently-used?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Order tasks that depend on each other, after ML theory](https://justinterviewed.com/companies/apple/order-tasks-that-depend-on-each-other-after-ml-theory?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Phone screen: a multithreaded C++ class that runs a callback](https://justinterviewed.com/companies/apple/phone-screen-a-multithreaded-c-class-that-runs-a-callback?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |

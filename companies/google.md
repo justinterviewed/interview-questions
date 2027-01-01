@@ -1,6 +1,6 @@
 # Google interview questions
 
-53 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+56 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -30,6 +30,7 @@
 | [Count tree nodes matched by a pair from both subtrees](https://justinterviewed.com/companies/google/count-tree-nodes-matched-by-a-pair-from-both-subtrees?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Cross a letter grid by jumping between matching letters](https://justinterviewed.com/companies/google/cross-a-letter-grid-by-jumping-between-matching-letters?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Design a chain restaurant site with seasonal menus](https://justinterviewed.com/companies/google/design-a-chain-restaurant-site-with-seasonal-menus?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
+| [Design a daily report of the slowest queries](https://justinterviewed.com/companies/google/design-a-daily-report-of-the-slowest-queries?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design an agent that handles returns](https://justinterviewed.com/companies/google/design-an-agent-that-handles-returns?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Evaluate a string of nested function calls](https://justinterviewed.com/companies/google/evaluate-a-string-of-nested-function-calls?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Find a root that makes a graph a valid binary tree, then with colored layers](https://justinterviewed.com/companies/google/find-a-root-that-makes-a-graph-a-valid-binary-tree-then-with-colored-layers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
@@ -38,7 +39,9 @@
 | [Merge two sequences without repeats, keeping both orders](https://justinterviewed.com/companies/google/merge-two-sequences-without-repeats-keeping-both-orders?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [ML design: score images as positive, negative or neutral](https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 | Members |
 | [Price in effect at each query time](https://justinterviewed.com/companies/google/price-in-effect-at-each-query-time?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
+| [Replace marked keys in a text with their values](https://justinterviewed.com/companies/google/replace-marked-keys-in-a-text-with-their-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
 | [Security questions: cloud migration and an attacker's view](https://justinterviewed.com/companies/google/security-questions-cloud-migration-and-an-attacker-s-view?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-11 | Members |
+| [Solution design: one of your own designs in depth](https://justinterviewed.com/companies/google/solution-design-one-of-your-own-designs-in-depth?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Project deep dive | 1 | 2026-11 |  |
 | [Words a swipe across a keyboard could mean](https://justinterviewed.com/companies/google/words-a-swipe-across-a-keyboard-could-mean?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Convert currencies with rates that expire](https://justinterviewed.com/companies/google/convert-currencies-with-rates-that-expire?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 |  |
 | [Data science cases on experiment design](https://justinterviewed.com/companies/google/data-science-cases-on-experiment-design?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-10 | Members |
