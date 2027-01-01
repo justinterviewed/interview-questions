@@ -1,13 +1,15 @@
 # Snowflake interview questions
 
-51 questions candidates reported at Snowflake, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/snowflake?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+52 questions candidates reported at Snowflake, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/snowflake?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
 | [Shortest path, then design follow-ups](https://justinterviewed.com/companies/snowflake/shortest-path-then-design-follow-ups?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 |  |
 | [Nearest person and cake in a row](https://justinterviewed.com/companies/snowflake/nearest-person-and-cake-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 4 | 2026-11 | Members |
 | [Did the last move connect four?](https://justinterviewed.com/companies/snowflake/did-the-last-move-connect-four?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 3 | 2026-11 | Members |
+| [In-memory file system](https://justinterviewed.com/companies/snowflake/in-memory-file-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Coding round | 3 | 2026-11 | Members |
 | [Design a client logging library](https://justinterviewed.com/companies/snowflake/design-a-client-logging-library?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-11 | Members |
+| [Merge two binary trees](https://justinterviewed.com/companies/snowflake/merge-two-binary-trees?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Stack with constant-time minimum, then duplicates and thread safety](https://justinterviewed.com/companies/snowflake/stack-with-constant-time-minimum-then-duplicates-and-thread-safety?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Tree height after deleting nodes](https://justinterviewed.com/companies/snowflake/tree-height-after-deleting-nodes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 6 | 2026-10 | Free |
 | [Calculator driven by text commands](https://justinterviewed.com/companies/snowflake/calculator-driven-by-text-commands?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 5 | 2026-10 | Members |
@@ -24,7 +26,6 @@
 | [Design a job scheduler with cron, pause and resume](https://justinterviewed.com/companies/snowflake/design-a-job-scheduler-with-cron-pause-and-resume?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 3 | 2026-08 | Members |
 | [Rate limiter that reports dropped requests](https://justinterviewed.com/companies/snowflake/rate-limiter-that-reports-dropped-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Phone screen | 3 | 2026-08 | Members |
 | [Count events of a type in a time range](https://justinterviewed.com/companies/snowflake/count-events-of-a-type-in-a-time-range?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-08 | Members |
-| [In-memory file system](https://justinterviewed.com/companies/snowflake/in-memory-file-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-08 | Members |
 | [Deep copy a linked list with extra pointers](https://justinterviewed.com/companies/snowflake/deep-copy-a-linked-list-with-extra-pointers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-08 | Members |
 | [React kanban board with arrow moves](https://justinterviewed.com/companies/snowflake/react-kanban-board-with-arrow-moves?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Task executor by priority](https://justinterviewed.com/companies/snowflake/task-executor-by-priority?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-08 | Members |

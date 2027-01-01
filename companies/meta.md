@@ -1,6 +1,6 @@
 # Meta interview questions
 
-44 questions candidates reported at Meta, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/meta?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+47 questions candidates reported at Meta, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/meta?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -27,13 +27,16 @@
 | [Rate limiter that blocks a user for a cooldown](https://justinterviewed.com/companies/meta/rate-limiter-that-blocks-a-user-for-a-cooldown?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Troubleshoot a single-host website returning errors](https://justinterviewed.com/companies/meta/troubleshoot-a-single-host-website-returning-errors?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [AI coding: most unique characters problem](https://justinterviewed.com/companies/meta/ai-coding-most-unique-characters-problem?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-11 | Members |
+| [Dot product of vectors with long runs](https://justinterviewed.com/companies/meta/dot-product-of-vectors-with-long-runs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | ML coding round, Onsite coding | 2 | 2026-11 | Members |
 | [AI coding: schedule dish steps across chefs](https://justinterviewed.com/companies/meta/ai-coding-schedule-dish-steps-across-chefs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 | Members |
 | [AI system design: agentic ticket triage](https://justinterviewed.com/companies/meta/ai-system-design-agentic-ticket-triage?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Banking system assessment in parts](https://justinterviewed.com/companies/meta/banking-system-assessment-in-parts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Design a music player with charts shared with friends](https://justinterviewed.com/companies/meta/design-a-music-player-with-charts-shared-with-friends?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design a news feed](https://justinterviewed.com/companies/meta/design-a-news-feed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
-| [Dot product of vectors with long runs](https://justinterviewed.com/companies/meta/dot-product-of-vectors-with-long-runs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | ML coding round | 1 | 2026-11 | Members |
 | [Implement multi-head attention](https://justinterviewed.com/companies/meta/implement-multi-head-attention?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML coding round | 1 | 2026-11 | Members |
+| [Look up a word with one wrong letter](https://justinterviewed.com/companies/meta/look-up-a-word-with-one-wrong-letter?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
+| [ML fundamentals: fitting, scaling laws and the stages of LLM training](https://justinterviewed.com/companies/meta/ml-fundamentals-fitting-scaling-laws-and-the-stages-of-llm-training?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite | 1 | 2026-11 |  |
+| [Why do batched and one-by-one inputs give different logits?](https://justinterviewed.com/companies/meta/why-do-batched-and-one-by-one-inputs-give-different-logits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 |  |
 | [AI coding: clear a deck by picking cards that sum to 15](https://justinterviewed.com/companies/meta/ai-coding-clear-a-deck-by-picking-cards-that-sum-to-15?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-10 | Members |
 | [Data engineering screen: SQL and Python sets](https://justinterviewed.com/companies/meta/data-engineering-screen-sql-and-python-sets?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data | Phone screen | 1 | 2026-10 |  |
 | [ML design: ads recommendation](https://justinterviewed.com/companies/meta/ml-design-ads-recommendation?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-10 |  |
