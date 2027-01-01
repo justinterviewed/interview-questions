@@ -1,6 +1,6 @@
 # ByteDance interview questions
 
-41 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+44 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -32,12 +32,15 @@
 | [Write loss functions and attention by hand](https://justinterviewed.com/companies/bytedance/write-loss-functions-and-attention-by-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-12 | Members |
 | [Can every course be finished given prerequisites](https://justinterviewed.com/companies/bytedance/can-every-course-be-finished-given-prerequisites?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-11 | Members |
 | [Count ways to place n non-attacking queens](https://justinterviewed.com/companies/bytedance/count-ways-to-place-n-non-attacking-queens?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
+| [Design the reward for a given training pipeline](https://justinterviewed.com/companies/bytedance/design-the-reward-for-a-given-training-pipeline?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Technical interview | 1 | 2026-11 |  |
 | [Fewest operations to make two arrays similar](https://justinterviewed.com/companies/bytedance/fewest-operations-to-make-two-arrays-similar?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Largest rectangle problem named by number](https://justinterviewed.com/companies/bytedance/largest-rectangle-problem-named-by-number?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 | Members |
 | [Retrieval questions for a search team](https://justinterviewed.com/companies/bytedance/retrieval-questions-for-a-search-team?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 | Members |
 | [Reverse a linked list](https://justinterviewed.com/companies/bytedance/reverse-a-linked-list?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 | Members |
 | [Service with the most requests in any time window](https://justinterviewed.com/companies/bytedance/service-with-the-most-requests-in-any-time-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 | Members |
 | [SQL and executive metrics for one-to-one messaging](https://justinterviewed.com/companies/bytedance/sql-and-executive-metrics-for-one-to-one-messaging?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science | Phone screen | 1 | 2026-11 | Members |
+| [SRE: opening a website, encryption and valid parentheses](https://justinterviewed.com/companies/bytedance/sre-opening-a-website-encryption-and-valid-parentheses?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 |  |
+| [SRE: the boot process, a network protocol and majority element](https://justinterviewed.com/companies/bytedance/sre-the-boot-process-a-network-protocol-and-majority-element?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 |  |
 | [Write quicksort from scratch](https://justinterviewed.com/companies/bytedance/write-quicksort-from-scratch?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Most fish from ponds whose yield drops each hour](https://justinterviewed.com/companies/bytedance/most-fish-from-ponds-whose-yield-drops-each-hour?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-10 | Free |
 | [Split people into two groups that avoid dislikes](https://justinterviewed.com/companies/bytedance/split-people-into-two-groups-that-avoid-dislikes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |

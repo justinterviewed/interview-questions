@@ -1,6 +1,6 @@
 # Google interview questions
 
-45 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+47 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -23,7 +23,9 @@
 | [Total document lengths through an async lookup API](https://justinterviewed.com/companies/google/total-document-lengths-through-an-async-lookup-api?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Which tiles complete a winning hand](https://justinterviewed.com/companies/google/which-tiles-complete-a-winning-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Apply range updates with a difference array](https://justinterviewed.com/companies/google/apply-range-updates-with-a-difference-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
+| [Best days to buy and sell a stock](https://justinterviewed.com/companies/google/best-days-to-buy-and-sell-a-stock?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Count adjacent substrings with the same letter set](https://justinterviewed.com/companies/google/count-adjacent-substrings-with-the-same-letter-set?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
+| [Cross a letter grid by jumping between matching letters](https://justinterviewed.com/companies/google/cross-a-letter-grid-by-jumping-between-matching-letters?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Design a chain restaurant site with seasonal menus](https://justinterviewed.com/companies/google/design-a-chain-restaurant-site-with-seasonal-menus?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Design an agent that handles returns](https://justinterviewed.com/companies/google/design-an-agent-that-handles-returns?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Evaluate a string of nested function calls](https://justinterviewed.com/companies/google/evaluate-a-string-of-nested-function-calls?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |

@@ -1,6 +1,6 @@
 # Apple interview questions
 
-84 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+85 questions candidates reported at Apple, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/apple?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -28,6 +28,7 @@
 | [Least-recently-used cache, then least-frequently-used](https://justinterviewed.com/companies/apple/least-recently-used-cache-then-least-frequently-used?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Order tasks that depend on each other, after ML theory](https://justinterviewed.com/companies/apple/order-tasks-that-depend-on-each-other-after-ml-theory?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Phone screen: a multithreaded C++ class that runs a callback](https://justinterviewed.com/companies/apple/phone-screen-a-multithreaded-c-class-that-runs-a-callback?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
+| [Subarrays by product: below k, equal to k, then print them](https://justinterviewed.com/companies/apple/subarrays-by-product-below-k-equal-to-k-then-print-them?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Count hits in the last five minutes](https://justinterviewed.com/companies/apple/count-hits-in-the-last-five-minutes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Onsite coding | 3 | 2026-10 | Free |
 | [Count nodes in a chain using only neighbor messages](https://justinterviewed.com/companies/apple/count-nodes-in-a-chain-using-only-neighbor-messages?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 3 | 2026-10 | Members |
 | [Design file and object storage with device sync](https://justinterviewed.com/companies/apple/design-file-and-object-storage-with-device-sync?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 3 | 2026-10 | Members |
