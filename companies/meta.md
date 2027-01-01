@@ -1,11 +1,11 @@
 # Meta interview questions
 
-47 questions candidates reported at Meta, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/meta?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+49 questions candidates reported at Meta, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/meta?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
+| [AI coding: friend recommendations at scale](https://justinterviewed.com/companies/meta/ai-coding-friend-recommendations-at-scale?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 3 | 2026-12 | Members |
 | [AI coding: extend a maze solver step by step](https://justinterviewed.com/companies/meta/ai-coding-extend-a-maze-solver-step-by-step?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-12 | Members |
-| [AI coding: friend recommendations at scale](https://justinterviewed.com/companies/meta/ai-coding-friend-recommendations-at-scale?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 2 | 2026-12 | Members |
 | [Shortest clear path through a binary grid](https://justinterviewed.com/companies/meta/shortest-clear-path-through-a-binary-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 2 | 2026-12 | Members |
 | [AI coding: fix and extend a task scheduler](https://justinterviewed.com/companies/meta/ai-coding-fix-and-extend-a-task-scheduler?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-12 |  |
 | [Behavioral round on cross-team work and scope](https://justinterviewed.com/companies/meta/behavioral-round-on-cross-team-work-and-scope?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-12 |  |
@@ -31,8 +31,10 @@
 | [AI coding: schedule dish steps across chefs](https://justinterviewed.com/companies/meta/ai-coding-schedule-dish-steps-across-chefs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-11 | Members |
 | [AI system design: agentic ticket triage](https://justinterviewed.com/companies/meta/ai-system-design-agentic-ticket-triage?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Banking system assessment in parts](https://justinterviewed.com/companies/meta/banking-system-assessment-in-parts?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
+| [Best day to buy and day to sell, once](https://justinterviewed.com/companies/meta/best-day-to-buy-and-day-to-sell-once?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Design a music player with charts shared with friends](https://justinterviewed.com/companies/meta/design-a-music-player-with-charts-shared-with-friends?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design a news feed](https://justinterviewed.com/companies/meta/design-a-news-feed?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
+| [Explain overfitting, and a language model to a non-technical person](https://justinterviewed.com/companies/meta/explain-overfitting-and-a-language-model-to-a-non-technical-person?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Phone screen | 1 | 2026-11 |  |
 | [Implement multi-head attention](https://justinterviewed.com/companies/meta/implement-multi-head-attention?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML coding round | 1 | 2026-11 | Members |
 | [Look up a word with one wrong letter](https://justinterviewed.com/companies/meta/look-up-a-word-with-one-wrong-letter?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
 | [ML fundamentals: fitting, scaling laws and the stages of LLM training](https://justinterviewed.com/companies/meta/ml-fundamentals-fitting-scaling-laws-and-the-stages-of-llm-training?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Onsite | 1 | 2026-11 |  |

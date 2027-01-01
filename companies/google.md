@@ -1,6 +1,6 @@
 # Google interview questions
 
-43 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+44 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -26,6 +26,7 @@
 | [Count adjacent substrings with the same letter set](https://justinterviewed.com/companies/google/count-adjacent-substrings-with-the-same-letter-set?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Design a chain restaurant site with seasonal menus](https://justinterviewed.com/companies/google/design-a-chain-restaurant-site-with-seasonal-menus?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design an agent that handles returns](https://justinterviewed.com/companies/google/design-an-agent-that-handles-returns?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
+| [Evaluate a string of nested function calls](https://justinterviewed.com/companies/google/evaluate-a-string-of-nested-function-calls?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Find a root that makes a graph a valid binary tree, then with colored layers](https://justinterviewed.com/companies/google/find-a-root-that-makes-a-graph-a-valid-binary-tree-then-with-colored-layers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Longest subarray whose max and min stay within a limit](https://justinterviewed.com/companies/google/longest-subarray-whose-max-and-min-stay-within-a-limit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [ML design: score images as positive, negative or neutral](https://justinterviewed.com/companies/google/ml-design-score-images-as-positive-negative-or-neutral?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 | Members |
