@@ -1,6 +1,6 @@
 # ByteDance interview questions
 
-50 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+51 questions candidates reported at ByteDance, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bytedance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -38,6 +38,7 @@
 | [Fewest operations to make two arrays similar](https://justinterviewed.com/companies/bytedance/fewest-operations-to-make-two-arrays-similar?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Largest rectangle problem named by number](https://justinterviewed.com/companies/bytedance/largest-rectangle-problem-named-by-number?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-11 | Members |
 | [Polymorphism in C, constant-time storage and tree path sums](https://justinterviewed.com/companies/bytedance/polymorphism-in-c-constant-time-storage-and-tree-path-sums?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
+| [Project talk, then write multi-head attention](https://justinterviewed.com/companies/bytedance/project-talk-then-write-multi-head-attention?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML coding round | 1 | 2026-11 |  |
 | [Research talk: two papers and an area of your choice](https://justinterviewed.com/companies/bytedance/research-talk-two-papers-and-an-area-of-your-choice?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Technical interview | 1 | 2026-11 |  |
 | [Resume in depth, then longest increasing subsequence](https://justinterviewed.com/companies/bytedance/resume-in-depth-then-longest-increasing-subsequence?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Retrieval questions for a search team](https://justinterviewed.com/companies/bytedance/retrieval-questions-for-a-search-team?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 | Members |

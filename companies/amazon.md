@@ -1,6 +1,6 @@
 # Amazon interview questions
 
-68 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+69 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -34,9 +34,9 @@
 | [Top K most viewed products](https://justinterviewed.com/companies/amazon/top-k-most-viewed-products?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
 | [Two sum returning value pairs, with repeats and a tolerance](https://justinterviewed.com/companies/amazon/two-sum-returning-value-pairs-with-repeats-and-a-tolerance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
 | [Valid task order with cycle detection, then what to rerun](https://justinterviewed.com/companies/amazon/valid-task-order-with-cycle-detection-then-what-to-rerun?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-12 | Members |
+| [AI-assisted assessment: fix notifications in a movie app](https://justinterviewed.com/companies/amazon/ai-assisted-assessment-fix-notifications-in-a-movie-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 2 | 2026-11 | Members |
 | [Object design for a package locker system](https://justinterviewed.com/companies/amazon/object-design-for-a-package-locker-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-11 | Members |
 | [Object design for a pizza price calculator](https://justinterviewed.com/companies/amazon/object-design-for-a-pizza-price-calculator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 2 | 2026-11 | Members |
-| [AI-assisted assessment: fix notifications in a movie app](https://justinterviewed.com/companies/amazon/ai-assisted-assessment-fix-notifications-in-a-movie-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Assessment: build the largest identifier from a key](https://justinterviewed.com/companies/amazon/assessment-build-the-largest-identifier-from-a-key?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Assessment: first unique character and two sum](https://justinterviewed.com/companies/amazon/assessment-first-unique-character-and-two-sum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
 | [Assessment: fix recurring payments in a Django wallet project](https://justinterviewed.com/companies/amazon/assessment-fix-recurring-payments-in-a-django-wallet-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
@@ -50,6 +50,7 @@
 | [Design a video service with several quality levels](https://justinterviewed.com/companies/amazon/design-a-video-service-with-several-quality-levels?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Design ad click aggregation, focused on the analytics store](https://justinterviewed.com/companies/amazon/design-ad-click-aggregation-focused-on-the-analytics-store?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Design an inventory system](https://justinterviewed.com/companies/amazon/design-an-inventory-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
+| [Design order tracking for food delivery](https://justinterviewed.com/companies/amazon/design-order-tracking-for-food-delivery?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Firmware rounds: bits, a ring buffer and a boot loader](https://justinterviewed.com/companies/amazon/firmware-rounds-bits-a-ring-buffer-and-a-boot-loader?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Technical interview | 1 | 2026-11 |  |
 | [Fix issue and subtask creation in a full-stack tracker app](https://justinterviewed.com/companies/amazon/fix-issue-and-subtask-creation-in-a-full-stack-tracker-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Highest bitwise AND after a budget of increments](https://justinterviewed.com/companies/amazon/highest-bitwise-and-after-a-budget-of-increments?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
