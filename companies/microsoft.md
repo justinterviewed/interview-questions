@@ -1,6 +1,6 @@
 # Microsoft interview questions
 
-57 questions candidates reported at Microsoft, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/microsoft?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+58 questions candidates reported at Microsoft, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/microsoft?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -54,6 +54,7 @@
 | [Design storage for massive logs](https://justinterviewed.com/companies/microsoft/design-storage-for-massive-logs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 | Members |
 | [Smallest ship capacity to deliver within D days](https://justinterviewed.com/companies/microsoft/smallest-ship-capacity-to-deliver-within-d-days?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
 | [Top k frequent values](https://justinterviewed.com/companies/microsoft/top-k-frequent-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
+| [Turn number words in several languages into digits](https://justinterviewed.com/companies/microsoft/turn-number-words-in-several-languages-into-digits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-10 |  |
 | [Convert a hex string to an IPv4 address](https://justinterviewed.com/companies/microsoft/convert-a-hex-string-to-an-ipv4-address?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-09 | Members |
 | [Give table columns stable unique names](https://justinterviewed.com/companies/microsoft/give-table-columns-stable-unique-names?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-09 | Free |
 | [Parse an integer string in any base](https://justinterviewed.com/companies/microsoft/parse-an-integer-string-in-any-base?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-09 | Members |

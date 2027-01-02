@@ -1,6 +1,6 @@
 # Atlassian interview questions
 
-10 questions candidates reported at Atlassian, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/atlassian?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+11 questions candidates reported at Atlassian, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/atlassian?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -13,6 +13,7 @@
 | [ML system design: company search with AI answers](https://justinterviewed.com/companies/atlassian/ml-system-design-company-search-with-ai-answers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | ML design | 1 | 2026-11 |  |
 | [New grad loop: shortest distance from all buildings, an AI-assisted page view feature, values](https://justinterviewed.com/companies/atlassian/new-grad-loop-shortest-distance-from-all-buildings-an-ai-assisted-page-view-feature-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite | 1 | 2026-11 |  |
 | [Project deep dive, then a small retrieval system](https://justinterviewed.com/companies/atlassian/project-deep-dive-then-a-small-retrieval-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML |  | 1 | 2026-11 |  |
+| [AI coding: one part of a banking app](https://justinterviewed.com/companies/atlassian/ai-coding-one-part-of-a-banking-app?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding | 1 | 2026-10 |  |
 | [Front end: a 2 by 3 feed grid, then a product search page](https://justinterviewed.com/companies/atlassian/front-end-a-2-by-3-feed-grid-then-a-product-search-page?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Technical screen | 0 |  | Members |
 
 [All companies](../README.md)

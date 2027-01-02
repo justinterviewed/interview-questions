@@ -1,6 +1,6 @@
 # Squarepoint interview questions
 
-7 questions candidates reported at Squarepoint, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/squarepoint?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+8 questions candidates reported at Squarepoint, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/squarepoint?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -10,6 +10,7 @@
 | [Find a root to a given tolerance, decision trees, and the two-headed coin](https://justinterviewed.com/companies/squarepoint/find-a-root-to-a-given-tolerance-decision-trees-and-the-two-headed-coin?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Python generators and a custom filter](https://justinterviewed.com/companies/squarepoint/python-generators-and-a-custom-filter?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [Three points in a semicircle, then two heads in a row](https://justinterviewed.com/companies/squarepoint/three-points-in-a-semicircle-then-two-heads-in-a-row?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Finance | Technical interview | 1 | 2026-11 |  |
+| [Dice product divisible by 10, a uniform sum and shifted temperatures](https://justinterviewed.com/companies/squarepoint/dice-product-divisible-by-10-a-uniform-sum-and-shifted-temperatures?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Finance | Technical interview | 1 | 2026-10 |  |
 | [Every currency pair rate from US dollar values](https://justinterviewed.com/companies/squarepoint/every-currency-pair-rate-from-us-dollar-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
 
 [All companies](../README.md)
