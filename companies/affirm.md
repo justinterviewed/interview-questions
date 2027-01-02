@@ -11,7 +11,7 @@
 | [Design a typeahead server](https://justinterviewed.com/companies/affirm/design-a-typeahead-server?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Front end and back end of a small web page](https://justinterviewed.com/companies/affirm/front-end-and-back-end-of-a-small-web-page?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Hiring manager round: complex project, best and worst feedback, databases](https://justinterviewed.com/companies/affirm/hiring-manager-round-complex-project-best-and-worst-feedback-databases?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 | Members |
-| [Hiring manager: internship project, feedback, teamwork and AI](https://justinterviewed.com/companies/affirm/hiring-manager-internship-project-feedback-teamwork-and-ai?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 |  |
+| [Hiring manager: internship project, feedback, teamwork and AI](https://justinterviewed.com/companies/affirm/hiring-manager-internship-project-feedback-teamwork-and-ai?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 | Members |
 | [Underwriting states, then fraud that spreads](https://justinterviewed.com/companies/affirm/underwriting-states-then-fraud-that-spreads?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 
 [All companies](../README.md)

@@ -13,6 +13,6 @@
 | [AI-assisted: a task manager with filters, sorting and subtasks](https://justinterviewed.com/companies/rippling/ai-assisted-a-task-manager-with-filters-sorting-and-subtasks?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | AI-assisted coding, Coding round, Phone screen | 5 | 2026-11 | Members |
 | [Design a hotel booking system fed by several sources](https://justinterviewed.com/companies/rippling/design-a-hotel-booking-system-fed-by-several-sources?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 | Members |
 | [Design event metrics aggregation for a dashboard](https://justinterviewed.com/companies/rippling/design-event-metrics-aggregation-for-a-dashboard?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
-| [Hiring manager: motivation, kind of team and proudest project](https://justinterviewed.com/companies/rippling/hiring-manager-motivation-kind-of-team-and-proudest-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 |  |
+| [Hiring manager: motivation, kind of team and proudest project](https://justinterviewed.com/companies/rippling/hiring-manager-motivation-kind-of-team-and-proudest-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 | Members |
 
 [All companies](../README.md)
