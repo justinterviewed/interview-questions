@@ -4,8 +4,8 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Assessment: count words in alphabetical order](https://justinterviewed.com/companies/abridge/assessment-count-words-in-alphabetical-order?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
-| [Assessment: possible genes behind blood types](https://justinterviewed.com/companies/abridge/assessment-possible-genes-behind-blood-types?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
-| [Assessment: wind blows leaves across a grid](https://justinterviewed.com/companies/abridge/assessment-wind-blows-leaves-across-a-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 |  |
+| [Assessment: count words in alphabetical order](https://justinterviewed.com/companies/abridge/assessment-count-words-in-alphabetical-order?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
+| [Assessment: possible genes behind blood types](https://justinterviewed.com/companies/abridge/assessment-possible-genes-behind-blood-types?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
+| [Assessment: wind blows leaves across a grid](https://justinterviewed.com/companies/abridge/assessment-wind-blows-leaves-across-a-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 
 [All companies](../README.md)
