@@ -1,6 +1,6 @@
 # Mercor interview questions
 
-9 questions candidates reported at Mercor, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/mercor?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+10 questions candidates reported at Mercor, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/mercor?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -13,5 +13,6 @@
 | [Design a job scheduler that runs tasks asynchronously](https://justinterviewed.com/companies/mercor/design-a-job-scheduler-that-runs-tasks-asynchronously?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
 | [Evaluation design and failure analysis for agents](https://justinterviewed.com/companies/mercor/evaluation-design-and-failure-analysis-for-agents?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Technical interview | 1 | 2026-11 |  |
 | [Rapid fundamentals: networking, processes, gateways and queues](https://justinterviewed.com/companies/mercor/rapid-fundamentals-networking-processes-gateways-and-queues?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
+| [Probability round: false flags, a random token and name collisions](https://justinterviewed.com/companies/mercor/probability-round-false-flags-a-random-token-and-name-collisions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML | Phone screen | 1 | 2026-10 |  |
 
 [All companies](../README.md)

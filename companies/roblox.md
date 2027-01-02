@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Allow or deny requests in a sliding time window](https://justinterviewed.com/companies/roblox/allow-or-deny-requests-in-a-sliding-time-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 3 | 2026-12 | Free |
+| [Allow or deny requests in a sliding time window](https://justinterviewed.com/companies/roblox/allow-or-deny-requests-in-a-sliding-time-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen, Coding round | 4 | 2026-12 | Free |
 | [Clear runs of three on a board and drop pieces](https://justinterviewed.com/companies/roblox/clear-runs-of-three-on-a-board-and-drop-pieces?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding, Phone screen | 2 | 2026-12 | Members |
 | [Hiring manager behavioral: setbacks, learning and AI use](https://justinterviewed.com/companies/roblox/hiring-manager-behavioral-setbacks-learning-and-ai-use?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 2 | 2026-12 | Members |
 | [Present a recent project](https://justinterviewed.com/companies/roblox/present-a-recent-project?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Project deep dive | 2 | 2026-12 |  |
