@@ -2,7 +2,7 @@
 
 Questions candidates were asked in interviews at 222 tech and AI companies, with how many people reported each one and when. Every title opens the question's page on [JustInterviewed](https://justinterviewed.com/?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
-**1,821 questions, 2,627 first-hand reports, 1,327 full write-ups (75 free to read). Newest report: 2027-01. Data as of 2027-01-01.**
+**1,821 questions, 2,627 first-hand reports, 1,342 full write-ups (75 free to read). Newest report: 2027-01. Data as of 2027-01-01.**
 
 [Recently reported](#recently-reported) | [Most reported](#most-reported) | [Companies](#companies) | [How the list is made](#how-the-list-is-made) | [Data](#data)
 
@@ -13,10 +13,10 @@ The 25 most recently reported questions, most reported first within a month.
 | Reported | Company | Question | Type | Reports | Write-up |
 | :-- | :-- | :-- | :-- | --: | :-- |
 | 2027-01 | [Google](companies/google.md) | [Most efficient path through a power grid](https://justinterviewed.com/companies/google/most-efficient-path-through-a-power-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 1 | Members |
-| 2027-01 | [LinkedIn](companies/linkedin.md) | [AI coding: an LRU cache in four parts, with no edits by hand](https://justinterviewed.com/companies/linkedin/ai-coding-an-lru-cache-in-four-parts-with-no-edits-by-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 1 |  |
-| 2027-01 | [LinkedIn](companies/linkedin.md) | [Design a count of the most and least frequent exceptions in a time window](https://justinterviewed.com/companies/linkedin/design-a-count-of-the-most-and-least-frequent-exceptions-in-a-time-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 1 |  |
-| 2027-01 | [LinkedIn](companies/linkedin.md) | [Longest subarray with at most K ones, then the Kth closest value in a search tree](https://justinterviewed.com/companies/linkedin/longest-subarray-with-at-most-k-ones-then-the-kth-closest-value-in-a-search-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 1 |  |
-| 2027-01 | [LinkedIn](companies/linkedin.md) | [Words that a phone number can spell](https://justinterviewed.com/companies/linkedin/words-that-a-phone-number-can-spell?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 1 |  |
+| 2027-01 | [LinkedIn](companies/linkedin.md) | [AI coding: an LRU cache in four parts, with no edits by hand](https://justinterviewed.com/companies/linkedin/ai-coding-an-lru-cache-in-four-parts-with-no-edits-by-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 1 | Members |
+| 2027-01 | [LinkedIn](companies/linkedin.md) | [Design a count of the most and least frequent exceptions in a time window](https://justinterviewed.com/companies/linkedin/design-a-count-of-the-most-and-least-frequent-exceptions-in-a-time-window?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 1 | Members |
+| 2027-01 | [LinkedIn](companies/linkedin.md) | [Longest subarray with at most K ones, then the Kth closest value in a search tree](https://justinterviewed.com/companies/linkedin/longest-subarray-with-at-most-k-ones-then-the-kth-closest-value-in-a-search-tree?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 1 | Members |
+| 2027-01 | [LinkedIn](companies/linkedin.md) | [Words that a phone number can spell](https://justinterviewed.com/companies/linkedin/words-that-a-phone-number-can-spell?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 1 | Members |
 | 2026-12 | [OpenAI](companies/openai.md) | [Spread of infection across a grid](https://justinterviewed.com/companies/openai/spread-of-infection-across-a-grid?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | 31 | Members |
 | 2026-12 | [Anthropic](companies/anthropic.md) | [Design an inference API](https://justinterviewed.com/companies/anthropic/design-an-inference-api?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 16 | Members |
 | 2026-12 | [OpenAI](companies/openai.md) | [Design smart power grid control](https://justinterviewed.com/companies/openai/design-smart-power-grid-control?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | 12 | Members |

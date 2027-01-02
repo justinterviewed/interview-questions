@@ -788,7 +788,7 @@ Amazon,"Largest root-to-leaf, then leaf-to-leaf, path sum",Coding,Onsite coding,
 Amazon,Longest run of consecutive login days,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/amazon/longest-run-of-consecutive-login-days
 Amazon,"Merge k sorted linked lists, a variant",Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/amazon/merge-k-sorted-linked-lists-a-variant
 Amazon,Message buffer with priority eviction and size-limited drain,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/amazon/message-buffer-with-priority-eviction-and-size-limited-drain
-Amazon,Most intervals that overlap at one point,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/amazon/most-intervals-that-overlap-at-one-point
+Amazon,Most intervals that overlap at one point,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/amazon/most-intervals-that-overlap-at-one-point
 Amazon,Route packets to servers that join and leave,Coding,Phone screen,1,2026-11,free,https://justinterviewed.com/companies/amazon/route-packets-to-servers-that-join-and-leave
 Amazon,Second largest value in an array with duplicates,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/amazon/second-largest-value-in-an-array-with-duplicates
 Amazon,"Ticket reservation with hold, buy and available",Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/amazon/ticket-reservation-with-hold-buy-and-available
@@ -921,7 +921,7 @@ Google,"Data scientist, research: stats, data and coding rounds",Data science,Be
 Google,Fewest racks for servers under bandwidth and power,Coding,Coding round,1,2026-08,members,https://justinterviewed.com/companies/google/fewest-racks-for-servers-under-bandwidth-and-power
 Google,Count numbers with distinct digits and no valley,Coding,Onsite coding,1,2026-07,members,https://justinterviewed.com/companies/google/count-numbers-with-distinct-digits-and-no-valley
 Google,Longest downhill path where momentum allows a climb,Coding,Onsite coding,1,2026-07,members,https://justinterviewed.com/companies/google/longest-downhill-path-where-momentum-allows-a-climb
-Google,Assign cars to rental requests with as few cars as possible,Coding,Coding round,1,2026-06,none,https://justinterviewed.com/companies/google/assign-cars-to-rental-requests-with-as-few-cars-as-possible
+Google,Assign cars to rental requests with as few cars as possible,Coding,Coding round,1,2026-06,members,https://justinterviewed.com/companies/google/assign-cars-to-rental-requests-with-as-few-cars-as-possible
 Google,Detect and remove words in a character stream,Coding,Onsite coding,1,2026-02,members,https://justinterviewed.com/companies/google/detect-and-remove-words-in-a-character-stream
 Google,"Reflect and rotate a matrix, then sparse and 3D",Coding,Onsite coding,1,2026-02,members,https://justinterviewed.com/companies/google/reflect-and-rotate-a-matrix-then-sparse-and-3d
 Google,Empty cell closest to all buildings,Coding,Coding round,0,,none,https://justinterviewed.com/companies/google/empty-cell-closest-to-all-buildings
@@ -1002,10 +1002,10 @@ Meta,AI coding: a substring question,Coding,AI-assisted coding,1,2026-05,none,ht
 Meta,AI coding: paranoid echo,Coding,AI-assisted coding,1,2026-05,none,https://justinterviewed.com/companies/meta/ai-coding-paranoid-echo
 Meta,ML design: event recommendation,ML,ML design,1,2026-05,none,https://justinterviewed.com/companies/meta/ml-design-event-recommendation
 Meta,ML design: short video ranking,ML,ML design,1,2026-05,none,https://justinterviewed.com/companies/meta/ml-design-short-video-ranking
-LinkedIn,"AI coding: an LRU cache in four parts, with no edits by hand",Coding,AI-assisted coding,1,2027-01,none,https://justinterviewed.com/companies/linkedin/ai-coding-an-lru-cache-in-four-parts-with-no-edits-by-hand
-LinkedIn,Design a count of the most and least frequent exceptions in a time window,System design,System design,1,2027-01,none,https://justinterviewed.com/companies/linkedin/design-a-count-of-the-most-and-least-frequent-exceptions-in-a-time-window
-LinkedIn,"Longest subarray with at most K ones, then the Kth closest value in a search tree",Coding,Onsite coding,1,2027-01,none,https://justinterviewed.com/companies/linkedin/longest-subarray-with-at-most-k-ones-then-the-kth-closest-value-in-a-search-tree
-LinkedIn,Words that a phone number can spell,Coding,Phone screen,1,2027-01,none,https://justinterviewed.com/companies/linkedin/words-that-a-phone-number-can-spell
+LinkedIn,"AI coding: an LRU cache in four parts, with no edits by hand",Coding,AI-assisted coding,1,2027-01,members,https://justinterviewed.com/companies/linkedin/ai-coding-an-lru-cache-in-four-parts-with-no-edits-by-hand
+LinkedIn,Design a count of the most and least frequent exceptions in a time window,System design,System design,1,2027-01,members,https://justinterviewed.com/companies/linkedin/design-a-count-of-the-most-and-least-frequent-exceptions-in-a-time-window
+LinkedIn,"Longest subarray with at most K ones, then the Kth closest value in a search tree",Coding,Onsite coding,1,2027-01,members,https://justinterviewed.com/companies/linkedin/longest-subarray-with-at-most-k-ones-then-the-kth-closest-value-in-a-search-tree
+LinkedIn,Words that a phone number can spell,Coding,Phone screen,1,2027-01,members,https://justinterviewed.com/companies/linkedin/words-that-a-phone-number-can-spell
 LinkedIn,AI coding: a merge orchestrator in a large codebase,Coding,AI-assisted coding,1,2026-12,none,https://justinterviewed.com/companies/linkedin/ai-coding-a-merge-orchestrator-in-a-large-codebase
 LinkedIn,"AI coding: mutual friends, two-hop users and a shortest path",Coding,AI-assisted coding,1,2026-12,members,https://justinterviewed.com/companies/linkedin/ai-coding-mutual-friends-two-hop-users-and-a-shortest-path
 LinkedIn,AI coding: speed up and quantize a character model,Coding,AI-assisted coding,1,2026-12,members,https://justinterviewed.com/companies/linkedin/ai-coding-speed-up-and-quantize-a-character-model
@@ -1111,7 +1111,7 @@ Citadel,Connected processes under memory limits,Coding,Coding round,1,2026-11,me
 Citadel,EQR interview: project deep dive and factor questions,Data science,,1,2026-11,members,https://justinterviewed.com/companies/citadel/eqr-interview-project-deep-dive-and-factor-questions
 Citadel,"Store class: stock, sell and keep a price-sorted view",Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/citadel/store-class-stock-sell-and-keep-a-price-sorted-view
 Citadel,"Quant research: OLS, lasso and ridge",Data science,Onsite,1,2026-10,none,https://justinterviewed.com/companies/citadel/quant-research-ols-lasso-and-ridge
-Citadel,"Research engineer: return models, two assets and a square root",Finance,Technical interview,1,2026-10,none,https://justinterviewed.com/companies/citadel/research-engineer-return-models-two-assets-and-a-square-root
+Citadel,"Research engineer: return models, two assets and a square root",Finance,Technical interview,1,2026-10,members,https://justinterviewed.com/companies/citadel/research-engineer-return-models-two-assets-and-a-square-root
 Citadel,"SRE intern screen: containers, RPC and a list merge",Coding,Coding round,1,2026-10,members,https://justinterviewed.com/companies/citadel/sre-intern-screen-containers-rpc-and-a-list-merge
 Citadel,Assessment: multiple-choice fundamentals,Coding,Online assessment,1,2026-09,none,https://justinterviewed.com/companies/citadel/assessment-multiple-choice-fundamentals
 Citadel,Assessment: who passes through a one-lane hallway when,Coding,Online assessment,1,2026-09,members,https://justinterviewed.com/companies/citadel/assessment-who-passes-through-a-one-lane-hallway-when
@@ -1129,20 +1129,20 @@ DoorDash,Aggregate a bootstrap API from several services,Coding,Phone screen; On
 DoorDash,A dasher's daily pay from order times,Coding,Phone screen; Coding round,7,2026-12,free,https://justinterviewed.com/companies/doordash/a-dasher-s-daily-pay-from-order-times
 DoorDash,AI-assisted: build a customer-support workflow service,Coding,AI-assisted coding,2,2026-12,members,https://justinterviewed.com/companies/doordash/ai-assisted-build-a-customer-support-workflow-service
 DoorDash,AI-assisted: a refund workflow,Coding,Onsite coding; AI-assisted coding,6,2026-11,members,https://justinterviewed.com/companies/doordash/ai-assisted-a-refund-workflow
-DoorDash,Debug code that picks a dasher at random,Coding,Onsite coding,6,2026-11,none,https://justinterviewed.com/companies/doordash/debug-code-that-picks-a-dasher-at-random
+DoorDash,Debug code that picks a dasher at random,Coding,Onsite coding,6,2026-11,members,https://justinterviewed.com/companies/doordash/debug-code-that-picks-a-dasher-at-random
 DoorDash,"Debug a load balancer, then route with consistent hashing",Coding,Onsite coding,3,2026-11,members,https://justinterviewed.com/companies/doordash/debug-a-load-balancer-then-route-with-consistent-hashing
 DoorDash,Design a system that takes donations,System design,System design,3,2026-11,members,https://justinterviewed.com/companies/doordash/design-a-system-that-takes-donations
 DoorDash,Design food reviews with weekly rewards,System design,System design,3,2026-11,members,https://justinterviewed.com/companies/doordash/design-food-reviews-with-weekly-rewards
-DoorDash,"Hiring manager: values, AI tools and a project you would redo",Behavioral,Behavioral,3,2026-11,none,https://justinterviewed.com/companies/doordash/hiring-manager-values-ai-tools-and-a-project-you-would-redo
+DoorDash,"Hiring manager: values, AI tools and a project you would redo",Behavioral,Behavioral,3,2026-11,members,https://justinterviewed.com/companies/doordash/hiring-manager-values-ai-tools-and-a-project-you-would-redo
 DoorDash,AI coding: a live prediction service around a mock model,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/doordash/ai-coding-a-live-prediction-service-around-a-mock-model
-DoorDash,AI coding: live Dasher tracking with server-sent events,Coding,AI-assisted coding,1,2026-11,none,https://justinterviewed.com/companies/doordash/ai-coding-live-dasher-tracking-with-server-sent-events
+DoorDash,AI coding: live Dasher tracking with server-sent events,Coding,AI-assisted coding,1,2026-11,members,https://justinterviewed.com/companies/doordash/ai-coding-live-dasher-tracking-with-server-sent-events
 DoorDash,AI coding: onboard a restaurant through five calls,Coding,AI-assisted coding,1,2026-11,members,https://justinterviewed.com/companies/doordash/ai-coding-onboard-a-restaurant-through-five-calls
 DoorDash,AI-assisted: build a training set from order data,ML,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/doordash/ai-assisted-build-a-training-set-from-order-data
 DoorDash,Assessment: least energy across a grid,Coding,Online assessment,1,2026-11,members,https://justinterviewed.com/companies/doordash/assessment-least-energy-across-a-grid
 DoorDash,Debug a restaurant order system,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/doordash/debug-a-restaurant-order-system
-DoorDash,"Design a payment flow for a short, busy event",System design,System design,1,2026-11,none,https://justinterviewed.com/companies/doordash/design-a-payment-flow-for-a-short-busy-event
+DoorDash,"Design a payment flow for a short, busy event",System design,System design,1,2026-11,members,https://justinterviewed.com/companies/doordash/design-a-payment-flow-for-a-short-busy-event
 DoorDash,"Design an ordering chatbot for customers, then fine-tune it",ML,ML design,1,2026-11,members,https://justinterviewed.com/companies/doordash/design-an-ordering-chatbot-for-customers-then-fine-tune-it
-DoorDash,Front-end screen: a card grid from an API,Coding,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/doordash/front-end-screen-a-card-grid-from-an-api
+DoorDash,Front-end screen: a card grid from an API,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/doordash/front-end-screen-a-card-grid-from-an-api
 DoorDash,ML design: rank restaurants in search,ML,ML design,1,2026-11,members,https://justinterviewed.com/companies/doordash/ml-design-rank-restaurants-in-search
 DoorDash,"Project talk, then design a photo sharing site",System design,System design,1,2026-11,members,https://justinterviewed.com/companies/doordash/project-talk-then-design-a-photo-sharing-site
 DoorDash,Top orders to pack by earliest dasher arrival,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/doordash/top-orders-to-pack-by-earliest-dasher-arrival
@@ -1211,7 +1211,7 @@ Reddit,Find what is wrong with an ML prediction service and fix it,System design
 Reddit,Merge chat messages,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/reddit/merge-chat-messages
 Reddit,ML notebook: predict clicks from topic time,ML,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/reddit/ml-notebook-predict-clicks-from-topic-time
 Reddit,Report chains in an org tree,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/reddit/report-chains-in-an-org-tree
-Reddit,Write a TCP server for a simple cache protocol,Coding,Onsite coding,1,2026-11,none,https://justinterviewed.com/companies/reddit/write-a-tcp-server-for-a-simple-cache-protocol
+Reddit,Write a TCP server for a simple cache protocol,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/reddit/write-a-tcp-server-for-a-simple-cache-protocol
 Reddit,"Check a word ladder, then find the shortest",Coding,Onsite coding,1,2026-10,members,https://justinterviewed.com/companies/reddit/check-a-word-ladder-then-find-the-shortest
 Reddit,Design a live chat system,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/reddit/design-a-live-chat-system
 Reddit,Design a notification system,System design,System design,1,2026-10,none,https://justinterviewed.com/companies/reddit/design-a-notification-system
@@ -1402,7 +1402,7 @@ Squarepoint,Correlation of two face counts in n die rolls,Data science,,1,2026-1
 Squarepoint,"Fundamentals: typing, databases, Python and a URL request",Coding,Phone screen,2,2026-11,members,https://justinterviewed.com/companies/squarepoint/fundamentals-typing-databases-python-and-a-url-request
 Squarepoint,"Find a root to a given tolerance, decision trees, and the two-headed coin",Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/squarepoint/find-a-root-to-a-given-tolerance-decision-trees-and-the-two-headed-coin
 Squarepoint,Python generators and a custom filter,Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/squarepoint/python-generators-and-a-custom-filter
-Squarepoint,"Three points in a semicircle, then two heads in a row",Finance,Technical interview,1,2026-11,none,https://justinterviewed.com/companies/squarepoint/three-points-in-a-semicircle-then-two-heads-in-a-row
+Squarepoint,"Three points in a semicircle, then two heads in a row",Finance,Technical interview,1,2026-11,members,https://justinterviewed.com/companies/squarepoint/three-points-in-a-semicircle-then-two-heads-in-a-row
 Squarepoint,"Dice product divisible by 10, a uniform sum and shifted temperatures",Finance,Technical interview,1,2026-10,none,https://justinterviewed.com/companies/squarepoint/dice-product-divisible-by-10-a-uniform-sum-and-shifted-temperatures
 Squarepoint,Every currency pair rate from US dollar values,Coding,Phone screen,1,2026-10,members,https://justinterviewed.com/companies/squarepoint/every-currency-pair-rate-from-us-dollar-values
 Superhuman,Rebuild a tree from a dash-marked preorder string,Coding,Phone screen,2,2026-12,free,https://justinterviewed.com/companies/superhuman/rebuild-a-tree-from-a-dash-marked-preorder-string
@@ -1793,7 +1793,7 @@ GitHub,Query rows in JSON like a database,Coding,Onsite coding,1,2026-11,members
 MongoDB,A library for string interpolation,Coding,Phone screen,1,2026-11,members,https://justinterviewed.com/companies/mongodb/a-library-for-string-interpolation
 MongoDB,Design the back end of a file drive,System design,System design,1,2026-11,members,https://justinterviewed.com/companies/mongodb/design-the-back-end-of-a-file-drive
 MongoDB,Review 200 lines of TypeScript against a design document,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/mongodb/review-200-lines-of-typescript-against-a-design-document
-MongoDB,Values at a path in a JSON tree,Coding,Coding round,1,2026-11,none,https://justinterviewed.com/companies/mongodb/values-at-a-path-in-a-json-tree
+MongoDB,Values at a path in a JSON tree,Coding,Coding round,1,2026-11,members,https://justinterviewed.com/companies/mongodb/values-at-a-path-in-a-json-tree
 MongoDB,Write your own Promise class,Coding,Onsite coding,1,2026-11,members,https://justinterviewed.com/companies/mongodb/write-your-own-promise-class
 Basis AI,"Hiring manager: why infrastructure, pressure and the lowest level of detail",Behavioral,Behavioral,1,2026-11,members,https://justinterviewed.com/companies/basisai/hiring-manager-why-infrastructure-pressure-and-the-lowest-level-of-detail
 IMC,"Market-making and market-taking games, then probability",Finance,Phone screen,1,2026-11,none,https://justinterviewed.com/companies/imc/market-making-and-market-taking-games-then-probability
