@@ -1,6 +1,6 @@
 # Amazon interview questions
 
-69 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+70 questions candidates reported at Amazon, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/amazon?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -58,6 +58,7 @@
 | [Longest run of consecutive login days](https://justinterviewed.com/companies/amazon/longest-run-of-consecutive-login-days?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Merge k sorted linked lists, a variant](https://justinterviewed.com/companies/amazon/merge-k-sorted-linked-lists-a-variant?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
 | [Message buffer with priority eviction and size-limited drain](https://justinterviewed.com/companies/amazon/message-buffer-with-priority-eviction-and-size-limited-drain?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |
+| [Most intervals that overlap at one point](https://justinterviewed.com/companies/amazon/most-intervals-that-overlap-at-one-point?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Route packets to servers that join and leave](https://justinterviewed.com/companies/amazon/route-packets-to-servers-that-join-and-leave?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Free |
 | [Second largest value in an array with duplicates](https://justinterviewed.com/companies/amazon/second-largest-value-in-an-array-with-duplicates?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Ticket reservation with hold, buy and available](https://justinterviewed.com/companies/amazon/ticket-reservation-with-hold-buy-and-available?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 | Members |

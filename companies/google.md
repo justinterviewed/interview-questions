@@ -1,6 +1,6 @@
 # Google interview questions
 
-63 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+64 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -23,9 +23,9 @@
 | [Technical design conversation: failures, metrics, tradeoffs](https://justinterviewed.com/companies/google/technical-design-conversation-failures-metrics-tradeoffs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design |  | 1 | 2026-12 |  |
 | [Total document lengths through an async lookup API](https://justinterviewed.com/companies/google/total-document-lengths-through-an-async-lookup-api?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding |  | 1 | 2026-12 | Members |
 | [Which tiles complete a winning hand](https://justinterviewed.com/companies/google/which-tiles-complete-a-winning-hand?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-12 | Members |
+| [Assessment: count exam results by grade](https://justinterviewed.com/companies/google/assessment-count-exam-results-by-grade?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 2 | 2026-11 | Members |
+| [Assessment: evenings needed to read a book](https://justinterviewed.com/companies/google/assessment-evenings-needed-to-read-a-book?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 2 | 2026-11 | Members |
 | [Apply range updates with a difference array](https://justinterviewed.com/companies/google/apply-range-updates-with-a-difference-array?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
-| [Assessment: count exam results by grade](https://justinterviewed.com/companies/google/assessment-count-exam-results-by-grade?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
-| [Assessment: evenings needed to read a book](https://justinterviewed.com/companies/google/assessment-evenings-needed-to-read-a-book?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Online assessment | 1 | 2026-11 | Members |
 | [Assign people to apartments by roommate preference](https://justinterviewed.com/companies/google/assign-people-to-apartments-by-roommate-preference?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 | Members |
 | [Best days to buy and sell a stock](https://justinterviewed.com/companies/google/best-days-to-buy-and-sell-a-stock?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
 | [Can you fly there in time, then the least waiting](https://justinterviewed.com/companies/google/can-you-fly-there-in-time-then-the-least-waiting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
@@ -63,6 +63,7 @@
 | [Fewest racks for servers under bandwidth and power](https://justinterviewed.com/companies/google/fewest-racks-for-servers-under-bandwidth-and-power?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-08 | Members |
 | [Count numbers with distinct digits and no valley](https://justinterviewed.com/companies/google/count-numbers-with-distinct-digits-and-no-valley?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
 | [Longest downhill path where momentum allows a climb](https://justinterviewed.com/companies/google/longest-downhill-path-where-momentum-allows-a-climb?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-07 | Members |
+| [Assign cars to rental requests with as few cars as possible](https://justinterviewed.com/companies/google/assign-cars-to-rental-requests-with-as-few-cars-as-possible?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-06 |  |
 | [Detect and remove words in a character stream](https://justinterviewed.com/companies/google/detect-and-remove-words-in-a-character-stream?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 | Members |
 | [Reflect and rotate a matrix, then sparse and 3D](https://justinterviewed.com/companies/google/reflect-and-rotate-a-matrix-then-sparse-and-3d?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-02 | Members |
 | [Empty cell closest to all buildings](https://justinterviewed.com/companies/google/empty-cell-closest-to-all-buildings?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 0 |  |  |
