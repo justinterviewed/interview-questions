@@ -4,7 +4,7 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [SRE technical rounds: project deep dive and troubleshooting](https://justinterviewed.com/companies/alibaba/sre-technical-rounds-project-deep-dive-and-troubleshooting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Project deep dive | 3 | 2026-12 | Free |
+| [SRE technical rounds: project deep dive and troubleshooting](https://justinterviewed.com/companies/alibaba/sre-technical-rounds-project-deep-dive-and-troubleshooting?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Project deep dive, Technical interview | 4 | 2026-12 | Free |
 | [SRE final round: executive and HR](https://justinterviewed.com/companies/alibaba/sre-final-round-executive-and-hr?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral |  | 1 | 2026-12 | Members |
 
 [All companies](../README.md)

@@ -1,6 +1,6 @@
 # Google interview questions
 
-64 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+67 questions candidates reported at Google, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/google?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -52,9 +52,12 @@
 | [Convert currencies with rates that expire](https://justinterviewed.com/companies/google/convert-currencies-with-rates-that-expire?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 |  |
 | [Data science cases on experiment design](https://justinterviewed.com/companies/google/data-science-cases-on-experiment-design?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Data science |  | 1 | 2026-10 | Members |
 | [Design a distributed scheduler that fires on the second](https://justinterviewed.com/companies/google/design-a-distributed-scheduler-that-fires-on-the-second?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 | Members |
+| [Find the edge cases a piece of code does not cover](https://justinterviewed.com/companies/google/find-the-edge-cases-a-piece-of-code-does-not-cover?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 |  |
+| [Perfect wake number: check one, then count them up to 9999](https://justinterviewed.com/companies/google/perfect-wake-number-check-one-then-count-them-up-to-9999?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-10 |  |
 | [Restaurant waitlist with early cancellations](https://justinterviewed.com/companies/google/restaurant-waitlist-with-early-cancellations?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-10 | Members |
 | [Route a packet through nodes that add penalties](https://justinterviewed.com/companies/google/route-a-packet-through-nodes-that-add-penalties?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 |  |
 | [Score an object detector by box overlap, then 2D range sums](https://justinterviewed.com/companies/google/score-an-object-detector-by-box-overlap-then-2d-range-sums?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-10 | Members |
+| [System design round: a news aggregator](https://justinterviewed.com/companies/google/system-design-round-a-news-aggregator?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 |  |
 | [Times when at least K services are in maintenance](https://justinterviewed.com/companies/google/times-when-at-least-k-services-are-in-maintenance?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
 | [Analyst case: spam review with a classifier, an agent and people](https://justinterviewed.com/companies/google/analyst-case-spam-review-with-a-classifier-an-agent-and-people?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Analytics | Onsite, case | 1 | 2026-09 | Members |
 | [Analyst SQL with vague metric definitions](https://justinterviewed.com/companies/google/analyst-sql-with-vague-metric-definitions?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | SQL |  | 1 | 2026-09 |  |

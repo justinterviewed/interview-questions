@@ -1,6 +1,6 @@
 # Microsoft interview questions
 
-58 questions candidates reported at Microsoft, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/microsoft?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+59 questions candidates reported at Microsoft, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/microsoft?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -52,6 +52,7 @@
 | [Design online tic-tac-toe with REST only](https://justinterviewed.com/companies/microsoft/design-online-tic-tac-toe-with-rest-only?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 | Members |
 | [Design product pages with tracked share links and rewards](https://justinterviewed.com/companies/microsoft/design-product-pages-with-tracked-share-links-and-rewards?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 | Members |
 | [Design storage for massive logs](https://justinterviewed.com/companies/microsoft/design-storage-for-massive-logs?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 | Members |
+| [Random forest by hand, then a class for who reports to whom](https://justinterviewed.com/companies/microsoft/random-forest-by-hand-then-a-class-for-who-reports-to-whom?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML coding | Phone screen | 1 | 2026-10 |  |
 | [Smallest ship capacity to deliver within D days](https://justinterviewed.com/companies/microsoft/smallest-ship-capacity-to-deliver-within-d-days?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-10 | Members |
 | [Top k frequent values](https://justinterviewed.com/companies/microsoft/top-k-frequent-values?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
 | [Turn number words in several languages into digits](https://justinterviewed.com/companies/microsoft/turn-number-words-in-several-languages-into-digits?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-10 |  |

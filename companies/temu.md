@@ -1,6 +1,6 @@
 # Temu interview questions
 
-6 questions candidates reported at Temu, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/temu?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+7 questions candidates reported at Temu, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/temu?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -10,5 +10,6 @@
 | [Can any five cards form a straight flush?](https://justinterviewed.com/companies/temu/can-any-five-cards-form-a-straight-flush?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 | Members |
 | [HR round: your view of the company and why you want to move](https://justinterviewed.com/companies/temu/hr-round-your-view-of-the-company-and-why-you-want-to-move?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Behavioral | 1 | 2026-11 |  |
 | [Longest run of one letter after a few replacements](https://justinterviewed.com/companies/temu/longest-run-of-one-letter-after-a-few-replacements?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-11 |  |
+| [Split a string of digits into strictly increasing numbers](https://justinterviewed.com/companies/temu/split-a-string-of-digits-into-strictly-increasing-numbers?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Coding round | 1 | 2026-10 |  |
 
 [All companies](../README.md)

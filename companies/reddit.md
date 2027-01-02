@@ -1,6 +1,6 @@
 # Reddit interview questions
 
-15 questions candidates reported at Reddit, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/reddit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+16 questions candidates reported at Reddit, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/reddit?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -18,6 +18,7 @@
 | [Design a live chat system](https://justinterviewed.com/companies/reddit/design-a-live-chat-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 |  |
 | [Design a notification system](https://justinterviewed.com/companies/reddit/design-a-notification-system?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-10 |  |
 | [Flag users who send too many requests](https://justinterviewed.com/companies/reddit/flag-users-who-send-too-many-requests?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
+| [ML coding: train a classifier on uneven data with gaps](https://justinterviewed.com/companies/reddit/ml-coding-train-a-classifier-on-uneven-data-with-gaps?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | ML coding | ML coding round | 1 | 2026-10 |  |
 | [Tennis scoring: game, set and display](https://justinterviewed.com/companies/reddit/tennis-scoring-game-set-and-display?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-10 | Members |
 
 [All companies](../README.md)
