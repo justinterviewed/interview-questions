@@ -1,6 +1,6 @@
 # BNSF interview questions
 
-11 questions candidates reported at BNSF, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bnsf?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
+12 questions candidates reported at BNSF, most recently reported first. Titles open the question's page on [JustInterviewed](https://justinterviewed.com/companies/bnsf?utm_source=github&utm_medium=repo&utm_campaign=interview-questions).
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
@@ -13,6 +13,7 @@
 | [Design a real-time messaging app in fifteen minutes](https://justinterviewed.com/companies/bnsf/design-a-real-time-messaging-app-in-fifteen-minutes?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 2 | 2026-11 | Members |
 | [Check a train's order of cars against hazardous goods rules](https://justinterviewed.com/companies/bnsf/check-a-train-s-order-of-cars-against-hazardous-goods-rules?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Onsite coding | 1 | 2026-11 |  |
 | [Design a system that detects damage to train wheels](https://justinterviewed.com/companies/bnsf/design-a-system-that-detects-damage-to-train-wheels?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | System design | System design | 1 | 2026-11 |  |
+| [Phone screen: full-stack questions, then two sum](https://justinterviewed.com/companies/bnsf/phone-screen-full-stack-questions-then-two-sum?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 | [Present the architecture of a system you worked on](https://justinterviewed.com/companies/bnsf/present-the-architecture-of-a-system-you-worked-on?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Behavioral | Project deep dive | 1 | 2026-11 |  |
 | [Review a code snippet out loud](https://justinterviewed.com/companies/bnsf/review-a-code-snippet-out-loud?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Phone screen | 1 | 2026-11 |  |
 
