@@ -4,6 +4,6 @@
 
 | Question | Type | Round | Reports | Last reported | Write-up |
 | :-- | :-- | :-- | --: | :-- | :-- |
-| [Compress integers with a shared offset](https://justinterviewed.com/companies/headlandstechnologies/compress-integers-with-a-shared-offset?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Technical interview | 1 | 2026-10 |  |
+| [Compress integers with a shared offset](https://justinterviewed.com/companies/headlandstechnologies/compress-integers-with-a-shared-offset?utm_source=github&utm_medium=repo&utm_campaign=interview-questions) | Coding | Technical interview | 1 | 2026-10 | Members |
 
 [All companies](../README.md)
